@@ -1,0 +1,38 @@
+{
+ "pr": "187",
+ "parents": [
+  "53bd32238eacadae7ea9ef477986a3909a978798",
+  "7556c68fd3e65f9174ed4a19ea98024ab3337846"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/analysis.controller.ts",
+   "modified",
+   26
+  ],
+  [
+   "src/modules/analysis/analysis.service.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/analysis/dto/branch-overview-query.dto.ts",
+   "added",
+   76
+  ],
+  [
+   "src/modules/analysis/graph/branch-overview.spec.ts",
+   "added",
+   178
+  ],
+  [
+   "src/modules/analysis/graph/branch-overview.ts",
+   "added",
+   522
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

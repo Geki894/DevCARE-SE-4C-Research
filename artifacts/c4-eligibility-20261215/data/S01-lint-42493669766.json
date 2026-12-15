@@ -1,0 +1,19 @@
+{
+ "v": 2,
+ "pr": "134",
+ "run": "42493669766",
+ "job": 128771200631,
+ "checkout": "f892adf7202779afc8650fc143ce8872542d7ed9",
+ "pr_ref": "134",
+ "lint_seen": true,
+ "eslint": true,
+ "architecture": false,
+ "diagnostics": [
+  {
+   "file": "test/integration/roster-import-isolation.integration-spec.ts",
+   "line": 210,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  }
+ ]
+}

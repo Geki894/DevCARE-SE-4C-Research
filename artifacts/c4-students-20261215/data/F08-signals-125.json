@@ -1,0 +1,26 @@
+[
+ {
+  "pr": 307,
+  "head": "e904ed7e3bba9ff7b98dd48c1afcfadb9b453a0a",
+  "events": [
+   "ReadyForReviewEvent"
+  ],
+  "checked": 5,
+  "truncated": false,
+  "lint": 0,
+  "codes": [],
+  "checks": [],
+  "annotations": 0
+ },
+ {
+  "pr": 308,
+  "head": "bcb9534cfce8ee46c42bb621ceac8b20a859483f",
+  "events": [],
+  "checked": 5,
+  "truncated": false,
+  "lint": 0,
+  "codes": [],
+  "checks": [],
+  "annotations": 0
+ }
+]

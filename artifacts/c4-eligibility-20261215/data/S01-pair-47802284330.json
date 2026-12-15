@@ -1,0 +1,68 @@
+{
+ "pr": "239",
+ "parents": [
+  "13258b42f90bf3ca1f25bf1e1444e3b1e3d393fa",
+  "9db872dce86e391a8d2eb8534f525a9afe119b70"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/change-classifier.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/analysis/classification/change-classifier-core.spec.ts",
+   "modified",
+   20
+  ],
+  [
+   "src/modules/analysis/classification/classifier-context.spec.ts",
+   "modified",
+   46
+  ],
+  [
+   "src/modules/analysis/classification/classifier-context.ts",
+   "modified",
+   77
+  ],
+  [
+   "src/modules/analysis/classification/classifier-job-selection.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.spec.ts",
+   "modified",
+   198
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.ts",
+   "modified",
+   207
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.spec.ts",
+   "modified",
+   126
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   101
+  ],
+  [
+   "test/integration/classifier-queue.integration-spec.ts",
+   "modified",
+   42
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   18
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

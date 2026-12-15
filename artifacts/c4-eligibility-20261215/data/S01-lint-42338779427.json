@@ -1,0 +1,49 @@
+{
+ "v": 2,
+ "pr": "128",
+ "run": "42338779427",
+ "job": 128301599365,
+ "checkout": "1b3f097342f6a202ae1734154137f04a2357c39b",
+ "pr_ref": "128",
+ "lint_seen": true,
+ "eslint": true,
+ "architecture": false,
+ "diagnostics": [
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 260,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 262,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-call"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 262,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-member-access"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 262,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-member-access"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 269,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 270,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  }
+ ]
+}

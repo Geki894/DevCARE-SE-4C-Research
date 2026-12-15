@@ -1,0 +1,52 @@
+{
+ "pr": "143",
+ "parents": [
+  "c089dc801ab7be6c4085c3984a28bedf30c68573",
+  "cd9bc0b52ce8bdcf059e469057f0925bfe8bf890"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/analysis.controller.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/analysis/analysis.service.spec.ts",
+   "modified",
+   204
+  ],
+  [
+   "src/modules/analysis/analysis.service.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   32
+  ],
+  [
+   "src/modules/contribution/dto/contribution-response.dto.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/queue/queue-attention.spec.ts",
+   "modified",
+   19
+  ],
+  [
+   "src/modules/queue/queue-attention.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/teams/lifecycle/team-code-activity.ts",
+   "modified",
+   4
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

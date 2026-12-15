@@ -1,0 +1,63 @@
+{
+ "pr": "261",
+ "parents": [
+  "7b60dc74502997cb42f83ec6b19f03aced9c854a",
+  "66ea95d83fe53060ea0feb17514f50bc7af953ab"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/pull-requests/pr-state-reconciler.service.spec.ts",
+   "added",
+   91
+  ],
+  [
+   "src/modules/pull-requests/pr-state-reconciler.service.ts",
+   "added",
+   112
+  ],
+  [
+   "src/modules/pull-requests/pull-requests.module.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/pull-requests/pull-requests.service.spec.ts",
+   "modified",
+   34
+  ],
+  [
+   "src/modules/pull-requests/pull-requests.service.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/webhooks/dto/github-webhook.dto.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/webhooks/webhook-recovery.spec.ts",
+   "modified",
+   44
+  ],
+  [
+   "src/modules/webhooks/webhooks.controller.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/webhooks/webhooks.service.ts",
+   "modified",
+   17
+  ],
+  [
+   "test/integration/webhook-state-recovery.integration-spec.ts",
+   "added",
+   185
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

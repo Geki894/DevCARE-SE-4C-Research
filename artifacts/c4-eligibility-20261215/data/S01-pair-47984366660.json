@@ -1,0 +1,97 @@
+{
+ "pr": "246",
+ "parents": [
+  "11914acaeab1c05b83bfcaee6fd8f1afb79354fd",
+  "64cfe2febc837070828eb07d8377bfa0e768c53f"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/graph/impact-graph-recovery.ts",
+   "added",
+   80
+  ],
+  [
+   "src/modules/internal-workers/execution/analysis-publication-barrier.ts",
+   "added",
+   16
+  ],
+  [
+   "src/modules/internal-workers/execution/analysis-run-completion.spec.ts",
+   "modified",
+   25
+  ],
+  [
+   "src/modules/internal-workers/execution/analysis-run-completion.ts",
+   "modified",
+   26
+  ],
+  [
+   "src/modules/internal-workers/execution/internal-worker-execution.service.spec.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/internal-workers/execution/internal-worker-execution.service.ts",
+   "modified",
+   371
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-projector.spec.ts",
+   "modified",
+   9
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-projector.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-scheduler.ts",
+   "modified",
+   17
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-evidence-transport.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/student-context/classification-retry.ts",
+   "added",
+   13
+  ],
+  [
+   "src/modules/student-context/dto/student-module-context.dto.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/student-context/module-experience.ts",
+   "modified",
+   9
+  ],
+  [
+   "src/modules/student-context/module-retry.spec.ts",
+   "modified",
+   71
+  ],
+  [
+   "src/modules/student-context/student-context.service.ts",
+   "modified",
+   87
+  ],
+  [
+   "test/integration/graph-publication.integration-spec.ts",
+   "added",
+   245
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   196
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

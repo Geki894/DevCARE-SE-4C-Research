@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"valid-typeof\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/passportxyz/passport/pull/3948",
+  "https://github.com/CatChen/eslint-suggestion-action/pull/7416",
+  "https://github.com/CatChen/eslint-suggestion-action/pull/7417",
+  "https://github.com/CatChen/eslint-suggestion-action/pull/7413",
+  "https://github.com/CatChen/eslint-suggestion-action/pull/7388",
+  "https://github.com/topsun-bot/topsun_dimos/pull/152"
+ ]
+}

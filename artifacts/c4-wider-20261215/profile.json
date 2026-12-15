@@ -1,0 +1,146 @@
+{
+ "R02": {
+  "total": 173,
+  "full": 138,
+  "consensus": 138,
+  "positive": 31,
+  "negative": 107,
+  "replay": 8,
+  "replay_pos": 1,
+  "replay_neg": 7,
+  "users": 6,
+  "by_user": [
+   3,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "R04": {
+  "total": 12,
+  "full": 12,
+  "consensus": 12,
+  "positive": 1,
+  "negative": 11,
+  "replay": 0,
+  "replay_pos": 0,
+  "replay_neg": 0,
+  "users": 0,
+  "by_user": []
+ },
+ "R05": {
+  "total": 13,
+  "full": 13,
+  "consensus": 13,
+  "positive": 0,
+  "negative": 13,
+  "replay": 2,
+  "replay_pos": 0,
+  "replay_neg": 2,
+  "users": 1,
+  "by_user": [
+   2
+  ]
+ },
+ "R06": {
+  "total": 44,
+  "full": 40,
+  "consensus": 40,
+  "positive": 3,
+  "negative": 37,
+  "replay": 25,
+  "replay_pos": 0,
+  "replay_neg": 25,
+  "users": 4,
+  "by_user": [
+   17,
+   5,
+   2,
+   1
+  ]
+ },
+ "R07": {
+  "total": 76,
+  "full": 76,
+  "consensus": 76,
+  "positive": 5,
+  "negative": 71,
+  "replay": 10,
+  "replay_pos": 0,
+  "replay_neg": 10,
+  "users": 4,
+  "by_user": [
+   6,
+   2,
+   1,
+   1
+  ]
+ },
+ "S01": {
+  "total": 63,
+  "full": 63,
+  "consensus": 63,
+  "positive": 53,
+  "negative": 10,
+  "replay": 58,
+  "replay_pos": 48,
+  "replay_neg": 10,
+  "users": 3,
+  "by_user": [
+   36,
+   18,
+   4
+  ]
+ },
+ "S02": {
+  "total": 164,
+  "full": 164,
+  "consensus": 164,
+  "positive": 118,
+  "negative": 46,
+  "replay": 160,
+  "replay_pos": 115,
+  "replay_neg": 45,
+  "users": 4,
+  "by_user": [
+   97,
+   40,
+   19,
+   4
+  ]
+ },
+ "all": {
+  "total": 545,
+  "full": 506,
+  "consensus": 506,
+  "positive": 211,
+  "negative": 295,
+  "replay": 263,
+  "replay_pos": 164,
+  "replay_neg": 99,
+  "users": 19,
+  "by_user": [
+   133,
+   40,
+   37,
+   17,
+   8,
+   6,
+   5,
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ }
+}

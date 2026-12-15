@@ -1,0 +1,51 @@
+[
+ {
+  "id": 110863351528,
+  "job": "quality",
+  "state": "failure",
+  "steps": [
+   {
+    "n": 11,
+    "state": "success",
+    "step": "Run npm run format:check"
+   },
+   {
+    "n": 12,
+    "state": "failure",
+    "step": "Run npm run lint"
+   }
+  ],
+  "annotations": [
+   {
+    "path": ".github",
+    "line": 2,
+    "level": "warning",
+    "rule": [
+     "setup-node",
+     "deprecation-of-node-20-on-github-actions-runners"
+    ]
+   },
+   {
+    "path": ".github",
+    "line": 33,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/teams/team-history.service.spec.ts",
+    "line": 2,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": ".github",
+    "line": 1,
+    "level": "notice",
+    "rule": [
+     "ubuntu-latest",
+     "runner-images"
+    ]
+   }
+  ]
+ }
+]

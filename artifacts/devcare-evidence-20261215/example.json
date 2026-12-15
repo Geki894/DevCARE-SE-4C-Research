@@ -1,0 +1,172 @@
+{
+  "id": "5ae60ce20dd3c67",
+  "repo": "F04",
+  "pr": 32,
+  "opened": "2026-10-16T11:08:07Z",
+  "version": "review-evidence-v2-research",
+  "priorityLines": 201,
+  "c1": {
+    "plus": 178,
+    "minus": 23,
+    "churn": 201,
+    "position": {
+      "less": 360,
+      "equal": 0,
+      "n": 613,
+      "percent": 58.727569331158236
+    }
+  },
+  "c2": {
+    "cc": 82,
+    "functions": 15,
+    "position": {
+      "less": 375,
+      "equal": 1,
+      "n": 613,
+      "percent": 61.256117455138664
+    }
+  },
+  "c3": {
+    "flag": 1,
+    "findings": [
+      {
+        "path": "src/pages/member/memberships/MemberOfferSection.jsx",
+        "rule": "no-nested-ternary",
+        "base": 0,
+        "head": 1,
+        "lines": [
+          73
+        ]
+      }
+    ]
+  },
+  "c4": {
+    "prior": 3,
+    "positive": 2
+  },
+  "rank": 7,
+  "size": 16,
+  "parts": [
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      145,
+      0
+    ],
+    [
+      "src/pages/member/memberships/MyPlanPage.jsx",
+      13,
+      22
+    ],
+    [
+      "src/pages/public/login/LoginPage.jsx",
+      20,
+      1
+    ]
+  ],
+  "nodes": [
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      26,
+      145,
+      5
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      31,
+      41,
+      2
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      43,
+      45,
+      1
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      47,
+      47,
+      1
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      48,
+      48,
+      1
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      51,
+      58,
+      1
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      52,
+      52,
+      2
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      54,
+      56,
+      2
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      84,
+      140,
+      10
+    ],
+    [
+      "src/pages/member/memberships/MemberOfferSection.jsx",
+      120,
+      124,
+      3
+    ],
+    [
+      "src/pages/member/memberships/MyPlanPage.jsx",
+      69,
+      135,
+      7
+    ],
+    [
+      "src/pages/member/memberships/MyPlanPage.jsx",
+      137,
+      231,
+      16
+    ],
+    [
+      "src/pages/public/login/LoginPage.jsx",
+      43,
+      56,
+      6
+    ],
+    [
+      "src/pages/public/login/LoginPage.jsx",
+      58,
+      241,
+      23
+    ],
+    [
+      "src/pages/public/login/LoginPage.jsx",
+      108,
+      123,
+      2
+    ]
+  ],
+  "priorDates": [
+    [
+      "2026-10-15T06:24:34Z",
+      1
+    ],
+    [
+      "2026-10-15T06:44:35Z",
+      1
+    ],
+    [
+      "2026-10-16T10:52:19Z",
+      0
+    ]
+  ]
+}

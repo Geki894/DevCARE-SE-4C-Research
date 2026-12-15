@@ -1,0 +1,67 @@
+{
+ "v": 2,
+ "pr": "93",
+ "run": "39151635166",
+ "job": 117746309268,
+ "checkout": "ce97ba00c94c9e106e053fd65d31f9d55122217d",
+ "pr_ref": "93",
+ "lint_seen": true,
+ "eslint": true,
+ "architecture": false,
+ "diagnostics": [
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 50,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  },
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 72,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  },
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 93,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  },
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 118,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  },
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 141,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  },
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 171,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  },
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 188,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  },
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 199,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  },
+  {
+   "file": "src/modules/teacher-review-catalog/teacher-review-catalog.service.spec.ts",
+   "line": 206,
+   "level": "warning",
+   "rule": "@typescript-eslint/no-unsafe-argument"
+  }
+ ]
+}

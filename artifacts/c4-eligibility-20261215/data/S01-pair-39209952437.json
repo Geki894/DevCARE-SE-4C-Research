@@ -1,0 +1,62 @@
+{
+ "pr": "94",
+ "parents": [
+  "1ae136b63b5b38aec460010eb12992bcb53012f4",
+  "6763debd0fbb7eacdc04eef5482125f3c862949e"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/errors/error-catalog.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/common/errors/error-response.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/integrations/github-provisioning.adapter.spec.ts",
+   "modified",
+   35
+  ],
+  [
+   "src/modules/integrations/github-provisioning.adapter.ts",
+   "modified",
+   28
+  ],
+  [
+   "src/modules/teams/repository-naming.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/teams/team-repository-proposal.service.spec.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/teams/team-repository-proposal.service.ts",
+   "modified",
+   9
+  ],
+  [
+   "src/modules/teams/team-review.service.spec.ts",
+   "added",
+   46
+  ],
+  [
+   "src/modules/teams/team-review.service.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/teams/teams-academic.controller.ts",
+   "modified",
+   5
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

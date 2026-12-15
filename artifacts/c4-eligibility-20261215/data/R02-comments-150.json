@@ -1,0 +1,82 @@
+{
+ "182": {
+  "checked": 16,
+  "hits": {},
+  "more": false
+ },
+ "187": {
+  "checked": 6,
+  "hits": {},
+  "more": false
+ },
+ "177": {
+  "checked": 5,
+  "hits": {},
+  "more": false
+ },
+ "173": {
+  "checked": 8,
+  "hits": {},
+  "more": false
+ },
+ "172": {
+  "checked": 6,
+  "hits": {
+   "eslint": 1
+  },
+  "more": false
+ },
+ "171": {
+  "checked": 4,
+  "hits": {},
+  "more": false
+ },
+ "167": {
+  "checked": 6,
+  "hits": {},
+  "more": false
+ },
+ "161": {
+  "checked": 7,
+  "hits": {},
+  "more": false
+ },
+ "163": {
+  "checked": 5,
+  "hits": {},
+  "more": false
+ },
+ "149": {
+  "checked": 6,
+  "hits": {},
+  "more": false
+ },
+ "91": {
+  "checked": 23,
+  "hits": {},
+  "more": false
+ },
+ "134": {
+  "checked": 5,
+  "hits": {},
+  "more": false
+ },
+ "109": {
+  "checked": 20,
+  "hits": {
+   "lint": 1,
+   "linting": 1
+  },
+  "more": false
+ },
+ "142": {
+  "checked": 9,
+  "hits": {},
+  "more": false
+ },
+ "140": {
+  "checked": 5,
+  "hits": {},
+  "more": false
+ }
+}

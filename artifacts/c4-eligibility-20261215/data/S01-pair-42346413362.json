@@ -1,0 +1,22 @@
+{
+ "pr": "131",
+ "parents": [
+  "19a54ae4ce88a4e1052b09d2077e1cc415b7cc48",
+  "c224366e48679445143853824cf7c4e1a996dcff"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/teams/repositories/team-repository-proposal.service.spec.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/teams/repositories/team-repository-proposal.service.ts",
+   "modified",
+   5
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

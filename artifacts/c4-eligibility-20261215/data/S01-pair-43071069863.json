@@ -1,0 +1,92 @@
+{
+ "pr": "140",
+ "parents": [
+  "a2b673437fb3ec6f50e0438815f639b5eecc6f10",
+  "34d670d35312621734425aad2a6bc4159289d1a0"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/analysis.controller.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/analysis/analysis.module.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/analysis/analysis.service.spec.ts",
+   "modified",
+   234
+  ],
+  [
+   "src/modules/analysis/analysis.service.ts",
+   "modified",
+   590
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.spec.ts",
+   "modified",
+   69
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.ts",
+   "modified",
+   66
+  ],
+  [
+   "src/modules/analysis/classification/content-classifier-model-lease.service.ts",
+   "added",
+   117
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.spec.ts",
+   "modified",
+   81
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   195
+  ],
+  [
+   "src/modules/analysis/dto/analysis-graph-query.dto.ts",
+   "modified",
+   50
+  ],
+  [
+   "src/modules/analysis/dto/analysis-graph-response.dto.ts",
+   "modified",
+   38
+  ],
+  [
+   "src/modules/auth/auth.service.spec.ts",
+   "modified",
+   74
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   27
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.spec.ts",
+   "modified",
+   34
+  ],
+  [
+   "src/modules/contribution/contribution.controller.spec.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/contribution/contribution.controller.ts",
+   "modified",
+   8
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

@@ -1,0 +1,10 @@
+{
+  "status": "UNDETERMINED",
+  "score": null,
+  "level": null,
+  "confidence": null,
+  "reasonCodes": [
+    "HISTORY_UNAVAILABLE"
+  ],
+  "convention": null
+}

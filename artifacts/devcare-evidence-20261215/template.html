@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevCARE-SE · Đối chiếu từng PR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#172f36;font:16px/1.5 system-ui,sans-serif}header{background:#102f35;color:#fff}main,.bar{width:min(1050px,94%);margin:auto;padding:24px 0}.bar,nav,.grid,.lead{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.bar{justify-content:space-between}.bar strong{letter-spacing:.08em}.bar span{color:#a9e1d9}h1{font-size:clamp(27px,4vw,39px);line-height:1.2;letter-spacing:-.03em;margin:0 0 12px}h2{font-size:18px;margin:0}nav{margin:20px 0}select{color:inherit;font:inherit;background:white;padding:9px 18px;border:1px solid #94a7a6;border-radius:8px}label{display:grid;gap:5px;font-size:14px;font-weight:600}label:last-child{flex:1}article,.lead{padding:20px;background:white;border-radius:14px;border:1px solid #dce3e0;min-width:0}.lead{background:#16464b;color:white;justify-content:space-between}.grid{align-items:stretch;display:grid;grid-template-columns:1fr 1fr;margin:16px 0}.n{display:block;font-size:28px;font-weight:650;margin:10px 0;color:#096960}.lead .n{color:#98ebcf;margin:0}.dim,small{color:#506971}p{margin:8px 0}details{margin-top:12px}summary{cursor:pointer;font-weight:600;color:#156861}li{overflow-wrap:anywhere;padding:5px 0;border-bottom:1px solid #e5eae6}ul{padding-left:18px;max-height:240px;overflow:auto;font-size:14px}.tag{font-size:13px;letter-spacing:.05em;text-transform:uppercase}footer{margin-top:18px;font-size:14px;color:#49636a}@media(max-width:670px){.grid{grid-template-columns:1fr}label{min-width:100%}article{padding:16px}}
+</style>
+<header><div class="bar"><strong>DevCARE-SE</strong><span>Nghiên cứu hồi cứu · 629 PR / 11 kho</span></div></header>
+<main><h1>Vì sao PR này được ưu tiên?</h1>
+<div class="dim">Xếp theo số dòng thêm và xóa trong phạm vi JS/TS của V1. Khi bằng nhau, ưu tiên PR mở trước rồi đến số PR nhỏ hơn.</div>
+<nav><label>Kho sinh viên<select id="group"></select></label><label>Pull request theo thứ tự ưu tiên<select id="item"></select></label></nav>
+<section id="content" aria-live="polite"></section>
+<footer>Dữ liệu nghiên cứu nội bộ · Các PR được xếp lại theo toàn kỳ trong từng kho. Vị trí phân vị dùng các kho còn lại, có thể gồm PR diễn ra sau. Tỷ lệ lịch sử chỉ dùng PR đã merge trước lúc mở. Mọi nhãn đều do chương trình xác định hồi cứu. Không dùng kết quả này để quy lỗi hoặc chấm điểm cá nhân.</footer></main>
+<script>
+const data=/*DATA*/;
+const $=x=>document.getElementById(x),el=(tag,s,cls)=>{const e=document.createElement(tag);if(s!==undefined)e.textContent=s;if(cls)e.className=cls;return e}
+const group=$('group'),pick=$('item'),content=$('content')
+const option=(p,k,v)=>{const item=el('option',v);item.value=k;p.append(item)}
+for(const g of [...new Set(data.map(x=>x.repo))].sort())option(group,g,g)
+function setup(){pick.replaceChildren();for(const x of data.filter(x=>x.repo===group.value).sort((a,b)=>a.rank-b.rank))option(pick,x.id,'PR #'+x.pr+'  ·  '+x.priorityLines+' dòng  ·  Hạng '+x.rank);render()}
+function render(){
+const x=data.find(t=>t.id===pick.value),a=x.c1,b=x.c2,c=x.c3,d=x.c4
+const lead=el('div',undefined,'lead'),box=el('div'),grid=el('div',undefined,'grid')
+box.append(el('div',x.repo+'  /  PR #'+x.pr,'tag'),el('div','Hạng '+x.rank+' / '+x.size,'n'));lead.append(box,el('div',a.plus+' dòng thêm + '+a.minus+' dòng xóa = '+a.churn+' dòng','n'))
+content.replaceChildren(lead,grid)
+function card(title,val,msg){const p=el('article');p.append(el('h2',title),el('div',val,'n'),el('p',msg));grid.append(p);return p}
+function list(card,name,lines){if(!lines.length)return;const d=el('details'),u=el('ul');for(const s of lines)u.append(el('li',s));d.append(el('summary',name),u);card.append(d)}
+function position(m){return '('+m.less+' thấp hơn + ½ × '+m.equal+' bằng) / '+m.n+' PR ở 10 kho khác = '+m.percent.toFixed(2).replace('.',',')+'%.'}
+const one=card('C1 · Quy mô thay đổi',a.churn+' dòng',position(a.position))
+list(one,'Đối chiếu '+x.parts.length+' file',x.parts.map(([p,i,j])=>p+' · +'+i+' / −'+j))
+const two=card('C2 · Độ phức tạp của hàm',b.cc+' điểm / '+b.functions+' hàm',b.functions?position(b.position):'Không có hàm giao dòng thêm. Tổng rỗng bằng 0.')
+list(two,'Xem vị trí và điểm từng hàm',x.nodes.map(([p,i,j,k])=>p+' · dòng '+i+'–'+j+' · '+k+' điểm'))
+const three=card('C3 · Bằng chứng theo quy ước',c.flag?c.findings.length+' cặp file và rule':'Chưa thấy mức tăng theo V1','Số vi phạm trong cùng file phải tăng và có vị trí bắt đầu trên dòng thêm. Phạm vi gồm curly, no-nested-ternary và object-shorthand.')
+list(three,'Xem BASE, HEAD và dòng thêm',c.findings.map(f=>f.rule+' · '+f.path+' · '+f.base+' → '+f.head+' · dòng '+f.lines.join(', ')))
+const four=card('C4 · Lịch sử tác giả',d.positive+' / '+d.prior+' PR trước','Số PR có nhãn V1 dương trong lịch sử đủ điều kiện của cùng tài khoản ở kho này. Không cộng điểm vào PR mới.')
+list(four,'Xem các lần merge trước',x.priorDates.map(([t,y])=>t+' · '+(y?'Có mức tăng':'Không ghi nhận theo V1')))
+content.append(el('small','Chỉ C1 quyết định thứ tự. Phân vị cho biết vị trí tương đối của một đại lượng. Không suy ra xác suất có lỗi. Mã đối chiếu '+x.id+' · Mở lúc '+x.opened))
+}
+group.onchange=setup;pick.onchange=render;group.value='F04';setup();pick.value='5ae60ce20dd3c67';render()
+</script></html>

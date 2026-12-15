@@ -1,0 +1,23 @@
+{
+ "q": "\"CS3216\" \"NUS\" in:readme is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 3,
+ "rows": [
+  {
+   "nameWithOwner": "qreoct/runstarter",
+   "description": "🏃‍♂️🏆 Turn your Miles into Smiles 🏆🏃‍♀️",
+   "isFork": false,
+   "diskUsage": 23698,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 28
+   },
+   "createdAt": "2023-10-11T06:03:50Z",
+   "pushedAt": "2023-11-22T15:58:56Z"
+  }
+ ]
+}

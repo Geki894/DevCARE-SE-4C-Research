@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"no-async-promise-executor\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/Countly/countly-sdk-js/pull/129",
+  "https://github.com/Countly/countly-sdk-js/pull/103",
+  "https://github.com/Inkdpixels/commit-analyzer/pull/6",
+  "https://github.com/rss-school-team-2023Q3/eCommerce-Application/pull/3",
+  "https://github.com/grouparoo/grouparoo/pull/3077",
+  "https://github.com/mainrs/blessed-grid-layout/pull/8"
+ ]
+}

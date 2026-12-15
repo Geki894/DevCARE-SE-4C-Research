@@ -1,0 +1,74 @@
+[
+ {
+  "id": "CONV-001",
+  "url": "https://github.com/eslint/eslint/pull/21547",
+  "actor": "User",
+  "inspected": 13,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-001",
+  "url": "https://github.com/EyeSeeTea/dhis2-app-skeleton/pull/123",
+  "actor": "User",
+  "inspected": 4,
+  "literal": 2,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-001",
+  "url": "https://github.com/eslint/eslint/pull/21593",
+  "actor": "User",
+  "inspected": 12,
+  "literal": 2,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-002",
+  "url": "https://github.com/eslint/eslint/pull/21593",
+  "actor": "User",
+  "inspected": 12,
+  "literal": 2,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-010",
+  "url": "https://github.com/eslint/eslint/pull/21593",
+  "actor": "User",
+  "inspected": 12,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-001",
+  "url": "https://github.com/CatChen/eslint-suggestion-action/pull/7422",
+  "actor": "User",
+  "inspected": 14,
+  "literal": 7,
+  "anchored": 7,
+  "head": 7
+ },
+ {
+  "id": "CONV-001",
+  "url": "https://github.com/CatChen/eslint-suggestion-action/pull/7363",
+  "actor": "User",
+  "inspected": 9,
+  "literal": 7,
+  "anchored": 7,
+  "head": 7
+ },
+ {
+  "id": "CONV-001",
+  "url": "https://github.com/X-oss-byte/Svgr/pull/46",
+  "actor": "User",
+  "inspected": 3,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ }
+]

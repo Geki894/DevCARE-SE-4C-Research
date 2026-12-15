@@ -1,0 +1,52 @@
+{
+ "pr": "166",
+ "parents": [
+  "f1e374bc1948cc80c5dc762995ed7a8854363b09",
+  "afb0a4518691846d68bcc93fae0aa443508cdfef"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/academic.service.spec.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/student-context/dto/student-technology-context.dto.ts",
+   "added",
+   40
+  ],
+  [
+   "src/modules/student-context/student-context.controller.spec.ts",
+   "modified",
+   26
+  ],
+  [
+   "src/modules/student-context/student-context.controller.ts",
+   "modified",
+   23
+  ],
+  [
+   "src/modules/student-context/student-context.service.ts",
+   "modified",
+   14
+  ],
+  [
+   "src/modules/student-context/technology-experience.spec.ts",
+   "added",
+   58
+  ],
+  [
+   "src/modules/student-context/technology-experience.ts",
+   "added",
+   227
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   108
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

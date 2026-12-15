@@ -1,0 +1,24 @@
+{
+ "pr": "71",
+ "parents": [
+  "05ee8ed40583902d471e1f0c1a69ff2c42ba3380",
+  "1deb4b1191f3df5ccb5f5fc5c1f42de5ab594668"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/teacher-review/teacher-review.controller.ts",
+   "modified",
+   4
+  ]
+ ],
+ "matched": [
+  {
+   "file": "src/modules/teacher-review/teacher-review.controller.ts",
+   "line": 239,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-call"
+  }
+ ],
+ "config": []
+}

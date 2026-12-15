@@ -1,0 +1,1 @@
+import {useState} from "react"; export function Panel({open}){if(!open)return null;const [n]=useState(0);return n;}

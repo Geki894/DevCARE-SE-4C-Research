@@ -1,0 +1,13 @@
+{
+ "n": 629,
+ "distinct_changes": 629,
+ "for_review": 701,
+ "history_only": 72,
+ "distinct_by_variant": {
+  "A": 435,
+  "B": 334,
+  "C": 128,
+  "D_single": 229
+ },
+ "groups_with_both": 11
+}

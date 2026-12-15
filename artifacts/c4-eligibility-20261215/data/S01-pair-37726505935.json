@@ -1,0 +1,32 @@
+{
+ "pr": "62",
+ "parents": [
+  "f646b51a6ebc057cec3146c2cf40740204f00278",
+  "22c8e1510da26a8f7837043b06d298dfe7ca8467"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.spec.ts",
+   "modified",
+   111
+  ],
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.ts",
+   "modified",
+   11
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.spec.ts",
+   "modified",
+   83
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   12
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

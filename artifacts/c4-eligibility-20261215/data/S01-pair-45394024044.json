@@ -1,0 +1,83 @@
+{
+ "pr": "185",
+ "parents": [
+  "5c967c054cc0796c27c7e08ca37c1a5f44c2d290",
+  "cc9525f1cc8ca1d1d716badd3e2138343cefe6e1"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/academic-response-mappers.ts",
+   "modified",
+   41
+  ],
+  [
+   "src/modules/academic/academic.service.spec.ts",
+   "modified",
+   123
+  ],
+  [
+   "src/modules/academic/academic.service.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/academic/classes/academic.controller.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/academic/courses/academic-course-application.ts",
+   "modified",
+   21
+  ],
+  [
+   "src/modules/academic/dto/academic-response.dto.ts",
+   "modified",
+   19
+  ],
+  [
+   "src/modules/academic/dto/academic.dto.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/academic/enrollment/academic-enrollment-application.ts",
+   "modified",
+   88
+  ],
+  [
+   "src/modules/notifications/internal-inbox.service.ts",
+   "modified",
+   133
+  ],
+  [
+   "src/modules/teams/sanctions/student-status.canonical.spec.ts",
+   "modified",
+   25
+  ],
+  [
+   "src/modules/teams/sanctions/student-status.controller.ts",
+   "modified",
+   23
+  ],
+  [
+   "src/modules/teams/sanctions/student-status.service.spec.ts",
+   "modified",
+   146
+  ],
+  [
+   "src/modules/teams/sanctions/student-status.service.ts",
+   "modified",
+   149
+  ],
+  [
+   "test/integration/course-github-organization.integration-spec.ts",
+   "modified",
+   14
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

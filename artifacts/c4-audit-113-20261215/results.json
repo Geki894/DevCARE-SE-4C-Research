@@ -1,0 +1,67 @@
+{
+ "flag": {
+  "n": 58,
+  "files": 590,
+  "errors": 0,
+  "positive": 34,
+  "negative": 24,
+  "agree": 58,
+  "exact_triplet": 58,
+  "changed_histogram": 0,
+  "different_bits": 0,
+  "changed_anchors": 2,
+  "file_rule_differences": 0
+ },
+ "random": {
+  "n": 55,
+  "files": 250,
+  "errors": 0,
+  "positive": 25,
+  "negative": 30,
+  "agree": 55,
+  "exact_triplet": 55,
+  "changed_histogram": 0,
+  "different_bits": 0,
+  "changed_anchors": 0,
+  "file_rule_differences": 0
+ },
+ "remaining": {
+  "n": 588,
+  "files": 3183,
+  "errors": 0,
+  "positive": 252,
+  "negative": 336,
+  "agree": 588,
+  "exact_triplet": 588,
+  "changed_histogram": 0,
+  "different_bits": 0,
+  "changed_anchors": 0,
+  "file_rule_differences": 0
+ },
+ "audit": {
+  "n": 113,
+  "files": 840,
+  "errors": 0,
+  "positive": 59,
+  "negative": 54,
+  "agree": 113,
+  "exact_triplet": 113,
+  "changed_histogram": 0,
+  "different_bits": 0,
+  "changed_anchors": 2,
+  "file_rule_differences": 0
+ },
+ "all": {
+  "n": 701,
+  "files": 4023,
+  "errors": 0,
+  "positive": 311,
+  "negative": 390,
+  "agree": 701,
+  "exact_triplet": 701,
+  "changed_histogram": 0,
+  "different_bits": 0,
+  "changed_anchors": 2,
+  "file_rule_differences": 0
+ }
+}

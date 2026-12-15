@@ -1,0 +1,47 @@
+{
+ "pr": "165",
+ "parents": [
+  "27e9f4a7218867c0fa0cd96a84603edfdc29c43a",
+  "21179e9c2dd1cabf24bcbd2917bebe8acfedfcc3"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/academic-response-mappers.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/contribution/contribution-delivery.spec.ts",
+   "modified",
+   65
+  ],
+  [
+   "src/modules/contribution/contribution-score-reconciler.service.ts",
+   "added",
+   88
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   90
+  ],
+  [
+   "src/modules/contribution/contribution.module.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/student-context/student-context.service.spec.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/modules/student-context/student-context.service.ts",
+   "modified",
+   12
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

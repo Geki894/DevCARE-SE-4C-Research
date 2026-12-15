@@ -1,0 +1,15 @@
+﻿id,rule,findings,prs
+CONV-001,array-callback-return,0,0
+CONV-002,no-unreachable,0,0
+CONV-003,no-unsafe-finally,0,0
+CONV-004,no-unsafe-optional-chaining,0,0
+CONV-005,no-constant-binary-expression,0,0
+CONV-006,no-dupe-else-if,0,0
+CONV-007,valid-typeof,0,0
+CONV-008,use-isnan,0,0
+CONV-009,constructor-super,0,0
+CONV-010,no-this-before-super,0,0
+CONV-011,no-async-promise-executor,0,0
+CONV-012,react-hooks/rules-of-hooks,2,1
+ASYNC-001,@typescript-eslint/no-misused-promises,0,0
+ASYNC-002,@typescript-eslint/no-floating-promises,0,0

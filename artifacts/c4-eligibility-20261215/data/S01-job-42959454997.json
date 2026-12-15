@@ -1,0 +1,63 @@
+[
+ {
+  "id": 130322260822,
+  "job": "quality",
+  "state": "failure",
+  "steps": [
+   {
+    "n": 11,
+    "state": "success",
+    "step": "Run npm run format:check"
+   },
+   {
+    "n": 12,
+    "state": "failure",
+    "step": "Run npm run lint"
+   }
+  ],
+  "annotations": [
+   {
+    "path": ".github",
+    "line": 2,
+    "level": "warning",
+    "rule": [
+     "setup-node",
+     "deprecation-of-node-20-on-github-actions-runners"
+    ]
+   },
+   {
+    "path": ".github",
+    "line": 30,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/auth/auth.service.spec.ts",
+    "line": 126,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/auth/auth.service.spec.ts",
+    "line": 122,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/auth/auth.service.spec.ts",
+    "line": 118,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": ".github",
+    "line": 1,
+    "level": "notice",
+    "rule": [
+     "ubuntu-latest",
+     "runner-images"
+    ]
+   }
+  ]
+ }
+]

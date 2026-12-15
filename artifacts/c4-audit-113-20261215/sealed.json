@@ -1,0 +1,13 @@
+{
+ "probe.py": "773c50955fd4d4c1761888d4146ea92028b2920bcbdcd51d7dfd6334a5354b87",
+ "method.md": "439bdd2597d3328f1acc5365fb277ad6f505c71f4dbb59924db033c18f74160d",
+ "swc.cjs": "343ffe4a2857a517f9a9dfcd95ecefe135c88a154c105e34159b6c4c5d5a5a75",
+ "package-lock.json": "b87dd5b8cdeeb4918b5aac78fa1b631cbf81d2d537ceec635766bdd68d78468f",
+ "diffs.json": "c66828f9e1f46bb7545f6e4abe2dc9d17ad0e9ca0fd4c3506b56f67d68112f01",
+ "locations.json": "02c05c3d7fffe9d6cdc964d7853dc02bdced92d870ff44385a9ac87bb7c5eaf6",
+ "predictions.csv": "b69e216369a21b88c2a0fe9ff1b61e742efce906574b15ab23946b55471cb6d1",
+ "evidence.csv": "9b5390239258b084ab1f407c5b717d4f9edbedde34b701adf111905d838e2f3e",
+ "errors.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+ "..\\c4-reference-20261215\\inputs.csv": "23a05d1730e4f238eb00dac90aaf67b3b479d19e3a742bbf3a91e00576b1a7cf",
+ "..\\c4-reference-20261215\\PROTOCOL.md": "1f16c09569651df3bb57192bb9b2f223faf69a6a1d2620b7f0e81fe05552cbf5"
+}

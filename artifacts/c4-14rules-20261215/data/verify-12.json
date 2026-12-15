@@ -1,0 +1,65 @@
+[
+ {
+  "id": "CONV-003",
+  "url": "https://github.com/timbal-ai/timbal-sdk/pull/45",
+  "actor": "User",
+  "inspected": 2,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-003",
+  "url": "https://github.com/criisspl/buscador-ofertas/pull/47",
+  "actor": "User",
+  "inspected": 9,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-006",
+  "url": "https://github.com/criisspl/buscador-ofertas/pull/47",
+  "actor": "User",
+  "inspected": 9,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-003",
+  "url": "https://github.com/DACS-Agent-commerce/dacs-sdk/pull/2507",
+  "actor": "User",
+  "inspected": 1,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-003",
+  "url": "https://github.com/opensearch-project/index-management-dashboards-plugin/pull/930",
+  "actor": "User",
+  "inspected": 25,
+  "literal": 2,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-003",
+  "url": "https://github.com/Binary-Balance/seshat/pull/362",
+  "actor": "User",
+  "inspected": 1,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-004",
+  "url": "https://github.com/KyleMit/Splotch/pull/3188",
+  "actor": "Bot",
+  "inspected": 2,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ }
+]

@@ -1,0 +1,4 @@
+{
+  "version": "review-budget-v1",
+  "fractions": { "TOP_10": 0.1, "TOP_20": 0.2 }
+}

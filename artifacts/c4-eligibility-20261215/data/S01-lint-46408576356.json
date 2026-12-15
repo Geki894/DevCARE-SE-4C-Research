@@ -1,0 +1,20 @@
+{
+ "v": 2,
+ "pr": "203",
+ "run": "46408576356",
+ "job": 141813209677,
+ "checkout": "642adb9a4c66fa145da3d2ce674f43c7f87dd339",
+ "pr_ref": "203",
+ "lint_seen": true,
+ "eslint": true,
+ "architecture": false,
+ "diagnostics": [
+  {
+   "file": "src/modules/contribution/contribution.service.spec.ts",
+   "line": 326,
+   "level": "error",
+   "rule": "@typescript-eslint/unbound-method"
+  }
+ ],
+ "multiline_checked": true
+}

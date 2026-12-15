@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"constructor-super\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/s3ntin3l8/visual-kit/pull/71",
+  "https://github.com/flutter/packages/pull/13565",
+  "https://github.com/oxc-project/oxc/pull/30382",
+  "https://github.com/riendeau/spades-game/pull/495",
+  "https://github.com/alphagov/govuk-frontend/pull/7714",
+  "https://github.com/pygame-community/pygame-ce/pull/4047"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"no-unreachable\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/repowise-dev/repowise/pull/7253",
+  "https://github.com/eslint/eslint/pull/21593",
+  "https://github.com/aprian1337/deras/pull/63",
+  "https://github.com/NexusGPT/driftbench/pull/1504",
+  "https://github.com/ghokun/coyote/pull/218",
+  "https://github.com/oxc-project/oxc/pull/29008"
+ ]
+}

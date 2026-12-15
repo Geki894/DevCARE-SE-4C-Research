@@ -1,0 +1,56 @@
+[
+ {
+  "id": "CONV-010",
+  "url": "https://github.com/oxc-project/oxc/pull/28476",
+  "actor": "User",
+  "inspected": 1,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-010",
+  "url": "https://github.com/monstar-lab-oss/ml-frontend/pull/1208",
+  "actor": "User",
+  "inspected": 29,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-010",
+  "url": "https://github.com/mtourj/React-UI-Components/pull/1",
+  "actor": "User",
+  "inspected": 6,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-011",
+  "url": "https://github.com/Countly/countly-sdk-js/pull/129",
+  "actor": "User",
+  "inspected": 4,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-011",
+  "url": "https://github.com/Countly/countly-sdk-js/pull/103",
+  "actor": "User",
+  "inspected": 3,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-011",
+  "url": "https://github.com/Inkdpixels/commit-analyzer/pull/6",
+  "actor": "Bot",
+  "inspected": 3,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ }
+]

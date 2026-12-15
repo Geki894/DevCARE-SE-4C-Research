@@ -1,0 +1,34 @@
+{
+ "pr": "134",
+ "parents": [
+  "3a36d4fd0a38cf4f35a85cda7e837468dbaaa28d",
+  "a36bae8e45228f2e2293263b178aca5de6992592"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/roster/roster-import-admission.ts",
+   "modified",
+   20
+  ],
+  [
+   "src/modules/academic/roster/roster-import-execution.ts",
+   "modified",
+   50
+  ],
+  [
+   "test/integration/roster-import-isolation.integration-spec.ts",
+   "modified",
+   34
+  ]
+ ],
+ "matched": [
+  {
+   "file": "test/integration/roster-import-isolation.integration-spec.ts",
+   "line": 210,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  }
+ ],
+ "config": []
+}

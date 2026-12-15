@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"array-callback-return\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/eslint/eslint/pull/21547",
+  "https://github.com/EyeSeeTea/dhis2-app-skeleton/pull/123",
+  "https://github.com/eslint/eslint/pull/21593",
+  "https://github.com/CatChen/eslint-suggestion-action/pull/7422",
+  "https://github.com/CatChen/eslint-suggestion-action/pull/7363",
+  "https://github.com/X-oss-byte/Svgr/pull/46"
+ ]
+}

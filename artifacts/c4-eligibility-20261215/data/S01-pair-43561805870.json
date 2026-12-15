@@ -1,0 +1,22 @@
+{
+ "pr": "148",
+ "parents": [
+  "79aa3a4d12d10c27473a7c2aad5f445d7d82301c",
+  "ec4c0fda130f018b0bd6e8e3ccc7ec67dffce095"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/tasks/task-progress-quality.service.spec.ts",
+   "modified",
+   9
+  ],
+  [
+   "src/modules/tasks/task-progress-quality.service.ts",
+   "modified",
+   41
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

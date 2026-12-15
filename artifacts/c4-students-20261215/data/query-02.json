@@ -1,0 +1,465 @@
+{
+ "q": "\"FPT University\" \"capstone\" in:readme is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 55,
+ "rows": [
+  {
+   "nameWithOwner": "huyhoang-doit/AuctionWebApp_FE",
+   "description": "⚖️ Front End - Jewelry Auction web app - Capstone project of semester 5 in FPT University 📘📙📗",
+   "isFork": false,
+   "diskUsage": 35150,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 168
+   },
+   "createdAt": "2024-05-19T04:47:46Z",
+   "pushedAt": "2026-10-09T11:11:27Z"
+  },
+  {
+   "nameWithOwner": "bentran1vn/MINION-ESMS-BACKEND-EXAM_SCHEDULE_MANAGEMENT_SYSTEM",
+   "description": "Exam Schedule Managerment System For HCM FPTU",
+   "isFork": false,
+   "diskUsage": 19517,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 356
+   },
+   "createdAt": "2023-10-01T09:49:18Z",
+   "pushedAt": "2023-12-16T10:40:20Z"
+  },
+  {
+   "nameWithOwner": "SmartAutomatedCarWash/Smart-Automated-Car-Wash-Management-System",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 34955,
+   "defaultBranchRef": {
+    "name": "dev"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 279
+   },
+   "createdAt": "2026-05-16T00:25:37Z",
+   "pushedAt": "2026-08-23T19:23:31Z"
+  },
+  {
+   "nameWithOwner": "bkhang1603/ESMS",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 1268,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 230
+   },
+   "createdAt": "2023-10-01T13:50:19Z",
+   "pushedAt": "2023-12-05T02:42:57Z"
+  },
+  {
+   "nameWithOwner": "jayykioh/TRAVYY-touring-website",
+   "description": "Travyy - our project assignment, production version is out now,",
+   "isFork": false,
+   "diskUsage": 29747,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 88
+   },
+   "createdAt": "2025-09-12T03:33:19Z",
+   "pushedAt": "2026-03-10T02:57:29Z"
+  },
+  {
+   "nameWithOwner": "FU-CAPSTONE-SU2025/Front-end",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 10912,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 87
+   },
+   "createdAt": "2025-05-19T21:31:53Z",
+   "pushedAt": "2025-09-04T10:15:04Z"
+  },
+  {
+   "nameWithOwner": "reqkuiem/dtms-mobile",
+   "description": "Mobile Repository for my Capstone Project - Dog Training Management System.",
+   "isFork": false,
+   "diskUsage": 717,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 57
+   },
+   "createdAt": "2024-12-20T02:44:50Z",
+   "pushedAt": "2025-05-25T19:52:13Z"
+  },
+  {
+   "nameWithOwner": "vtdong1709/SystematicReviewSupportSystem.Web",
+   "description": "Web-based System to Support Systematic Literature Review Based on the PRISMA Framework",
+   "isFork": false,
+   "diskUsage": 3133,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 120
+   },
+   "createdAt": "2025-12-01T13:49:22Z",
+   "pushedAt": "2026-05-14T07:43:10Z"
+  },
+  {
+   "nameWithOwner": "fptupay/mobile-app",
+   "description": "Mobile end user",
+   "isFork": false,
+   "diskUsage": 7894,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 60
+   },
+   "createdAt": "2023-08-16T14:56:30Z",
+   "pushedAt": "2024-04-14T14:40:38Z"
+  },
+  {
+   "nameWithOwner": "WyAng741/Perfume-Sales",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 24794,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 137
+   },
+   "createdAt": "2026-01-11T10:37:30Z",
+   "pushedAt": "2026-07-28T09:20:39Z"
+  },
+  {
+   "nameWithOwner": "4-Ford204/CapstoneProject",
+   "description": "FPT University Capstone Project",
+   "isFork": false,
+   "diskUsage": 22757,
+   "defaultBranchRef": {
+    "name": "develop"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 72
+   },
+   "createdAt": "2023-11-27T05:54:19Z",
+   "pushedAt": "2024-06-10T04:59:56Z"
+  },
+  {
+   "nameWithOwner": "hieunt13/SavingHourMarket",
+   "description": "SE Capstone project of FPT university",
+   "isFork": false,
+   "diskUsage": 16558,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 106
+   },
+   "createdAt": "2023-09-11T07:56:10Z",
+   "pushedAt": "2023-12-28T01:34:03Z"
+  },
+  {
+   "nameWithOwner": "SP25SE148/FUCapstone_FE",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2929,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 259
+   },
+   "createdAt": "2025-01-07T12:48:42Z",
+   "pushedAt": "2025-06-02T15:41:22Z"
+  },
+  {
+   "nameWithOwner": "Capston-FPT-Somo-Farm-Task-Management/FE-Somo",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2579,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 233
+   },
+   "createdAt": "2023-09-11T05:50:24Z",
+   "pushedAt": "2024-02-16T05:12:52Z"
+  },
+  {
+   "nameWithOwner": "FU-Capstone/NextJS-Frontend",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 18830,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 197
+   },
+   "createdAt": "2024-08-26T03:22:24Z",
+   "pushedAt": "2025-06-11T05:56:49Z"
+  },
+  {
+   "nameWithOwner": "HOME-CARE-360/CAPSTONE-HOME-CARE-FE-WEB",
+   "description": "Web app — Next.js, Tailwind, AI chat (Vercel AI SDK + n8n), S3 uploads.",
+   "isFork": false,
+   "diskUsage": 1750,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 40
+   },
+   "createdAt": "2025-05-10T15:20:49Z",
+   "pushedAt": "2026-09-22T08:31:05Z"
+  },
+  {
+   "nameWithOwner": "Stoner-Bros/fascm-fe",
+   "description": "Capstone project SEP490",
+   "isFork": false,
+   "diskUsage": 4212,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 95
+   },
+   "createdAt": "2025-09-15T06:38:41Z",
+   "pushedAt": "2026-01-16T13:29:56Z"
+  },
+  {
+   "nameWithOwner": "Miniks040506/SWP391-SEAL-Software-Engineering-Hackathon-Management-System",
+   "description": "SEAL – Software Engineering Hackathon Management System for SWP391 using Spring Boot and React ",
+   "isFork": false,
+   "diskUsage": 7204,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 324
+   },
+   "createdAt": "2026-05-12T17:30:39Z",
+   "pushedAt": "2026-11-14T03:25:56Z"
+  },
+  {
+   "nameWithOwner": "SeNgoNhatMinh/Scientific-Journal-Publication-Trend-Tracking-System",
+   "description": "Dự án capstone tích hợp AI để phân tích xu hướng công bố nghiên cứu, phát hiện chủ đề mới nổi và cung cấp insight thông minh về bối cảnh học thuật.",
+   "isFork": false,
+   "diskUsage": 1867,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 55
+   },
+   "createdAt": "2026-05-21T10:39:03Z",
+   "pushedAt": "2026-07-09T02:27:22Z"
+  },
+  {
+   "nameWithOwner": "Nguyen-Van-Gia-Binh/Self-Storage-Facility-Rental-and-Management-System",
+   "description": "End-to-end Self-Storage Facility Rental & Management platform with multi-facility isolation, VietQR dynamic billing, digital handover, automated overdue escalation, and incident relocation workflows. Built with Spring Boot 3 & React 19.",
+   "isFork": false,
+   "diskUsage": 39780,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 379
+   },
+   "createdAt": "2026-09-08T01:07:01Z",
+   "pushedAt": "2026-11-23T13:56:42Z"
+  },
+  {
+   "nameWithOwner": "benzhoang/CabinCrew_Web",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 3257,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 163
+   },
+   "createdAt": "2025-09-24T09:12:27Z",
+   "pushedAt": "2026-06-01T09:53:25Z"
+  },
+  {
+   "nameWithOwner": "reqkuiem/dtms-fe",
+   "description": "Frontend Repository for my Capstone Project - Dog Training Management System.",
+   "isFork": false,
+   "diskUsage": 4846,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 28
+   },
+   "createdAt": "2024-12-18T07:03:11Z",
+   "pushedAt": "2025-05-25T19:50:29Z"
+  },
+  {
+   "nameWithOwner": "chipno39/se1972_g2",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 27206,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 54
+   },
+   "createdAt": "2026-01-09T01:49:35Z",
+   "pushedAt": "2026-04-19T09:38:23Z"
+  },
+  {
+   "nameWithOwner": "NghiaDPTWorkk/fe-eyewear-swp391",
+   "description": "A comprehensive e-commerce and management platform built with a scalable Feature-Based Architecture. Key features include an interactive 3D Virtual Try-on utilizing Three.js, secure role-based routing for multi-tier user access (Customer, Sales, Ops, Manager), and a premium UI. Application performance and data flow were highly optimized by combinin",
+   "isFork": false,
+   "diskUsage": 52397,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 92
+   },
+   "createdAt": "2026-01-16T13:47:39Z",
+   "pushedAt": "2026-11-11T02:19:08Z"
+  },
+  {
+   "nameWithOwner": "kelvinn0104/SEP490_FA26_AI-Driven-Vegetarian-Meal-Assistant",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 25365,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 54
+   },
+   "createdAt": "2026-09-10T07:38:36Z",
+   "pushedAt": "2026-12-08T14:38:42Z"
+  },
+  {
+   "nameWithOwner": "BaoNG0105/SEP490-Waterbus-FE",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 42874,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 62
+   },
+   "createdAt": "2026-04-13T12:27:07Z",
+   "pushedAt": "2026-09-04T04:18:29Z"
+  },
+  {
+   "nameWithOwner": "hau0909/sgcmp",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 9521,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 215
+   },
+   "createdAt": "2026-05-20T00:16:41Z",
+   "pushedAt": "2026-10-29T03:55:46Z"
+  }
+ ]
+}

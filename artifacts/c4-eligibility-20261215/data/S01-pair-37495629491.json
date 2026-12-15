@@ -1,0 +1,42 @@
+{
+ "pr": "60",
+ "parents": [
+  "a3e92935db0db1d43d477b797481fe2955d639cc",
+  "43ee5962bfa70831f01858cd518edd002acf58dc"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.spec.ts",
+   "modified",
+   18
+  ],
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.ts",
+   "modified",
+   65
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.spec.ts",
+   "modified",
+   236
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   331
+  ],
+  [
+   "src/worker-runtime/sonar-community-comparison.spec.ts",
+   "added",
+   178
+  ],
+  [
+   "src/worker-runtime/sonar-community-comparison.ts",
+   "added",
+   227
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

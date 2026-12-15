@@ -1,0 +1,62 @@
+{
+ "pr": "156",
+ "parents": [
+  "31c2fa3330927e8e77958c0327a280b82724a0b4",
+  "480423f4ab82aceb1f4a8bef1c0e3a3d55db26a0"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/errors/error-catalog.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/common/errors/error-response.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/contribution/contribution-delivery.spec.ts",
+   "added",
+   293
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   187
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.spec.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/contribution/contribution.controller.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/modules/tasks/task-code-link.http.spec.ts",
+   "modified",
+   40
+  ],
+  [
+   "src/modules/tasks/task-code-link.service.spec.ts",
+   "modified",
+   149
+  ],
+  [
+   "src/modules/tasks/task-code-link.service.ts",
+   "modified",
+   51
+  ],
+  [
+   "test/integration/task-code-link.integration-spec.ts",
+   "added",
+   262
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

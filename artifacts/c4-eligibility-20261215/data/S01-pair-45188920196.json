@@ -1,0 +1,83 @@
+{
+ "pr": "183",
+ "parents": [
+  "d6814077156434d7dd7b2a989dcd965b9fd03215",
+  "ad02938acdd0e4f40dfdf9013d932ca264e85060"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/enrollment/student-course-attempt-policy.spec.ts",
+   "added",
+   48
+  ],
+  [
+   "src/modules/academic/enrollment/student-course-attempt-policy.ts",
+   "added",
+   66
+  ],
+  [
+   "src/modules/academic/enrollment/student-enrollment-provisioning.service.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/academic/roster/roster-class-import-policy.spec.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/academic/roster/roster-contracts.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/academic/roster/roster-demo-import.spec.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/academic/roster/roster-demo-import.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/academic/roster/roster-import-admission.ts",
+   "modified",
+   237
+  ],
+  [
+   "src/modules/academic/roster/roster-import-execution.ts",
+   "modified",
+   44
+  ],
+  [
+   "src/modules/academic/roster/roster-role-validation.spec.ts",
+   "modified",
+   14
+  ],
+  [
+   "src/modules/academic/roster/roster-role-validation.ts",
+   "modified",
+   22
+  ],
+  [
+   "src/modules/academic/roster/roster-term.spec.ts",
+   "modified",
+   65
+  ],
+  [
+   "src/modules/academic/roster/roster-workbook-parser.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/academic/roster/roster.service.spec.ts",
+   "modified",
+   14
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

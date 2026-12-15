@@ -1,0 +1,67 @@
+{
+ "pr": "106",
+ "parents": [
+  "21ebf43491c236c2dddfc092ec22dd288412c319",
+  "bb849055a889bbed777f1faf8299d87ef64671ec"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/context-selector/context-selector.config.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/context-selector/context-selector.service.spec.ts",
+   "modified",
+   105
+  ],
+  [
+   "src/modules/context-selector/context-selector.service.ts",
+   "modified",
+   93
+  ],
+  [
+   "src/modules/context-selector/context-selector.types.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/integrations/github-provisioning.adapter.spec.ts",
+   "modified",
+   203
+  ],
+  [
+   "src/modules/integrations/github-provisioning.adapter.ts",
+   "modified",
+   187
+  ],
+  [
+   "src/modules/llm-review/context/review-evidence-snapshot.service.spec.ts",
+   "modified",
+   15
+  ],
+  [
+   "src/modules/llm-review/context/review-evidence-snapshot.service.ts",
+   "modified",
+   20
+  ],
+  [
+   "src/modules/llm-review/provider/local-llm.adapter.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/llm-review/provider/openrouter-llm.adapter.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/llm-review/structured-review.contract.ts",
+   "modified",
+   1
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

@@ -1,0 +1,77 @@
+{
+ "pr": "64",
+ "parents": [
+  "378499a85b60792b944d4a919f58aa73fe29de70",
+  "1b043e6fee4ec9089f495a7f0c4803b75def8e40"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/teacher-replacement.service.spec.ts",
+   "modified",
+   45
+  ],
+  [
+   "src/modules/academic/teacher-replacement.service.ts",
+   "modified",
+   43
+  ],
+  [
+   "src/modules/integrations/github-provisioning.adapter.ts",
+   "modified",
+   38
+  ],
+  [
+   "src/modules/integrations/ports.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/integrations/teacher-replacement-access.spec.ts",
+   "added",
+   61
+  ],
+  [
+   "src/modules/integrations/teacher-replacement-reconciliation.service.spec.ts",
+   "added",
+   144
+  ],
+  [
+   "src/modules/integrations/teacher-replacement-reconciliation.service.ts",
+   "modified",
+   52
+  ],
+  [
+   "src/modules/integrations/teacher-replacement-repositories.ts",
+   "added",
+   33
+  ],
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.ts",
+   "modified",
+   22
+  ],
+  [
+   "src/modules/internal-workers/teacher-replacement-worker.spec.ts",
+   "added",
+   238
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.spec.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   37
+  ],
+  [
+   "test/integration/kan90-teacher-replacement.integration-spec.ts",
+   "added",
+   304
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

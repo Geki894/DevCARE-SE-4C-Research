@@ -1,0 +1,42 @@
+{
+ "pr": "212",
+ "parents": [
+  "de6f4867ab22c0090286e1c7d382d550ea81b5fb",
+  "0445394242dadd731bb1501fb0144eb80a049392"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/config/env.validation.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/github-provider/github-adapter.service.ts",
+   "modified",
+   29
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.spec.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   196
+  ],
+  [
+   "src/worker-runtime/sonar-recovery.spec.ts",
+   "added",
+   99
+  ],
+  [
+   "src/worker-runtime/sonar-scope-coverage.spec.ts",
+   "modified",
+   45
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

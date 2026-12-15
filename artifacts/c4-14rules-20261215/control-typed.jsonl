@@ -1,0 +1,3 @@
+{"pr":"new","base":"base","head":"head","files":14,"hits":[["ASYNC-001","src/p12.ts",1,"INTRODUCED"],["ASYNC-002","src/p13.ts",1,"INTRODUCED"]],"status":"COMPLETE","context":{"baseFiles":14,"headFiles":14,"baseMissing":4,"headMissing":4,"limited":false},"complete":14,"imports":1}
+{"pr":"existing","base":"base","head":"head","files":14,"hits":[],"status":"COMPLETE","context":{"baseFiles":14,"headFiles":14,"baseMissing":4,"headMissing":4,"limited":false},"complete":14,"imports":2}
+{"pr":"fixed","base":"base","head":"head","files":14,"hits":[],"status":"COMPLETE","context":{"baseFiles":14,"headFiles":14,"baseMissing":4,"headMissing":4,"limited":false},"complete":14,"imports":1}

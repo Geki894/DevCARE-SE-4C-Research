@@ -1,0 +1,125 @@
+{
+ "q": "\"CS732\" \"auckland\" in:readme is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 25,
+ "rows": [
+  {
+   "nameWithOwner": "UOA-CS732-SE750-Students-2024/project-group-lively-lions",
+   "description": "Project repository for team Lively Lions",
+   "isFork": false,
+   "diskUsage": 12075,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 109
+   },
+   "createdAt": "2024-03-12T20:03:00Z",
+   "pushedAt": "2024-05-09T11:52:34Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-S1-2026/group-project-re399",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 4678,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 25
+   },
+   "createdAt": "2026-03-16T02:30:44Z",
+   "pushedAt": "2026-05-13T15:25:49Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-S1-2026/group-project-drake-glazers",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 4466,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 65
+   },
+   "createdAt": "2026-03-16T02:26:08Z",
+   "pushedAt": "2026-05-13T13:16:05Z"
+  },
+  {
+   "nameWithOwner": "Tonia711/DrugTui",
+   "description": "Central Pharmacy Management System",
+   "isFork": false,
+   "diskUsage": 24365,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 20
+   },
+   "createdAt": "2026-03-26T04:14:49Z",
+   "pushedAt": "2026-04-13T23:54:07Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-S1-2026/group-project-not-null",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2944,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 24
+   },
+   "createdAt": "2026-03-16T02:48:08Z",
+   "pushedAt": "2026-05-13T15:35:22Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-S1-2026/group-project-six-walnuts",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 13066,
+   "defaultBranchRef": {
+    "name": "dev"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 139
+   },
+   "createdAt": "2026-03-16T02:30:18Z",
+   "pushedAt": "2026-05-13T10:54:18Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-S1-2026/group-project-b-scamdd",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2633,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 45
+   },
+   "createdAt": "2026-03-16T02:48:49Z",
+   "pushedAt": "2026-05-13T21:49:27Z"
+  }
+ ]
+}

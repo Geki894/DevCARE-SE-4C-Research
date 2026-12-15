@@ -1,0 +1,30 @@
+{
+ "172": {
+  "checked": 6,
+  "hits": 1,
+  "linked": 1,
+  "explicit": 0,
+  "more": false
+ },
+ "109": {
+  "checked": 26,
+  "hits": 1,
+  "linked": 1,
+  "explicit": 0,
+  "more": false
+ },
+ "562": {
+  "checked": 9,
+  "hits": 1,
+  "linked": 1,
+  "explicit": 1,
+  "more": false
+ },
+ "540": {
+  "checked": 12,
+  "hits": 3,
+  "linked": 3,
+  "explicit": 0,
+  "more": false
+ }
+}

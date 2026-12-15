@@ -1,0 +1,40 @@
+{
+  "version": "4c-v1-20261215",
+  "referenceSHA256": "3c4091b08e8cab4690d93690e14c98f5a2b1e804b84a114489109c5a2261fbf5",
+  "weights": [
+    0.32,
+    0.24,
+    0.18,
+    0.26
+  ],
+  "ruleOrder": [
+    "curly",
+    "no-nested-ternary",
+    "object-shorthand"
+  ],
+  "fallback": "REFERENCE",
+  "precision": 6,
+  "bands": [
+    "LOW",
+    "MEDIUM",
+    "HIGH",
+    "CRITICAL"
+  ],
+  "percentiles": [
+    50,
+    80,
+    90
+  ],
+  "ranks": [
+    315,
+    504,
+    567
+  ],
+  "inclusiveMinimums": [
+    0.496007,
+    0.780555,
+    0.891899
+  ],
+  "studyTimeSplit": "2026-07-01T06:30:02Z",
+  "calibration": "MID_ZERO_RAW_ZERO; TYPE_1; EXCLUDE_SELF_FROM_FALLBACK"
+}

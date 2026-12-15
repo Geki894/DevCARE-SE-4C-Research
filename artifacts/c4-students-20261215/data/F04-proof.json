@@ -1,0 +1,15 @@
+{
+ "name": "SWP-SCMS/frontend",
+ "tip": "e7aea761e44e1408af746874cd4191e31351e97c",
+ "readme": {
+  "SWP391": [
+   3
+  ],
+  "FPT University": [
+   4
+  ]
+ },
+ "workflows": [
+  ".github/workflows/ci.yml"
+ ]
+}

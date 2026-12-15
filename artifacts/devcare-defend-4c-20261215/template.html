@@ -1,0 +1,101 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevCARE-SE · Tác động của C4</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f3;color:#153539;font:16px/1.48 system-ui,sans-serif}
+header{background:#10363e;color:white}.bar,main{width:min(1080px,94%);margin:auto;padding:20px 0}.bar,nav,.short,.pair,.stats{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.bar b{letter-spacing:.09em}.bar span{color:#a9e7d8}h1{font-size:clamp(25px,4vw,36px);line-height:1.13;margin:6px 0 14px;letter-spacing:-.03em}
+h2{font-size:19px;margin:4px 0 10px}p{margin:8px 0}.muted,small,footer{color:#49646a}nav,.short,.stats{margin:16px 0}
+label{font-size:14px;font-weight:600;display:grid;gap:5px;flex:1;min-width:0}label:first-child{flex:1.3}
+button,select{padding:10px 12px;min-width:0;border-radius:8px;font:inherit;background:white;color:#143b3b;border:1px solid #a9c3bd;cursor:pointer}
+button{font-size:14px;font-weight:600;flex:1}button:hover,button.active{background:#145850;color:white}
+.stats{background:#123e43;color:white;padding:16px 24px;border-radius:14px}.stats span{display:block;font-size:14px}.stats strong{font-size:24px;color:#b4efd9}
+article{background:white;border:1px solid #dae3de;border-radius:14px;padding:19px;margin:14px 0;min-width:0}
+.pair{align-items:stretch}.pair article{flex:1;margin:0}table{width:100%;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:8px 6px;text-align:right;border-bottom:1px solid #e0e9e5}
+td:first-child,th:first-child{text-align:left}tr.on{background:#e6f5ec;color:#114d40;font-weight:650}
+.badge{display:inline-block;border-radius:6px;background:#e8eef0;color:#334f59;padding:4px 8px;font-size:14px}.yes{background:#fff0cc;color:#735107}
+.outcome{background:#e3efe9;border-left:4px solid #267b6c;padding:11px 15px;margin:12px 0}
+details{margin-top:12px}summary{cursor:pointer;font-weight:600;color:#0b6455}details p{font-size:14px}
+footer{font-size:14px;margin:20px 0}.scroll{overflow-x:auto}
+@media(max-width:820px){.pair article{flex-basis:100%}nav label{min-width:45%}.short button{min-width:45%}article{padding:12px}.stats{padding:12px}.stats strong{font-size:19px}}
+</style>
+<header><div class="bar"><b>DevCARE-SE</b><span>Thực nghiệm hồi cứu · 4C</span></div></header>
+<main><h1>C4 có thay đổi thứ tự review?</h1>
+<div class="muted">Giữ nguyên PR, nhãn và C1–C3. Chỉ thay thông tin lịch sử được đưa vào điểm xếp hạng.</div>
+<div class="short"><button id="good">F09 · Đổi đúng thứ tự</button><button id="equal">F14 · Cùng C3</button><button id="harm">F10 · Đổi sai thứ tự</button></div>
+<nav><label>Tập đối chiếu<select id="split"><option value="repo">629 PR chính</option><option value="time">189 PR theo thời gian</option><option value="extra">105 PR bổ sung</option></select></label><label>Kho<select id="repo"></select></label><label>PR bên trái<select id="left"></select></label><label>PR bên phải<select id="right"></select></label></nav>
+<div class="stats" id="stats"></div>
+<section class="pair" id="cards"></section><div class="outcome" id="verdict"></div>
+<article><h2>Đối chiếu toàn bộ kho đang chọn</h2><div id="local" class="scroll"></div><p id="budget"></p></article>
+<footer>3C là tổng đóng góp của C1–C3, tối đa 0,74. 4C cộng thêm 0,26 × C4. Chỉ so thứ tự trong từng cột. Mỗi kho lấy 10% làm tròn lên. AP đo thứ tự toàn danh sách theo nhãn V1, lấy trung bình đều các kho có cả hai lớp. Nhãn dương khi một quy tắc tăng trong cùng file và có vị trí trên dòng thêm. Điểm là chỉ số ưu tiên review, không dùng để chấm năng lực cá nhân hoặc suy ra xác suất. Ví dụ đã chọn sau khi biết kết quả. Hai kho phụ có bằng chứng môn học gián tiếp. Dùng nội bộ.</footer></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id),el=(t,s,c)=>{const e=document.createElement(t);if(s!==undefined)e.textContent=s;if(c)e.className=c;return e}
+const fmt=(n,k=6)=>n.toFixed(k).replace('.',',')
+const opts=(id,arr)=>{const e=$(id);e.replaceChildren();for(const [v,t] of arr){const o=el('option',t);o.value=v;e.append(o)}}
+const fields=['part3','repo4','full'],titles=['C1 + C2 + C3','4C · Lịch sử kho','4C · Đúng tác giả']
+function table(cols,rows,mark=true){
+ const t=el('table');[cols,...rows].forEach((r,i)=>{const tr=el('tr',undefined,mark&&i===rows.length?'on':'');for(const v of r)tr.append(el(i?'td':'th',v));t.append(tr)});return t
+}
+function metrics(g,f){
+ const pos=g.filter(x=>x.y)
+ return {hit:pos.filter(x=>x['rank_'+f]<=x.k10).length,ap:pos.length&&pos.length<g.length?pos.reduce((s,x)=>s+pos.filter(y=>y[f]>=x[f]).length/g.filter(y=>y[f]>=x[f]).length,0)/pos.length:null}
+}
+function refresh(){
+ const group=data.filter(x=>x.split===$('split').value),names=[...new Set(group.map(x=>x.repo))].sort()
+ opts('repo',names.map(n=>[n,n]));$('stats').replaceChildren()
+ for(const [j,f] of fields.entries()){
+   const g=names.map(n=>group.filter(x=>x.repo===n))
+   const ms=g.map(b=>metrics(b,f)),ap=ms.filter(x=>x.ap!==null)
+   const h=ms.reduce((s,x)=>s+x.hit,0),k=g.reduce((s,x)=>s+x[0].k10,0)
+   const card=el('div');card.append(el('span',titles[j]),el('strong','AP '+fmt(ap.reduce((s,x)=>s+x.ap,0)/ap.length,4)),el('span',h+'/'+k+' PR dương trong nhóm ưu tiên'));$('stats').append(card)
+ }
+}
+const group=()=>data.filter(x=>x.split===$('split').value&&x.repo===$('repo').value)
+function selectPR(){
+ const rows=group().sort((a,b)=>a.pr-b.pr)
+ for(const id of ['left','right'])opts(id,rows.map(x=>[x.pr,'#'+x.pr+' · Hạng '+x.rank_full]))
+ $('left').value=rows.find(x=>x.y)?.pr??rows[0].pr
+ $('right').value=rows.find(x=>!x.y)?.pr??rows.at(-1).pr
+}
+function render(){
+ const rows=group();$('cards').replaceChildren()
+ const [a,b]=['left','right'].map(id=>rows.find(x=>x.pr===Number($(id).value)))
+ for(const x of [a,b]){
+   const box=el('article')
+   box.append(el('h2',x.repo+' · PR #'+x.pr),el('span',x.y?'V1 · Có mức tăng vi phạm':'V1 · Không ghi nhận mức tăng',x.y?'badge yes':'badge'))
+   const scroll=el('div',undefined,'scroll')
+   scroll.append(table(['Điều kiện','Điểm','Hạng','Top 10%'],fields.map((f,j)=>[titles[j],fmt(x[f]),x['rank_'+f]+'/'+rows.length,x['rank_'+f]<=x.k10?'Có':'Không'])))
+   box.append(scroll,el('p','C4 cá nhân = '+fmt(x.C4)+' · Đóng góp '+fmt(.26*x.C4)))
+   const d=el('details');d.append(el('summary','Đối chiếu cách tính điểm'))
+   d.append(el('p','3C = 0,32 × '+fmt(x.C1)+' + 0,24 × '+fmt(x.C2)+' + 0,18 × '+fmt(x.C3)+' ≈ '+fmt(x.part3)))
+   let L=0,P=0
+   for(const [r,m,k,n,h,t,y] of x.rates){
+     L+=m*(k+1)/(n+2);P+=m*(h+1)/(t+2)
+     d.append(el('p',r+' · '+m+' vị trí. Lịch sử tác giả '+k+'/'+n+', lịch sử kho '+h+'/'+t+'. Phần đóng góp vào L tác giả = '+m+' × ('+k+' + 1) / ('+n+' + 2) = '+fmt(m*(k+1)/(n+2))+'. Đối chiếu sau chấm có '+y+' vị trí dương hiện tại.'))
+   }
+   if(Math.abs(L/(1+L)-x.C4)>1e-10||Math.abs(P/(1+P)-x.pooled)>1e-10)throw Error('Kiểm tra C4')
+   d.append(el('p','L = '+fmt(L)+' · C4 = L / (1 + L). Dùng lịch sử cả kho cho C4 = '+fmt(x.pooled)+'.'),el('small','Mã đối chiếu '+x.case))
+   box.append(d);$('cards').append(box)
+ }
+ const before=a.rank_part3<b.rank_part3?a:b,after=a.rank_full<b.rank_full?a:b
+ $('verdict').textContent=a===b?'Chọn hai PR khác nhau để đối chiếu.':'Nếu bỏ C4, PR #'+before.pr+' đứng trước. Khi cộng C4, PR #'+after.pr+' đứng trước. '+(a.y===b.y?'Hai PR có cùng nhãn, cặp này không phân biệt hiệu quả.':before===after?'Thứ tự cặp này giữ nguyên.':after.y?'Thay đổi đưa PR dương lên trước.':'Thay đổi đưa PR âm lên trước.')
+ $('local').replaceChildren(table(['Điều kiện','AP trong kho','PR dương được chọn'],fields.map((f,j)=>{let m=metrics(rows,f);return [titles[j],m.ap===null?'Thiếu một lớp':fmt(m.ap,4),m.hit+'/'+rows[0].k10]})))
+ $('budget').textContent='Ngân sách '+rows[0].k10+' trong '+rows.length+' PR. Thứ hạng tính trên cả kho trong tập đang chọn, không chỉ hai PR trên.'
+}
+function example(id,s,g,l,r){
+ $('split').value=s;refresh();$('repo').value=g;selectPR();$('left').value=l;$('right').value=r;render()
+ document.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.id===id))
+}
+$('good').onclick=()=>example('good','repo','F09',199,231)
+$('equal').onclick=()=>example('equal','repo','F14',51,47)
+$('harm').onclick=()=>example('harm','extra','F10',58,50)
+for(const id of ['split','repo','left','right'])$(id).onchange=()=>{
+ document.querySelectorAll('button').forEach(b=>b.classList.remove('active'))
+ if(id==='split')refresh()
+ if(id==='repo'||id==='split')selectPR()
+ render()
+}
+$('good').click()
+</script></html>

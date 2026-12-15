@@ -1,0 +1,72 @@
+{
+ "pr": "56",
+ "parents": [
+  "fb65d78db0a7a7bdf5189a2be08da17045e411b4",
+  "0f2e2117c5b02772efba50a1ba27c8b5e707adfa"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/guards/onboarding-ready.guard.spec.ts",
+   "modified",
+   31
+  ],
+  [
+   "src/common/guards/onboarding-ready.guard.ts",
+   "modified",
+   34
+  ],
+  [
+   "src/modules/auth/auth.controller.spec.ts",
+   "modified",
+   21
+  ],
+  [
+   "src/modules/auth/auth.controller.ts",
+   "modified",
+   36
+  ],
+  [
+   "src/modules/auth/auth.service.spec.ts",
+   "modified",
+   253
+  ],
+  [
+   "src/modules/auth/auth.service.ts",
+   "modified",
+   113
+  ],
+  [
+   "src/modules/auth/current-session.controller.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/system-admin/dto/system-admin.dto.spec.ts",
+   "added",
+   40
+  ],
+  [
+   "src/modules/system-admin/dto/system-admin.dto.ts",
+   "modified",
+   14
+  ],
+  [
+   "src/modules/system-admin/system-admin-accounts.controller.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/system-admin/system-admin.service.spec.ts",
+   "modified",
+   59
+  ],
+  [
+   "src/modules/system-admin/system-admin.service.ts",
+   "modified",
+   9
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

@@ -1,0 +1,87 @@
+{
+ "pr": "190",
+ "parents": [
+  "47505e084e597c56d3b98bb9ae01a93ffa6acea9",
+  "aefecef12df212af203f3dfa2660ba287aaa9b9d"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/academic-response-mappers.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/academic/academic.service.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/academic/classes/academic.controller.ts",
+   "modified",
+   30
+  ],
+  [
+   "src/modules/academic/classes/class-community.service.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/academic/dto/academic-response.dto.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/modules/academic/dto/class-community.dto.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/academic/enrollment/academic-enrollment-application.ts",
+   "modified",
+   40
+  ],
+  [
+   "src/modules/academic/enrollment/class-check-in.spec.ts",
+   "added",
+   49
+  ],
+  [
+   "src/modules/academic/workspace/academic-workspace-queries.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/github-app-settings/github-app-settings.controller.spec.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/github-app-settings/github-app-settings.dto.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/github-app-settings/github-app-settings.service.spec.ts",
+   "modified",
+   87
+  ],
+  [
+   "src/modules/github-app-settings/github-app-settings.service.ts",
+   "modified",
+   75
+  ],
+  [
+   "src/modules/integrations/github-provisioning.adapter.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/teams/lifecycle/academic-team.service.ts",
+   "modified",
+   2
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

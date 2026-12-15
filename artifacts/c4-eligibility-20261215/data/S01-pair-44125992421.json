@@ -1,0 +1,42 @@
+{
+ "pr": "157",
+ "parents": [
+  "8e9b98640bc4c86fb8ee50899725bae87be2cab2",
+  "1abfa3122dd3bdebaa91c51ffce2d5328e4f3b3c"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/student-context/dto/student-context.dto.ts",
+   "modified",
+   33
+  ],
+  [
+   "src/modules/student-context/feature-experience.spec.ts",
+   "added",
+   216
+  ],
+  [
+   "src/modules/student-context/feature-experience.ts",
+   "added",
+   226
+  ],
+  [
+   "src/modules/student-context/student-context.controller.spec.ts",
+   "modified",
+   18
+  ],
+  [
+   "src/modules/student-context/student-context.service.spec.ts",
+   "modified",
+   29
+  ],
+  [
+   "src/modules/student-context/student-context.service.ts",
+   "modified",
+   31
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

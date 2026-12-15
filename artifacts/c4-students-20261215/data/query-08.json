@@ -1,0 +1,125 @@
+{
+ "q": "\"SOFTENG 750\" in:readme is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 28,
+ "rows": [
+  {
+   "nameWithOwner": "project-blurple/Canvas-Web",
+   "description": "Blurple Canvas, but on the web!",
+   "isFork": false,
+   "diskUsage": 11473,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 520
+   },
+   "createdAt": "2024-03-12T20:02:44Z",
+   "pushedAt": "2026-10-13T10:04:13Z"
+  },
+  {
+   "nameWithOwner": "Pyxxilated-Studios/wave",
+   "description": "An RPG written in React/Redux + Typescript",
+   "isFork": false,
+   "diskUsage": 2866,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 21
+   },
+   "createdAt": "2020-08-13T22:15:46Z",
+   "pushedAt": "2024-12-02T05:54:26Z"
+  },
+  {
+   "nameWithOwner": "preetpatel/Dinr",
+   "description": "A React-Native based mobile app that matches you and your friends to restaurants",
+   "isFork": false,
+   "diskUsage": 17817,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 43
+   },
+   "createdAt": "2020-03-13T00:20:48Z",
+   "pushedAt": "2023-01-24T02:10:55Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-SE750-Students-2024/project-group-lively-lions",
+   "description": "Project repository for team Lively Lions",
+   "isFork": false,
+   "diskUsage": 12075,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 109
+   },
+   "createdAt": "2024-03-12T20:03:00Z",
+   "pushedAt": "2024-05-09T11:52:34Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-SE750-Students-2024/project-group-blue-cows",
+   "description": "Project repository for team Blue Cows",
+   "isFork": false,
+   "diskUsage": 21267,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 79
+   },
+   "createdAt": "2024-03-12T20:03:42Z",
+   "pushedAt": "2024-05-15T02:04:23Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-SE750-Students-2024/project-group-playful-penguins",
+   "description": "Project repository for team Playful Penguins",
+   "isFork": false,
+   "diskUsage": 16988,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 48
+   },
+   "createdAt": "2024-03-12T20:03:13Z",
+   "pushedAt": "2024-05-09T11:13:26Z"
+  },
+  {
+   "nameWithOwner": "UOA-CS732-SE750-Students-2024/project-group-noble-narwhals",
+   "description": "Project repository for team Noble Narwhals",
+   "isFork": false,
+   "diskUsage": 22292,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 42
+   },
+   "createdAt": "2024-03-12T20:03:07Z",
+   "pushedAt": "2024-06-16T22:35:32Z"
+  }
+ ]
+}

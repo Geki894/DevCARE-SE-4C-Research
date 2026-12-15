@@ -1,0 +1,16 @@
+{
+ "pr": "252",
+ "parents": [
+  "9d5163db821595b60062034c3853b8b77b083a36",
+  "055ad6a75836b7ce78d15ae8c59e734c6090e31c"
+ ],
+ "complete": true,
+ "files": [],
+ "matched": [],
+ "config": [
+  ".github/workflows/quality.yml",
+  "package-lock.json",
+  "package.json"
+ ],
+ "multiline_checked": false
+}

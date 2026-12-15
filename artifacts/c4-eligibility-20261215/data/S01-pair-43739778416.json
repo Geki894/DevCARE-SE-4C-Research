@@ -1,0 +1,42 @@
+{
+ "pr": "151",
+ "parents": [
+  "c254a6a9568f83a0826f84215f046b906cf4241c",
+  "20e1ef0a07ee2ae20c608678d3b3c9f0ba9819e7"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/analysis.controller.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/analysis/analysis.service.ts",
+   "modified",
+   32
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   27
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-issue-result-publisher.ts",
+   "modified",
+   28
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.spec.ts",
+   "modified",
+   81
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   15
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

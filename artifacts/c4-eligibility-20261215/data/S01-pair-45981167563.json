@@ -1,0 +1,93 @@
+{
+ "pr": "192",
+ "parents": [
+  "9c4994cbf7e96f7ed46036450ece4acaa4616107",
+  "f246c04632f46937ea9c2f11087ac9fba618b7bf"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/change-classifier.ts",
+   "modified",
+   11
+  ],
+  [
+   "src/common/commit-module-taxonomy.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/analysis/classification/classifier-context.spec.ts",
+   "modified",
+   139
+  ],
+  [
+   "src/modules/analysis/classification/classifier-context.ts",
+   "modified",
+   136
+  ],
+  [
+   "src/modules/analysis/classification/classifier-diff-focus.spec.ts",
+   "added",
+   45
+  ],
+  [
+   "src/modules/analysis/classification/classifier-diff-focus.ts",
+   "added",
+   179
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.spec.ts",
+   "modified",
+   112
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.ts",
+   "modified",
+   82
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.spec.ts",
+   "modified",
+   158
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   176
+  ],
+  [
+   "src/modules/github-provider/github-adapter.service.spec.ts",
+   "modified",
+   112
+  ],
+  [
+   "src/modules/github-provider/github-adapter.service.ts",
+   "modified",
+   31
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-work-item-publisher.ts",
+   "modified",
+   46
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-snapshot-diff.spec.ts",
+   "added",
+   63
+  ],
+  [
+   "test/integration/classifier-snapshot-diff.integration-spec.ts",
+   "added",
+   98
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   33
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

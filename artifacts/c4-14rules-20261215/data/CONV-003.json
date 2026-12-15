@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"no-unsafe-finally\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/anurag3407/career-pilot/pull/2458",
+  "https://github.com/timbal-ai/timbal-sdk/pull/45",
+  "https://github.com/criisspl/buscador-ofertas/pull/47",
+  "https://github.com/DACS-Agent-commerce/dacs-sdk/pull/2507",
+  "https://github.com/opensearch-project/index-management-dashboards-plugin/pull/930",
+  "https://github.com/Binary-Balance/seshat/pull/362"
+ ]
+}

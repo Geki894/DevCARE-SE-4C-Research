@@ -1,0 +1,22 @@
+{
+ "eval_labels": {
+  "0": 360,
+  "1": 269
+ },
+ "history_labels": {
+  "1": 42,
+  "0": 30
+ },
+ "hist_links": 12386,
+ "same_as_screen": 701,
+ "flags": 58,
+ "other": 643,
+ "other_bad_threshold": 33,
+ "random_audit": 55,
+ "review_each": 113,
+ "p_miss": 0.04829552080212355,
+ "p_previous": 0.05116198156915606,
+ "seed": "23a05d1730e4f238eb00dac90aaf67b3b479d19e3a742bbf3a91e00576b1a7cf",
+ "teams": 11,
+ "D_changed": 0
+}

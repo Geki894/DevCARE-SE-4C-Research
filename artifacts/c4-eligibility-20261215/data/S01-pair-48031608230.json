@@ -1,0 +1,58 @@
+{
+ "pr": "253",
+ "parents": [
+  "0a91b967c5448dce9a899fc08e66b12de26600d7",
+  "8f167b1d962a4619f8805cc00ac0b3fe1ba9c8de"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/evidence/finding-attribution.spec.ts",
+   "modified",
+   58
+  ],
+  [
+   "src/modules/analysis/evidence/finding-attribution.ts",
+   "modified",
+   41
+  ],
+  [
+   "src/modules/analysis/evidence/finding-author-recovery.spec.ts",
+   "added",
+   181
+  ],
+  [
+   "src/modules/analysis/evidence/finding-author-recovery.ts",
+   "added",
+   153
+  ],
+  [
+   "src/modules/github-provider/github-adapter.service.ts",
+   "modified",
+   29
+  ],
+  [
+   "src/modules/github-provider/github-blame.spec.ts",
+   "modified",
+   22
+  ],
+  [
+   "src/modules/github-provider/github-port.interface.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/worker-runtime/finding-attribution.spec.ts",
+   "modified",
+   34
+  ],
+  [
+   "src/worker-runtime/finding-attribution.ts",
+   "modified",
+   11
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

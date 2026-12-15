@@ -1,0 +1,87 @@
+{
+ "pr": "98",
+ "parents": [
+  "03b8c29478511c7256abc9aa250fcf11937d58c4",
+  "21f00709f45c3e8222a1cf41781f45b04869494a"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/github-app-settings/github-app-settings.controller.ts",
+   "modified",
+   39
+  ],
+  [
+   "src/modules/github-app-settings/github-app-settings.dto.ts",
+   "modified",
+   37
+  ],
+  [
+   "src/modules/github-app-settings/github-app-settings.service.ts",
+   "modified",
+   62
+  ],
+  [
+   "src/modules/github-app-settings/project-defaults-settings.spec.ts",
+   "added",
+   73
+  ],
+  [
+   "src/modules/github-project/github-project.controller.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/github-project/github-project.service.spec.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/github-project/github-project.service.ts",
+   "modified",
+   72
+  ],
+  [
+   "src/modules/github-project/project-backfill-scheduling.spec.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/github-project/project-defaults.spec.ts",
+   "added",
+   123
+  ],
+  [
+   "src/modules/github-project/project-defaults.ts",
+   "added",
+   45
+  ],
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.ts",
+   "modified",
+   20
+  ],
+  [
+   "src/modules/internal-workers/project-create-reservation.spec.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/worker-runtime/project-defaults.spec.ts",
+   "added",
+   61
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   25
+  ],
+  [
+   "test/app.e2e-spec.ts",
+   "modified",
+   4
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

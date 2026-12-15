@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"use-isnan\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/als-apg/osprey/pull/3038",
+  "https://github.com/spiceai/spiceai/pull/16535",
+  "https://github.com/mate-academy/js_get_data_DOM/pull/2386",
+  "https://github.com/NoellaPromise/code-quality-kickoff-NoellaPromise/pull/13",
+  "https://github.com/mate-academy/js_get_data_DOM/pull/2383",
+  "https://github.com/FEniCS/dolfinx/pull/4611"
+ ]
+}

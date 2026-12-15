@@ -1,0 +1,92 @@
+{
+ "pr": "265",
+ "parents": [
+  "9cff7f1ac5035139ae567b68068fb829c9cef878",
+  "713466a3dcd67bf7f377ddac2597a7b65e6b2b05"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/ast-complexity.spec.ts",
+   "modified",
+   16
+  ],
+  [
+   "src/common/ast-complexity.ts",
+   "modified",
+   18
+  ],
+  [
+   "src/common/function-baseline.ts",
+   "modified",
+   41
+  ],
+  [
+   "src/modules/academic/academic-term-start-date.spec.ts",
+   "added",
+   144
+  ],
+  [
+   "src/modules/academic/academic.service.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/indicators/c2-completeness.spec.ts",
+   "added",
+   112
+  ],
+  [
+   "src/modules/indicators/indicators.service.ts",
+   "modified",
+   18
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-projector.ts",
+   "modified",
+   32
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-work-item-publisher.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/risk/review-priority-projection.spec.ts",
+   "modified",
+   13
+  ],
+  [
+   "src/modules/risk/review-priority-projection.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/worker-runtime/function-baseline-runtime.spec.ts",
+   "modified",
+   54
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   74
+  ],
+  [
+   "src/worker-runtime/tsx-syntax.spec.ts",
+   "added",
+   29
+  ],
+  [
+   "src/worker-runtime/worker-complexity-baseline.spec.ts",
+   "modified",
+   9
+  ],
+  [
+   "test/integration/academic-term-start-date.integration-spec.ts",
+   "added",
+   91
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

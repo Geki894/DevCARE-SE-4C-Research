@@ -1,0 +1,138 @@
+{
+ "shared_between_groups": 0,
+ "shared_with_devcare": 0,
+ "evidence_checked": 2125,
+ "code_mentions": {},
+ "reviews_truncated": 13,
+ "general": {
+  "n": 1237,
+  "pos": 652,
+  "neg": 585,
+  "repos": 12,
+  "both": 12,
+  "users": 41,
+  "usersboth": 38,
+  "heads": 1237,
+  "rule_prs": {
+   "curly": 575,
+   "no-nested-ternary": 264,
+   "object-shorthand": 89
+  }
+ },
+ "general_extended": {
+  "n": 1423,
+  "pos": 705,
+  "neg": 718,
+  "repos": 14,
+  "both": 14,
+  "users": 48,
+  "usersboth": 44,
+  "heads": 1423,
+  "rule_prs": {
+   "curly": 609,
+   "no-nested-ternary": 289,
+   "object-shorthand": 109
+  }
+ },
+ "author": {
+  "n": 1159,
+  "pos": 605,
+  "neg": 554,
+  "repos": 12,
+  "both": 12,
+  "users": 39,
+  "usersboth": 36,
+  "heads": 1159,
+  "rule_prs": {
+   "curly": 536,
+   "no-nested-ternary": 251,
+   "object-shorthand": 74
+  }
+ },
+ "author_extended": {
+  "n": 1335,
+  "pos": 652,
+  "neg": 683,
+  "repos": 14,
+  "both": 14,
+  "users": 46,
+  "usersboth": 42,
+  "heads": 1335,
+  "rule_prs": {
+   "curly": 564,
+   "no-nested-ternary": 271,
+   "object-shorthand": 93
+  }
+ },
+ "early": {
+  "n": 917,
+  "pos": 450,
+  "neg": 467,
+  "repos": 12,
+  "both": 12,
+  "users": 37,
+  "usersboth": 33,
+  "heads": 917,
+  "rule_prs": {
+   "curly": 390,
+   "no-nested-ternary": 184,
+   "object-shorthand": 66
+  }
+ },
+ "early_extended": {
+  "n": 1069,
+  "pos": 491,
+  "neg": 578,
+  "repos": 14,
+  "both": 14,
+  "users": 44,
+  "usersboth": 38,
+  "heads": 1069,
+  "rule_prs": {
+   "curly": 416,
+   "no-nested-ternary": 200,
+   "object-shorthand": 82
+  }
+ },
+ "single": {
+  "n": 629,
+  "pos": 269,
+  "neg": 360,
+  "repos": 11,
+  "both": 11,
+  "users": 35,
+  "usersboth": 29,
+  "heads": 629,
+  "rule_prs": {
+   "curly": 230,
+   "no-nested-ternary": 98,
+   "object-shorthand": 39
+  }
+ },
+ "single_extended": {
+  "n": 734,
+  "pos": 294,
+  "neg": 440,
+  "repos": 13,
+  "both": 13,
+  "users": 42,
+  "usersboth": 34,
+  "heads": 734,
+  "rule_prs": {
+   "curly": 244,
+   "no-nested-ternary": 105,
+   "object-shorthand": 51
+  }
+ },
+ "primary_counts": {
+  "PR": 2011,
+  "mergedUser": 1896,
+  "authors": 44,
+  "checked": 1896,
+  "review_items": 1970,
+  "mentions": 0,
+  "scanned": 1872,
+  "JS_TS": 1450,
+  "matched": 1390
+ }
+}

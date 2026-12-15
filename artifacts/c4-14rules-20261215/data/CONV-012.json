@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"react-hooks/rules-of-hooks\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/keneddelly/kentexa/pull/507",
+  "https://github.com/Fortexa-stellar/Forttexa/pull/29",
+  "https://github.com/sambitcreate/aiden-agent/pull/1163",
+  "https://github.com/petertecnetdev/rasoio.petertecnet.com.br/pull/130",
+  "https://github.com/SamalehZen/FramerV8/pull/28",
+  "https://github.com/NousResearch/hermes-agent/pull/128202"
+ ]
+}

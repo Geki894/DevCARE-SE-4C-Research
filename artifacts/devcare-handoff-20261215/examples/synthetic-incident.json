@@ -1,0 +1,11 @@
+{
+  "status": "UNDETERMINED",
+  "score": null,
+  "level": "CRITICAL",
+  "confidence": null,
+  "reasonCodes": [
+    "INDICATOR_DATA_MISSING",
+    "VERIFIED_SECRET_EXPOSURE"
+  ],
+  "convention": null
+}

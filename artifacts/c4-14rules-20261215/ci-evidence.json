@@ -1,0 +1,19 @@
+{
+ "BE_logs": 187,
+ "BE_diagnostics": {
+  "@typescript-eslint/no-unused-vars": 1,
+  "@typescript-eslint/no-unsafe-argument": 124,
+  "@typescript-eslint/no-unsafe-call": 4,
+  "@typescript-eslint/no-unsafe-assignment": 12,
+  "@typescript-eslint/no-unsafe-member-access": 2,
+  "@typescript-eslint/no-unsafe-return": 2,
+  "@typescript-eslint/unbound-method": 1
+ },
+ "BE_overlap": [],
+ "FE_runs": 18,
+ "FE_read": 18,
+ "FE_rule_mention": 0,
+ "FE_lints": {
+  "success": 18
+ }
+}

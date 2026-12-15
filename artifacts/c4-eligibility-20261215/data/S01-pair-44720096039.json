@@ -1,0 +1,62 @@
+{
+ "pr": "173",
+ "parents": [
+  "c95b74ac456538e949b86ef9540d887ff102c71f",
+  "b8dd922379a5b57fc6a7a5994d2fb8209c53e239"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/student-context/dto/team-conclusion.dto.ts",
+   "modified",
+   102
+  ],
+  [
+   "src/modules/student-context/module-experience.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/student-context/team-conclusion-allocation.spec.ts",
+   "added",
+   246
+  ],
+  [
+   "src/modules/student-context/team-conclusion.controller.spec.ts",
+   "modified",
+   60
+  ],
+  [
+   "src/modules/student-context/team-conclusion.controller.ts",
+   "modified",
+   55
+  ],
+  [
+   "src/modules/student-context/team-conclusion.model.spec.ts",
+   "modified",
+   175
+  ],
+  [
+   "src/modules/student-context/team-conclusion.model.ts",
+   "modified",
+   180
+  ],
+  [
+   "src/modules/student-context/team-conclusion.service.spec.ts",
+   "modified",
+   119
+  ],
+  [
+   "src/modules/student-context/team-conclusion.service.ts",
+   "modified",
+   548
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   21
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

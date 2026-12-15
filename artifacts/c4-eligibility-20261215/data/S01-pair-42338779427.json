@@ -1,0 +1,89 @@
+{
+ "pr": "128",
+ "parents": [
+  "bb3bcb1d02c0c5519d56cdc43b00862fbbd3ab55",
+  "22ddc3fde42d7296fc955e8b5c3b7232b26b59e4"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/graph/impact-projection.spec.ts",
+   "modified",
+   24
+  ],
+  [
+   "src/modules/analysis/graph/impact-projection.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   128
+  ],
+  [
+   "src/modules/contribution/contribution.module.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/contribution/contribution.service.ts",
+   "modified",
+   28
+  ],
+  [
+   "src/modules/github-provider/github-adapter.service.ts",
+   "modified",
+   34
+  ],
+  [
+   "src/modules/teams/repositories/team-repository-proposal.service.spec.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/teams/repositories/team-repository-proposal.service.ts",
+   "modified",
+   6
+  ]
+ ],
+ "matched": [
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 260,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 262,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-call"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 262,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-member-access"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 262,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-member-access"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 269,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/analysis/graph/impact-projection.spec.ts",
+   "line": 270,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  }
+ ],
+ "config": []
+}

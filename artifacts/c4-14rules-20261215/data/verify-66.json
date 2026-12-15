@@ -1,0 +1,56 @@
+[
+ {
+  "id": "CONV-012",
+  "url": "https://github.com/petertecnetdev/rasoio.petertecnet.com.br/pull/130",
+  "actor": "User",
+  "inspected": 2,
+  "literal": 2,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-012",
+  "url": "https://github.com/SamalehZen/FramerV8/pull/28",
+  "actor": "User",
+  "inspected": 3,
+  "literal": 2,
+  "anchored": 1,
+  "head": 1
+ },
+ {
+  "id": "CONV-012",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/128202",
+  "actor": "User",
+  "inspected": 4,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "ASYNC-001",
+  "url": "https://github.com/ansible/ansible-ui/pull/3865",
+  "actor": "User",
+  "inspected": 7,
+  "literal": 1,
+  "anchored": 1,
+  "head": 1
+ },
+ {
+  "id": "ASYNC-001",
+  "url": "https://github.com/melink14/rikaikun/pull/2891",
+  "actor": "Bot",
+  "inspected": 2,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "ASYNC-001",
+  "url": "https://github.com/TanzaniteBot/tanzanite/pull/82",
+  "actor": "User",
+  "inspected": 1,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "pr": "161",
+ "parents": [
+  "624ad83d15136f840ff8092c5c152879d0b0a647",
+  "b0245e283f8273efa42eecb077e158a51edea701"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/classification/classifier-timeout.spec.ts",
+   "added",
+   39
+  ],
+  [
+   "src/modules/analysis/classification/classifier-timeout.ts",
+   "added",
+   16
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.spec.ts",
+   "modified",
+   14
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/analysis/classification/content-classifier-model-lease.service.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   9
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

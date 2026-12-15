@@ -1,0 +1,903 @@
+[
+ {
+  "number": 1,
+  "createdAt": "2025-09-17T08:04:00Z",
+  "mergedAt": null,
+  "baseRefOid": "bda8c607381fabf23ecbebccae70278562156c9c",
+  "headRefOid": "864d16929d36ab2a2a9e0c3b1001cb538bb3bd5d",
+  "isDraft": false,
+  "closedAt": "2025-09-17T08:20:56Z",
+  "baseRefName": "register",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": null
+ },
+ {
+  "number": 2,
+  "createdAt": "2025-09-17T08:24:42Z",
+  "mergedAt": null,
+  "baseRefOid": "5816eb9c506320cc8d5e04e291407ed832d73617",
+  "headRefOid": "bda8c607381fabf23ecbebccae70278562156c9c",
+  "isDraft": false,
+  "closedAt": "2025-09-17T08:25:08Z",
+  "baseRefName": "login",
+  "commits": {
+   "totalCount": 2
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": null
+ },
+ {
+  "number": 3,
+  "createdAt": "2025-09-17T08:39:51Z",
+  "mergedAt": "2025-09-17T08:43:15Z",
+  "baseRefOid": "3f27a3c54761a53ebb5966d42e84cef80897b862",
+  "headRefOid": "5638cd997c7721042a95a409cd16da4040bd1bbf",
+  "isDraft": false,
+  "closedAt": "2025-09-17T08:43:15Z",
+  "baseRefName": "register",
+  "commits": {
+   "totalCount": 2
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "d68f74f98ea3f8000d29c6fd16615b328503f5fa"
+ },
+ {
+  "number": 4,
+  "createdAt": "2025-09-19T06:04:07Z",
+  "mergedAt": "2025-09-19T06:40:04Z",
+  "baseRefOid": "f05e8e62f30ce9c0344107f1163a67ff15d8dcbb",
+  "headRefOid": "69f84eb514c4d2b779b13abdda1bd0e3043834a4",
+  "isDraft": false,
+  "closedAt": "2025-09-19T06:40:04Z",
+  "baseRefName": "BE_login",
+  "commits": {
+   "totalCount": 3
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "18e9b6ceaacec8f9a63f03058bb38969c431309f"
+ },
+ {
+  "number": 5,
+  "createdAt": "2025-09-25T17:18:32Z",
+  "mergedAt": "2025-09-25T17:19:01Z",
+  "baseRefOid": "6b22255ae426eef018dd1a6c7b5a7eda8bec5e38",
+  "headRefOid": "125d093f8feee49fdff54e637c6b8b4f90520508",
+  "isDraft": false,
+  "closedAt": "2025-09-25T17:19:01Z",
+  "baseRefName": "FE",
+  "commits": {
+   "totalCount": 11
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "cd4d3c10f589fdd8efa91689653e530cf9b61308"
+ },
+ {
+  "number": 8,
+  "createdAt": "2025-09-29T09:12:59Z",
+  "mergedAt": "2025-09-29T09:13:18Z",
+  "baseRefOid": "c15f425d7dbce6711d9041983e009b4e8ac101f7",
+  "headRefOid": "5e72767375c1a62eff1c093b06d6c607c0660954",
+  "isDraft": false,
+  "closedAt": "2025-09-29T09:13:18Z",
+  "baseRefName": "BE",
+  "commits": {
+   "totalCount": 25
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "731f0837e6983a33ae768137f56c42cd4009e1f7"
+ },
+ {
+  "number": 9,
+  "createdAt": "2025-09-29T09:14:38Z",
+  "mergedAt": "2025-09-29T09:14:51Z",
+  "baseRefOid": "c15f425d7dbce6711d9041983e009b4e8ac101f7",
+  "headRefOid": "731f0837e6983a33ae768137f56c42cd4009e1f7",
+  "isDraft": false,
+  "closedAt": "2025-09-29T09:14:52Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 26
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "e0ce9b38fa779290a128e825eca0f0233b9c292f"
+ },
+ {
+  "number": 10,
+  "createdAt": "2025-09-29T09:18:24Z",
+  "mergedAt": "2025-09-29T09:18:32Z",
+  "baseRefOid": "cd4d3c10f589fdd8efa91689653e530cf9b61308",
+  "headRefOid": "f5e449a188ce1f317ae70a15d0ecefba1271753b",
+  "isDraft": false,
+  "closedAt": "2025-09-29T09:18:32Z",
+  "baseRefName": "FE_UI",
+  "commits": {
+   "totalCount": 7
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "eda3a7ebc9c3db7190f5a2dd8532b89a03570e12"
+ },
+ {
+  "number": 11,
+  "createdAt": "2025-09-29T09:20:53Z",
+  "mergedAt": "2025-09-29T09:21:08Z",
+  "baseRefOid": "e0ce9b38fa779290a128e825eca0f0233b9c292f",
+  "headRefOid": "f5e449a188ce1f317ae70a15d0ecefba1271753b",
+  "isDraft": false,
+  "closedAt": "2025-09-29T09:21:08Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 96
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "b5f7fa4bcbfbb7381ea0715c4727b7f185b3f2e7"
+ },
+ {
+  "number": 12,
+  "createdAt": "2025-09-30T06:06:50Z",
+  "mergedAt": "2025-09-30T06:06:58Z",
+  "baseRefOid": "731f0837e6983a33ae768137f56c42cd4009e1f7",
+  "headRefOid": "5f08b1c0db691a68cbcf5a72682f2080b7564779",
+  "isDraft": false,
+  "closedAt": "2025-09-30T06:06:59Z",
+  "baseRefName": "BE",
+  "commits": {
+   "totalCount": 2
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "ba952d151eefbb0d7908626519799b3255a226f9"
+ },
+ {
+  "number": 13,
+  "createdAt": "2025-09-30T07:26:24Z",
+  "mergedAt": "2025-09-30T07:26:31Z",
+  "baseRefOid": "ba952d151eefbb0d7908626519799b3255a226f9",
+  "headRefOid": "32e90f530b2b51c40f296f1345d00210f9e543fa",
+  "isDraft": false,
+  "closedAt": "2025-09-30T07:26:31Z",
+  "baseRefName": "BE",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "b083d833c01fa8bcdbaac292c3cc76eedf352b86"
+ },
+ {
+  "number": 14,
+  "createdAt": "2025-10-13T08:12:16Z",
+  "mergedAt": "2025-10-13T08:18:46Z",
+  "baseRefOid": "f807e1c00274181b61acf6b34f290a68b16db63a",
+  "headRefOid": "8f3f90063664864fd369d2ba6d184b1587ca544e",
+  "isDraft": false,
+  "closedAt": "2025-10-13T08:18:46Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 43
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "e1d98cb793f99bd6d5ed03740f1906c1c1821c77"
+ },
+ {
+  "number": 15,
+  "createdAt": "2025-10-13T08:19:59Z",
+  "mergedAt": "2025-10-13T08:20:10Z",
+  "baseRefOid": "e1d98cb793f99bd6d5ed03740f1906c1c1821c77",
+  "headRefOid": "04f61212c7b7ebc82d2855eccfa5a978844f4991",
+  "isDraft": false,
+  "closedAt": "2025-10-13T08:20:10Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 92
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "8bd433ab403e424e9436bc42e82c7b01ad15c09f"
+ },
+ {
+  "number": 16,
+  "createdAt": "2025-10-20T08:03:26Z",
+  "mergedAt": "2025-10-20T08:05:30Z",
+  "baseRefOid": "8bd433ab403e424e9436bc42e82c7b01ad15c09f",
+  "headRefOid": "ade0dba6e20aa36111ea8608a4bbdf8987f845f8",
+  "isDraft": false,
+  "closedAt": "2025-10-20T08:05:30Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 29
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "9e57cffb6726cb175cdfd822b9e2152e40b75c00"
+ },
+ {
+  "number": 17,
+  "createdAt": "2025-10-20T08:06:37Z",
+  "mergedAt": "2025-10-20T08:21:27Z",
+  "baseRefOid": "9e57cffb6726cb175cdfd822b9e2152e40b75c00",
+  "headRefOid": "df5ab612cbe6c1fecccc0bc46915ad41f982a3ad",
+  "isDraft": false,
+  "closedAt": "2025-10-20T08:21:27Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 46
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "f7bdde42c2d8877ee310734c4d5394d155894ac4"
+ },
+ {
+  "number": 18,
+  "createdAt": "2025-10-23T19:42:46Z",
+  "mergedAt": null,
+  "baseRefOid": "6fee5557874de4d8c8822c8e0fb2c9887e195a0b",
+  "headRefOid": "851f2d9dd9980685217858da271314be381093f0",
+  "isDraft": false,
+  "closedAt": "2025-10-23T20:04:03Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 20
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": null
+ },
+ {
+  "number": 19,
+  "createdAt": "2025-10-23T19:43:20Z",
+  "mergedAt": "2025-10-23T19:43:31Z",
+  "baseRefOid": "f7bdde42c2d8877ee310734c4d5394d155894ac4",
+  "headRefOid": "70a76103ea312960bdfb841b8c4dc9d891454221",
+  "isDraft": false,
+  "closedAt": "2025-10-23T19:43:31Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 20
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "312e2d43ef61c18461b62c84883766f6d4e5d96f"
+ },
+ {
+  "number": 20,
+  "createdAt": "2025-10-23T19:50:33Z",
+  "mergedAt": null,
+  "baseRefOid": "7a720d5f7f3f58865af50445d94b320fda2e0c95",
+  "headRefOid": "6fee5557874de4d8c8822c8e0fb2c9887e195a0b",
+  "isDraft": false,
+  "closedAt": "2025-10-23T19:50:40Z",
+  "baseRefName": "BE",
+  "commits": {
+   "totalCount": 70
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": null
+ },
+ {
+  "number": 21,
+  "createdAt": "2025-10-23T20:23:06Z",
+  "mergedAt": null,
+  "baseRefOid": "6fee5557874de4d8c8822c8e0fb2c9887e195a0b",
+  "headRefOid": "7a720d5f7f3f58865af50445d94b320fda2e0c95",
+  "isDraft": false,
+  "closedAt": "2025-10-23T20:37:38Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 18
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": null
+ },
+ {
+  "number": 22,
+  "createdAt": "2025-10-23T21:02:33Z",
+  "mergedAt": "2025-10-23T21:02:41Z",
+  "baseRefOid": "a41afd00354a9ed64180192dec5156c130fd2550",
+  "headRefOid": "b3035247e5bd02c5910a7561e320cbd2046a3e52",
+  "isDraft": false,
+  "closedAt": "2025-10-23T21:02:41Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "c0b5c2b6756144e660b5b12359a95508e30d77f1"
+ },
+ {
+  "number": 23,
+  "createdAt": "2025-10-24T05:22:22Z",
+  "mergedAt": "2025-10-24T05:22:30Z",
+  "baseRefOid": "e9f61e4aa790c8258550fc1b751040b9eebff6af",
+  "headRefOid": "2843fd6b280e8d153f5a9ebe8869bdf47a7f83dd",
+  "isDraft": false,
+  "closedAt": "2025-10-24T05:22:30Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 2
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "95b0087f3c934e8724daae480cd9f8004bf170f6"
+ },
+ {
+  "number": 24,
+  "createdAt": "2025-10-24T07:45:49Z",
+  "mergedAt": "2025-10-24T07:45:58Z",
+  "baseRefOid": "38812adcdf87f016b702f7f685512d8817258bb8",
+  "headRefOid": "ce84e15c0f823f956be59705d50ef608b13eaf05",
+  "isDraft": false,
+  "closedAt": "2025-10-24T07:45:58Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 3
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "484dddf6cf33c1e8b12d86c7c97560fa712def33"
+ },
+ {
+  "number": 25,
+  "createdAt": "2025-10-24T07:48:19Z",
+  "mergedAt": "2025-10-24T07:48:45Z",
+  "baseRefOid": "484dddf6cf33c1e8b12d86c7c97560fa712def33",
+  "headRefOid": "b6f8399274f29c64035dd0ae16f2fd9c9cbee122",
+  "isDraft": false,
+  "closedAt": "2025-10-24T07:48:45Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "37ea82de496996a880349107337e56f65ab53e44"
+ },
+ {
+  "number": 26,
+  "createdAt": "2025-10-25T20:06:56Z",
+  "mergedAt": "2025-10-25T20:07:03Z",
+  "baseRefOid": "37ea82de496996a880349107337e56f65ab53e44",
+  "headRefOid": "3a961d988ce5f7222ebaf8d1bf83e8247b524636",
+  "isDraft": false,
+  "closedAt": "2025-10-25T20:07:03Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 3
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "51e9dc0bb3aeaf1358dfbc1cb858fe79ebd7e951"
+ },
+ {
+  "number": 27,
+  "createdAt": "2025-10-25T20:07:23Z",
+  "mergedAt": "2025-10-25T20:07:29Z",
+  "baseRefOid": "51e9dc0bb3aeaf1358dfbc1cb858fe79ebd7e951",
+  "headRefOid": "6414f52bd0ab7a4bdde087ea43fa4a094674a1a4",
+  "isDraft": false,
+  "closedAt": "2025-10-25T20:07:29Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 4
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "d4f7c32e299227f04d79517a594e684ecf8f490a"
+ },
+ {
+  "number": 28,
+  "createdAt": "2025-10-29T11:58:39Z",
+  "mergedAt": "2025-10-29T11:58:47Z",
+  "baseRefOid": "d4f7c32e299227f04d79517a594e684ecf8f490a",
+  "headRefOid": "66c1bf9db1a5edacdf7c0847e9dd1d9cd9c15843",
+  "isDraft": false,
+  "closedAt": "2025-10-29T11:58:47Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 5
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "3b06c2bf6a0790f8256078199f429d0c21fac88e"
+ },
+ {
+  "number": 29,
+  "createdAt": "2025-10-29T11:59:05Z",
+  "mergedAt": "2025-10-29T11:59:14Z",
+  "baseRefOid": "3b06c2bf6a0790f8256078199f429d0c21fac88e",
+  "headRefOid": "21182dbd71b06853c07e52da11af16a3338f90ed",
+  "isDraft": false,
+  "closedAt": "2025-10-29T11:59:14Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 15
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "c31ddc39c77d0dc78d3eec7466bfe9ff6f832b4d"
+ },
+ {
+  "number": 30,
+  "createdAt": "2025-10-30T20:58:07Z",
+  "mergedAt": "2025-10-30T21:01:47Z",
+  "baseRefOid": "c31ddc39c77d0dc78d3eec7466bfe9ff6f832b4d",
+  "headRefOid": "7c2f24f13f1d0f93f592d58b0990a1c5cfb0d06f",
+  "isDraft": false,
+  "closedAt": "2025-10-30T21:01:47Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 14
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "40b371022748663e3c638f04da4b8bd8865e3445"
+ },
+ {
+  "number": 31,
+  "createdAt": "2025-10-30T21:02:05Z",
+  "mergedAt": "2025-10-30T21:02:14Z",
+  "baseRefOid": "40b371022748663e3c638f04da4b8bd8865e3445",
+  "headRefOid": "f16bebebf1d114a7dce11079463270c60b417193",
+  "isDraft": false,
+  "closedAt": "2025-10-30T21:02:14Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 22
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "7516fc220278545fe50ddeb8bc94e092fb9efb03"
+ },
+ {
+  "number": 32,
+  "createdAt": "2025-11-01T05:13:28Z",
+  "mergedAt": "2025-11-01T05:13:59Z",
+  "baseRefOid": "7516fc220278545fe50ddeb8bc94e092fb9efb03",
+  "headRefOid": "6a2116ce2d5eb34403a0fa32249bc51e63ad9e4b",
+  "isDraft": false,
+  "closedAt": "2025-11-01T05:13:59Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 7
+  },
+  "sameRepo": true,
+  "uid": "7e9855774709f3c6",
+  "type": "User",
+  "merge": "8de9ef4971b801623ab5f0d9a9a4d756c58857c3"
+ },
+ {
+  "number": 33,
+  "createdAt": "2025-11-01T08:25:38Z",
+  "mergedAt": "2025-11-01T08:25:45Z",
+  "baseRefOid": "8de9ef4971b801623ab5f0d9a9a4d756c58857c3",
+  "headRefOid": "f464c9c4879d1ed51e4736b41e78f80359173de5",
+  "isDraft": false,
+  "closedAt": "2025-11-01T08:25:45Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 7
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "2d7e8a84e5628d7907e9a36772edc4176a815d30"
+ },
+ {
+  "number": 34,
+  "createdAt": "2025-11-01T08:27:54Z",
+  "mergedAt": "2025-11-01T09:47:43Z",
+  "baseRefOid": "ca6bc4dcb0dc871bc505e575ea429a404864945f",
+  "headRefOid": "30c4c14c18ffd296bdcf4ec7e8e6dd37de5b6df6",
+  "isDraft": false,
+  "closedAt": "2025-11-01T09:47:43Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 26
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "3aec87701d98de8c9cc65cf31690849894196d12"
+ },
+ {
+  "number": 38,
+  "createdAt": "2025-11-04T09:17:22Z",
+  "mergedAt": "2025-11-04T09:17:30Z",
+  "baseRefOid": "3aec87701d98de8c9cc65cf31690849894196d12",
+  "headRefOid": "362c4b2a298f448c10426af8ff6a5f0483bdc66e",
+  "isDraft": false,
+  "closedAt": "2025-11-04T09:17:30Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 10
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "d5991dad6c3ebf17bf046c42b0ac28c973346d1a"
+ },
+ {
+  "number": 39,
+  "createdAt": "2025-11-04T09:17:50Z",
+  "mergedAt": "2025-11-04T09:19:55Z",
+  "baseRefOid": "d5991dad6c3ebf17bf046c42b0ac28c973346d1a",
+  "headRefOid": "9d16407d17e13c44e9ac2df0bd6fc207e5ddf79a",
+  "isDraft": false,
+  "closedAt": "2025-11-04T09:19:55Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 25
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "c0d512dfd3dcdb68b54db61a506d960bb0292839"
+ },
+ {
+  "number": 40,
+  "createdAt": "2025-11-05T13:51:23Z",
+  "mergedAt": "2025-11-05T13:51:32Z",
+  "baseRefOid": "c0d512dfd3dcdb68b54db61a506d960bb0292839",
+  "headRefOid": "27be5123c07646770df8aa33eaa194b6f7924967",
+  "isDraft": false,
+  "closedAt": "2025-11-05T13:51:32Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 11
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "6b68b1ce92cfdbc3ef221bde95be1f3e7ca82de9"
+ },
+ {
+  "number": 41,
+  "createdAt": "2025-11-05T13:52:06Z",
+  "mergedAt": "2025-11-05T13:52:15Z",
+  "baseRefOid": "6b68b1ce92cfdbc3ef221bde95be1f3e7ca82de9",
+  "headRefOid": "730159d9024c0f18dea1eadea424e18c5ea7a82e",
+  "isDraft": false,
+  "closedAt": "2025-11-05T13:52:15Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 2
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "ba1c96ecc98d7a4a65fdbac5d4a07222318153bb"
+ },
+ {
+  "number": 42,
+  "createdAt": "2025-11-10T02:43:00Z",
+  "mergedAt": "2025-11-10T02:43:11Z",
+  "baseRefOid": "ba1c96ecc98d7a4a65fdbac5d4a07222318153bb",
+  "headRefOid": "975dd14b4edbbe858848f9dd89e232e36338f8b5",
+  "isDraft": false,
+  "closedAt": "2025-11-10T02:43:11Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 29
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "073ab54486858dc13ac044e3258f9c5929b9a510"
+ },
+ {
+  "number": 43,
+  "createdAt": "2025-11-10T06:06:05Z",
+  "mergedAt": "2025-11-10T06:06:14Z",
+  "baseRefOid": "073ab54486858dc13ac044e3258f9c5929b9a510",
+  "headRefOid": "33c29cd4aba02ae5bf44072361fafd397728165c",
+  "isDraft": false,
+  "closedAt": "2025-11-10T06:06:14Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 62
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "14193607d3a10d8a8f679b77bd27426b854b4590"
+ },
+ {
+  "number": 44,
+  "createdAt": "2025-11-13T05:44:15Z",
+  "mergedAt": "2025-11-13T05:45:08Z",
+  "baseRefOid": "14193607d3a10d8a8f679b77bd27426b854b4590",
+  "headRefOid": "0f14518a79d2e32a7fb8c7751498135cbd6e2fb4",
+  "isDraft": false,
+  "closedAt": "2025-11-13T05:45:09Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 15
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "bd43fce978cc321ac740a7368c593b07cc5e2942"
+ },
+ {
+  "number": 45,
+  "createdAt": "2025-11-13T05:46:28Z",
+  "mergedAt": "2025-11-13T05:46:36Z",
+  "baseRefOid": "bd43fce978cc321ac740a7368c593b07cc5e2942",
+  "headRefOid": "fef21d2c50987a848415d1675fc5b8092aa352f8",
+  "isDraft": false,
+  "closedAt": "2025-11-13T05:46:36Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 52
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "68ebcc8f59ce161eb66af3d0502fdf32309dccdf"
+ },
+ {
+  "number": 46,
+  "createdAt": "2025-11-14T06:25:46Z",
+  "mergedAt": "2025-11-14T06:25:56Z",
+  "baseRefOid": "68ebcc8f59ce161eb66af3d0502fdf32309dccdf",
+  "headRefOid": "ddf1f66c9ee656fc72d297da30c63c039c5beb83",
+  "isDraft": false,
+  "closedAt": "2025-11-14T06:25:56Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 21
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "fa7bca02b2b9ce0e11120cf1096fe7aaf82a8041"
+ },
+ {
+  "number": 47,
+  "createdAt": "2025-11-14T06:26:59Z",
+  "mergedAt": "2025-11-14T06:27:08Z",
+  "baseRefOid": "fa7bca02b2b9ce0e11120cf1096fe7aaf82a8041",
+  "headRefOid": "6c4e9478932a265fda5511fbcbbec9b056132953",
+  "isDraft": false,
+  "closedAt": "2025-11-14T06:27:08Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "3aa778cd0e6d9246a16f37b64e71f91d95864b74"
+ },
+ {
+  "number": 48,
+  "createdAt": "2025-11-14T06:48:31Z",
+  "mergedAt": "2025-11-14T06:48:41Z",
+  "baseRefOid": "3aa778cd0e6d9246a16f37b64e71f91d95864b74",
+  "headRefOid": "0c2ce01030d978ecf16f863dbb1ee2394b0394a8",
+  "isDraft": false,
+  "closedAt": "2025-11-14T06:48:41Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "c950526d6363a193155fd7d3808676ab949c039a"
+ },
+ {
+  "number": 49,
+  "createdAt": "2025-11-14T06:49:08Z",
+  "mergedAt": "2025-11-14T06:49:16Z",
+  "baseRefOid": "c950526d6363a193155fd7d3808676ab949c039a",
+  "headRefOid": "d615060a5fa92ca000a0c85aa68e46835fa14d77",
+  "isDraft": false,
+  "closedAt": "2025-11-14T06:49:16Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 3
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "d6e6cb5e20b70d2245401ffd40ad6cccda0a0979"
+ },
+ {
+  "number": 50,
+  "createdAt": "2025-11-14T07:10:57Z",
+  "mergedAt": "2025-11-14T07:11:04Z",
+  "baseRefOid": "d6e6cb5e20b70d2245401ffd40ad6cccda0a0979",
+  "headRefOid": "ccc23b69661c8d045c8eca4a4dc51bcf7b45d64f",
+  "isDraft": false,
+  "closedAt": "2025-11-14T07:11:04Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "5a7c79416b1d5feadd6e33accfa6e8fa277572ff"
+ },
+ {
+  "number": 51,
+  "createdAt": "2025-11-14T15:57:50Z",
+  "mergedAt": "2025-11-14T15:57:57Z",
+  "baseRefOid": "5a7c79416b1d5feadd6e33accfa6e8fa277572ff",
+  "headRefOid": "0e96d1a1f4268abd6e663750ba92535a2880a996",
+  "isDraft": false,
+  "closedAt": "2025-11-14T15:57:57Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "346696cc918a427a6b333c30eee3b64f95f304f2"
+ },
+ {
+  "number": 52,
+  "createdAt": "2025-11-22T09:31:24Z",
+  "mergedAt": "2025-11-22T09:31:30Z",
+  "baseRefOid": "346696cc918a427a6b333c30eee3b64f95f304f2",
+  "headRefOid": "5d391ce39c03369731bef5ed2ac3627e0f399b6e",
+  "isDraft": false,
+  "closedAt": "2025-11-22T09:31:30Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 19
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "e6533fab63cb04f8a9e6d16187eb7895ba6ee475"
+ },
+ {
+  "number": 53,
+  "createdAt": "2025-11-22T09:31:42Z",
+  "mergedAt": "2025-11-22T09:31:48Z",
+  "baseRefOid": "e6533fab63cb04f8a9e6d16187eb7895ba6ee475",
+  "headRefOid": "5f03433f36ef667a456cdd7bdc07508eda38e3e8",
+  "isDraft": false,
+  "closedAt": "2025-11-22T09:31:48Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 11
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "6b6445deb3289c88b4e5de37bbfe663f2281587f"
+ },
+ {
+  "number": 54,
+  "createdAt": "2025-11-22T14:40:17Z",
+  "mergedAt": "2025-11-22T14:40:29Z",
+  "baseRefOid": "6b6445deb3289c88b4e5de37bbfe663f2281587f",
+  "headRefOid": "0ff34ed9a73229a12c7d9bb688d1ec580e1a8823",
+  "isDraft": false,
+  "closedAt": "2025-11-22T14:40:29Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 19
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "51e4d4d4c2ff43b5f3ad2618d58d349908d32d04"
+ },
+ {
+  "number": 55,
+  "createdAt": "2025-11-22T14:40:50Z",
+  "mergedAt": "2025-11-22T14:40:57Z",
+  "baseRefOid": "51e4d4d4c2ff43b5f3ad2618d58d349908d32d04",
+  "headRefOid": "b91ae0e20a2ea0f0c361c9eee196515be3980cf3",
+  "isDraft": false,
+  "closedAt": "2025-11-22T14:40:57Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 8
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "cbf22f6d0e0dd671eb28f2678ce6d39062e27506"
+ },
+ {
+  "number": 56,
+  "createdAt": "2025-11-23T07:56:41Z",
+  "mergedAt": "2025-11-23T07:56:48Z",
+  "baseRefOid": "cbf22f6d0e0dd671eb28f2678ce6d39062e27506",
+  "headRefOid": "c65696231bb4d0135f1340197da5c91882bf337f",
+  "isDraft": false,
+  "closedAt": "2025-11-23T07:56:48Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 18
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "fa0a1fd228049fb16571c75c521dc2fdf8fcc2a6"
+ },
+ {
+  "number": 57,
+  "createdAt": "2025-11-23T07:57:02Z",
+  "mergedAt": "2025-11-23T07:57:09Z",
+  "baseRefOid": "fa0a1fd228049fb16571c75c521dc2fdf8fcc2a6",
+  "headRefOid": "3a1ebc5c4f3c0ddecd786d351a8c9105421377b9",
+  "isDraft": false,
+  "closedAt": "2025-11-23T07:57:09Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 18
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "b910c586acb2a76d2d6eb92ed049bdd3be954ae0"
+ },
+ {
+  "number": 58,
+  "createdAt": "2026-01-17T10:46:29Z",
+  "mergedAt": "2026-01-17T10:47:02Z",
+  "baseRefOid": "b910c586acb2a76d2d6eb92ed049bdd3be954ae0",
+  "headRefOid": "ecf806fc6be0d5add04d6bcca7302cb657291445",
+  "isDraft": false,
+  "closedAt": "2026-01-17T10:47:02Z",
+  "baseRefName": "main",
+  "commits": {
+   "totalCount": 1
+  },
+  "sameRepo": true,
+  "uid": "eaa151f3f0c4c7c7",
+  "type": "User",
+  "merge": "6fa34f3748f7910730493f2c82db08fb1b2db1a1"
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "pr": "172",
+ "parents": [
+  "7a6fdf13b51dcf2140278766886533325cd57400",
+  "3bc4c7d46a45c54d7acf8f8c723c06605a60ab4e"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/student-context/team-conclusion.service.spec.ts",
+   "modified",
+   64
+  ],
+  [
+   "src/modules/student-context/team-conclusion.service.ts",
+   "modified",
+   21
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   25
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

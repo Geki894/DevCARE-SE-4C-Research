@@ -1,0 +1,229 @@
+{
+  "version": "pr-risk-v1",
+  "description": "Versioned review-risk policy for newly received pull requests.",
+  "missingDataStatus": "UNDETERMINED",
+  "indicators": {
+    "c1": {
+      "enabled": true,
+      "formula": "additions + deletions",
+      "scope": "diff"
+    },
+    "c2": {
+      "enabled": true,
+      "primaryMetric": "cognitive",
+      "secondaryMetric": "cyclomatic",
+      "scope": "changed_ast_only",
+      "riskAggregation": "positive_delta",
+      "productionFirstFallbackToAnalyzable": true
+    },
+    "c3": {
+      "enabled": true,
+      "canonicalFindingMode": "INTRODUCED",
+      "snapshotStoredForStage2": true
+    },
+    "c4": {
+      "enabled": true,
+      "granularity": ["file", "function", "module"],
+      "canonicalAggregation": "changed_line_weighted_file",
+      "historyScope": "entire_current_project",
+      "authorMatching": "github_oauth_id_then_git_username_and_email",
+      "familiarity": {
+        "touchSmoothing": 1,
+        "newModuleFamiliarity": 0.5,
+        "maxHistoryFiles": 50
+      }
+    }
+  },
+  "normalization": {
+    "mode": "manual_threshold",
+    "manualThresholds": {
+      "c1CodeChurn": 300,
+      "c2CognitiveComplexity": 30,
+      "c3IntroducedFindings": 10
+    },
+    "formula": "clamp(raw / threshold, 0, 1)",
+    "zeroThresholdBehavior": "raw_positive_is_1_else_0",
+    "runtimeHistoricalPrQuery": false
+  },
+  "weights": {
+    "c1CodeChurn": 0.32,
+    "c2CognitiveComplexity": 0.24,
+    "c3IntroducedFindings": 0.18,
+    "c4AuthorUnfamiliarity": 0.26
+  },
+  "riskLevels": {
+    "lowMax": 0.39,
+    "mediumMax": 0.69,
+    "highMax": 0.89
+  },
+  "criticalIncidentKinds": ["VERIFIED_SECRET_EXPOSURE"],
+  "reasonThreshold": 0.5,
+  "riskFloors": {
+    "securityBoundary": "MEDIUM",
+    "sideEffectWithoutTests": "MEDIUM"
+  },
+  "reviewPriority": {
+    "initialAttentionLevels": ["HIGH", "CRITICAL"],
+    "min": 1,
+    "max": 100,
+    "direction": "lower_first",
+    "byRiskLevel": {
+      "CRITICAL": 1,
+      "HIGH": 25,
+      "MEDIUM": 50,
+      "LOW": 75
+    }
+  },
+  "classificationPatterns": {
+    "securityBoundary": [
+      "*.guard.ts",
+      "*.strategy.ts",
+      "*.policy.ts",
+      "@UseGuards",
+      "@Roles",
+      "@Permissions",
+      "JWT",
+      "Passport",
+      "ownership check"
+    ],
+    "stateTransition": [
+      "status",
+      "state",
+      "phase",
+      "lifecycle",
+      "approve",
+      "reject",
+      "markPaid",
+      "refund",
+      "activate"
+    ],
+    "databaseMutation": [
+      "prisma.<model>.create",
+      "prisma.<model>.update",
+      "prisma.<model>.delete",
+      "prisma.<model>.upsert",
+      "prisma.$transaction",
+      "prisma.$executeRaw",
+      "prisma.$queryRaw"
+    ],
+    "sideEffectBoundary": [
+      "@Processor",
+      "@Process(",
+      "BullQueue",
+      "createTransport(",
+      "sendMail(",
+      "sendEmail(",
+      "EventEmitter2",
+      "eventEmitter.emit(",
+      "queue.add(",
+      "fs.",
+      "writeFile(",
+      "unlink(",
+      "prisma.$transaction",
+      "prisma.$executeRaw"
+    ],
+    "externalProvider": [
+      "fetch",
+      "Axios",
+      "Octokit",
+      "GitHubPort",
+      "payment gateway",
+      "OAuth",
+      "SMTP",
+      "SES"
+    ],
+    "nestjsDecorators": [
+      "@Controller",
+      "@Get",
+      "@Post",
+      "@Put",
+      "@Patch",
+      "@Delete",
+      "@UseGuards",
+      "@Roles",
+      "@Permissions",
+      "@Inject",
+      "@OnEvent",
+      "@Cron",
+      "@Processor"
+    ],
+    "customDecorators": []
+  },
+  "impactGraph": {
+    "maxTraversalSeconds": 60,
+    "maxHops": 3,
+    "maxNodes": 2000,
+    "maxEdges": 10000,
+    "lowConfidenceEdgesAreEvidence": true,
+    "relations": [
+      "CALLS",
+      "CALLED_BY",
+      "IMPORTS",
+      "EXPORTED_BY",
+      "INJECTED_PROVIDER",
+      "IMPLEMENTS",
+      "ROUTES_TO",
+      "PROTECTED_BY",
+      "READS_FROM",
+      "WRITES_TO",
+      "CALLS_EXTERNAL_PROVIDER",
+      "TESTS"
+    ]
+  },
+  "testRelationship": {
+    "controllerTestRequiresServiceRelation": true,
+    "requiresImportCallOrRouteToChangedSymbol": true
+  },
+  "sourceStorage": {
+    "storeCodeSlicesInPostgres": true,
+    "maxSliceBytes": 262144,
+    "maxCheckoutFiles": 2000,
+    "retentionDays": 180,
+    "readRoles": ["ADMIN", "SUPERVISOR", "TEACHER"],
+    "auditEveryRead": false
+  },
+  "retention": {
+    "evidenceAndAnalysisResultDays": 180,
+    "rawReportAndPatchDays": 30,
+    "ephemeralCheckout": "delete_after_analysis"
+  },
+  "sonarqube": {
+    "distribution": "community_build",
+    "deployment": "docker",
+    "runInCi": false,
+    "branchSource": "admin_teacher_or_team_leader_repository_configuration",
+    "unsupportedBranchStatus": "UNAVAILABLE",
+    "qualityProfile": "default"
+  },
+  "queue": {
+    "names": [
+      "devcare.repository-sync",
+      "devcare.pr-analysis",
+      "devcare.pr-reanalysis",
+      "devcare.queue-snapshot",
+      "devcare.llm",
+      "devcare.analysis-dlq"
+    ],
+    "analysisQueue": "devcare.analysis",
+    "maxAttempts": 3,
+    "backoff": "exponential",
+    "retryDelaySeconds": 30,
+    "jobTimeoutSeconds": 300,
+    "globalConcurrency": 4,
+    "repositoryAnalysisConcurrency": 1,
+    "projectAnalysisConcurrency": 2,
+    "removeOnComplete": {
+      "count": 1000,
+      "ageSeconds": 604800
+    },
+    "removeOnFail": {
+      "count": 5000,
+      "ageSeconds": 2592000
+    }
+  },
+  "redis": {
+    "namespaceTemplate": "devcare:${NODE_ENV}:",
+    "developmentPersistence": "none",
+    "urlSource": "environment_or_secret_manager"
+  }
+}

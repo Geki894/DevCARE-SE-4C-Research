@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "pr": "138",
+ "run": "42959454997",
+ "job": 130322260822,
+ "checkout": "5f79a0ee5ccbad3390f399cd811bd425d9d78c1e",
+ "pr_ref": "138",
+ "lint_seen": true,
+ "eslint": true,
+ "architecture": false,
+ "diagnostics": [
+  {
+   "file": "src/modules/auth/auth.service.spec.ts",
+   "line": 118,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/auth/auth.service.spec.ts",
+   "line": 122,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/auth/auth.service.spec.ts",
+   "line": 126,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  }
+ ]
+}

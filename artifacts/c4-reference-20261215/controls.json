@@ -1,0 +1,758 @@
+[
+ {
+  "test": "plain",
+  "parser": "compiler",
+  "expected": [
+   1,
+   0,
+   0
+  ],
+  "observed": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "plain",
+  "parser": "oxc",
+  "expected": [
+   1,
+   0,
+   0
+  ],
+  "observed": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "plain",
+  "parser": "tree",
+  "expected": [
+   1,
+   0,
+   0
+  ],
+  "observed": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "else if",
+  "parser": "compiler",
+  "expected": [
+   1,
+   0,
+   0
+  ],
+  "observed": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "else if",
+  "parser": "oxc",
+  "expected": [
+   1,
+   0,
+   0
+  ],
+  "observed": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "else if",
+  "parser": "tree",
+  "expected": [
+   1,
+   0,
+   0
+  ],
+  "observed": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "else, both",
+  "parser": "compiler",
+  "expected": [
+   2,
+   0,
+   0
+  ],
+  "observed": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "else, both",
+  "parser": "oxc",
+  "expected": [
+   2,
+   0,
+   0
+  ],
+  "observed": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "else, both",
+  "parser": "tree",
+  "expected": [
+   2,
+   0,
+   0
+  ],
+  "observed": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "loops",
+  "parser": "compiler",
+  "expected": [
+   5,
+   0,
+   0
+  ],
+  "observed": [
+   5,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "loops",
+  "parser": "oxc",
+  "expected": [
+   5,
+   0,
+   0
+  ],
+  "observed": [
+   5,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "loops",
+  "parser": "tree",
+  "expected": [
+   5,
+   0,
+   0
+  ],
+  "observed": [
+   5,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "comment",
+  "parser": "compiler",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "comment",
+  "parser": "oxc",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "comment",
+  "parser": "tree",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "nested right",
+  "parser": "compiler",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "nested right",
+  "parser": "oxc",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "nested right",
+  "parser": "tree",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "nested left",
+  "parser": "compiler",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "nested left",
+  "parser": "oxc",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "nested left",
+  "parser": "tree",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "test only",
+  "parser": "compiler",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "test only",
+  "parser": "oxc",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "test only",
+  "parser": "tree",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "nested x3",
+  "parser": "compiler",
+  "expected": [
+   0,
+   2,
+   0
+  ],
+  "observed": [
+   0,
+   2,
+   0
+  ]
+ },
+ {
+  "test": "nested x3",
+  "parser": "oxc",
+  "expected": [
+   0,
+   2,
+   0
+  ],
+  "observed": [
+   0,
+   2,
+   0
+  ]
+ },
+ {
+  "test": "nested x3",
+  "parser": "tree",
+  "expected": [
+   0,
+   2,
+   0
+  ],
+  "observed": [
+   0,
+   2,
+   0
+  ]
+ },
+ {
+  "test": "two children",
+  "parser": "compiler",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "two children",
+  "parser": "oxc",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "two children",
+  "parser": "tree",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "ordinary shorthand",
+  "parser": "compiler",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "test": "ordinary shorthand",
+  "parser": "oxc",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "test": "ordinary shorthand",
+  "parser": "tree",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "test": "quoted key",
+  "parser": "compiler",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "test": "quoted key",
+  "parser": "oxc",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "test": "quoted key",
+  "parser": "tree",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "test": "computed",
+  "parser": "compiler",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "computed",
+  "parser": "oxc",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "computed",
+  "parser": "tree",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "destructure",
+  "parser": "compiler",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "destructure",
+  "parser": "oxc",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "destructure",
+  "parser": "tree",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "string",
+  "parser": "compiler",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "string",
+  "parser": "oxc",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "string",
+  "parser": "tree",
+  "expected": [
+   0,
+   0,
+   0
+  ],
+  "observed": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "test": "multiline",
+  "parser": "compiler",
+  "expected": [
+   1,
+   0,
+   2
+  ],
+  "observed": [
+   1,
+   0,
+   2
+  ]
+ },
+ {
+  "test": "multiline",
+  "parser": "oxc",
+  "expected": [
+   1,
+   0,
+   2
+  ],
+  "observed": [
+   1,
+   0,
+   2
+  ]
+ },
+ {
+  "test": "multiline",
+  "parser": "tree",
+  "expected": [
+   1,
+   0,
+   2
+  ],
+  "observed": [
+   1,
+   0,
+   2
+  ]
+ },
+ {
+  "test": "JSX",
+  "parser": "compiler",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "JSX",
+  "parser": "oxc",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "JSX",
+  "parser": "tree",
+  "expected": [
+   0,
+   1,
+   0
+  ],
+  "observed": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "test": "TypeScript",
+  "parser": "compiler",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "test": "TypeScript",
+  "parser": "oxc",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "test": "TypeScript",
+  "parser": "tree",
+  "expected": [
+   0,
+   0,
+   1
+  ],
+  "observed": [
+   0,
+   0,
+   1
+  ]
+ }
+]

@@ -1,0 +1,111 @@
+{
+  "status": "COMPLETE",
+  "score": 0,
+  "level": "MEDIUM",
+  "confidence": null,
+  "reasonCodes": [
+    "POLICY_RISK_FLOOR",
+    "SECURITY_BOUNDARY_CHANGED"
+  ],
+  "convention": {
+    "version": "4c-v1-20261215",
+    "referenceId": "4c-v1-20261215",
+    "referenceSHA256": "3c4091b08e8cab4690d93690e14c98f5a2b1e804b84a114489109c5a2261fbf5",
+    "inclusiveMinimums": [
+      0.496007,
+      0.780555,
+      0.891899
+    ],
+    "asOf": "2026-12-16T00:00:00Z",
+    "priorPRs": 0,
+    "history": "NO_SITES",
+    "parts": [
+      {
+        "metric": "churn",
+        "raw": 0,
+        "less": 0,
+        "equal": 0,
+        "N": 629,
+        "value": 0,
+        "weight": 0.32,
+        "term": 0
+      },
+      {
+        "metric": "branches",
+        "raw": 0,
+        "less": 0,
+        "equal": 108,
+        "N": 629,
+        "value": 0,
+        "weight": 0.24,
+        "term": 0
+      },
+      {
+        "metric": "sites",
+        "raw": 0,
+        "less": 0,
+        "equal": 80,
+        "N": 629,
+        "value": 0,
+        "weight": 0.18,
+        "term": 0
+      }
+    ],
+    "c4": {
+      "rules": [
+        {
+          "rule": "curly",
+          "m": 0,
+          "k": 1545,
+          "n": 5717,
+          "source": "REFERENCE",
+          "q": 0.2703269802413009,
+          "mq": 0
+        },
+        {
+          "rule": "no-nested-ternary",
+          "m": 0,
+          "k": 294,
+          "n": 3952,
+          "source": "REFERENCE",
+          "q": 0.0746079919069297,
+          "mq": 0
+        },
+        {
+          "rule": "object-shorthand",
+          "m": 0,
+          "k": 82,
+          "n": 40466,
+          "source": "REFERENCE",
+          "q": 0.002051003261836513,
+          "mq": 0
+        }
+      ],
+      "L": 0,
+      "value": 0,
+      "weight": 0.26,
+      "term": 0
+    },
+    "score": 0,
+    "conventionLevel": "LOW",
+    "priorEvidence": [],
+    "evidence": {
+      "baseSha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "headSha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "files": [
+        {
+          "path": "empty.js",
+          "previous": "empty.js",
+          "spans": [],
+          "locations": [
+            [],
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "findings": []
+    }
+  }
+}

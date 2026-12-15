@@ -1,0 +1,57 @@
+{
+ "pr": "271",
+ "parents": [
+  "a4aac1e0cd689ead1f8c46dcb9e0010c44442356",
+  "42d41eb7a98fbc5cf2d937d21b2f063d0f193b29"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/graph/impact-projection.spec.ts",
+   "modified",
+   40
+  ],
+  [
+   "src/modules/analysis/graph/impact-projection.ts",
+   "modified",
+   30
+  ],
+  [
+   "src/modules/analysis/lineage/function-history.service.ts",
+   "modified",
+   51
+  ],
+  [
+   "src/modules/analysis/lineage/function-snapshot-relations.ts",
+   "added",
+   55
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-work-item-publisher.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/worker-runtime/impact-dependencies.spec.ts",
+   "modified",
+   82
+  ],
+  [
+   "src/worker-runtime/impact-dependencies.ts",
+   "modified",
+   30
+  ],
+  [
+   "src/worker-runtime/impact-inventory.spec.ts",
+   "added",
+   53
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   36
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

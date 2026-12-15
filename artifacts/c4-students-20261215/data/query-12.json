@@ -1,0 +1,193 @@
+{
+ "q": "\"COMP30022\" in:readme is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 41,
+ "rows": [
+  {
+   "nameWithOwner": "LilMikey-CN/COMP30022_Group85",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 3510,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 45
+   },
+   "createdAt": "2025-08-05T23:54:06Z",
+   "pushedAt": "2025-11-01T09:44:34Z"
+  },
+  {
+   "nameWithOwner": "RonLuu/Scheduling-of-Care-Program",
+   "description": "A group project for COMP30022",
+   "isFork": false,
+   "diskUsage": 34667,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 54
+   },
+   "createdAt": "2025-08-05T23:59:17Z",
+   "pushedAt": "2025-10-29T11:10:17Z"
+  },
+  {
+   "nameWithOwner": "cindyc-dev/comp30022",
+   "description": "PotatoCRM: A Personal Relationship Management Tool made with the T3 stack",
+   "isFork": false,
+   "diskUsage": 17603,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 34
+   },
+   "createdAt": "2023-07-27T02:30:05Z",
+   "pushedAt": "2023-12-17T10:26:11Z"
+  },
+  {
+   "nameWithOwner": "Cedric0303/comp30022-team12",
+   "description": "COMP30022 Team 12 IT Project",
+   "isFork": false,
+   "diskUsage": 7219,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 39
+   },
+   "createdAt": "2021-08-11T05:40:01Z",
+   "pushedAt": "2023-06-08T06:41:36Z"
+  },
+  {
+   "nameWithOwner": "cairinmisa/IT-Project-COMP30022",
+   "description": "Repository for IT Project - COMP30022",
+   "isFork": false,
+   "diskUsage": 3350,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 53
+   },
+   "createdAt": "2020-08-03T02:26:45Z",
+   "pushedAt": "2024-02-19T02:41:47Z"
+  },
+  {
+   "nameWithOwner": "joshcarp/epicportfol.io",
+   "description": "COMP30022 IT project for semester 2 2020 https://epicportfol.io/",
+   "isFork": false,
+   "diskUsage": 23442,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 100
+   },
+   "createdAt": "2020-07-22T11:35:15Z",
+   "pushedAt": "2026-03-21T01:57:20Z"
+  },
+  {
+   "nameWithOwner": "Guoxing-Wu/T16-05-Workbench-elves",
+   "description": "IT project: Author Workbench",
+   "isFork": false,
+   "diskUsage": 37517,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 73
+   },
+   "createdAt": "2026-08-07T00:49:07Z",
+   "pushedAt": "2026-11-12T13:07:44Z"
+  },
+  {
+   "nameWithOwner": "MrThief123/care-compass",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 14177,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 233
+   },
+   "createdAt": "2026-07-31T05:04:27Z",
+   "pushedAt": "2026-11-30T01:06:30Z"
+  },
+  {
+   "nameWithOwner": "rcpt-owner/Group22-RCPT",
+   "description": "Research Costing and Pricing Tool (RCPT) – A web-based application by Group 22 of COMP30022 for the University of Melbourne’s RIC Office. It supports research project costing and pricing with an intuitive interface, database integration, and collaborative workflows.",
+   "isFork": false,
+   "diskUsage": 891,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 28
+   },
+   "createdAt": "2025-09-07T02:29:01Z",
+   "pushedAt": "2025-10-29T05:13:00Z"
+  },
+  {
+   "nameWithOwner": "nely1/phlec-86",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 27217,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 38
+   },
+   "createdAt": "2022-08-05T05:53:19Z",
+   "pushedAt": "2023-10-12T13:11:25Z"
+  },
+  {
+   "nameWithOwner": "neerajhp/Academic-ePortfolio",
+   "description": "ePortolio implemented using React, NodeJs and MongoDB database",
+   "isFork": false,
+   "diskUsage": 33563,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 88
+   },
+   "createdAt": "2020-08-04T02:36:43Z",
+   "pushedAt": "2023-01-24T03:59:56Z"
+  }
+ ]
+}

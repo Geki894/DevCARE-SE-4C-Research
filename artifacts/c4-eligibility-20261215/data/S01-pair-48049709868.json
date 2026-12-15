@@ -1,0 +1,98 @@
+{
+ "pr": "256",
+ "parents": [
+  "124b1bb11fe3b1d922a94acad37af5a5e0b672e8",
+  "18df55f4998bad9e79c670291e648c1c11552e97"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/contribution/contribution-delivery.spec.ts",
+   "modified",
+   80
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   50
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.spec.ts",
+   "modified",
+   128
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/finding-remediation/finding-remediation.controller.ts",
+   "modified",
+   35
+  ],
+  [
+   "src/modules/finding-remediation/finding-remediation.dto.ts",
+   "modified",
+   66
+  ],
+  [
+   "src/modules/finding-remediation/finding-remediation.service.spec.ts",
+   "modified",
+   66
+  ],
+  [
+   "src/modules/finding-remediation/finding-remediation.service.ts",
+   "modified",
+   354
+  ],
+  [
+   "src/modules/finding-remediation/fix-commit-evidence.spec.ts",
+   "added",
+   108
+  ],
+  [
+   "src/modules/finding-remediation/fix-commit-evidence.ts",
+   "added",
+   191
+  ],
+  [
+   "src/modules/github-provider/github-account.spec.ts",
+   "added",
+   29
+  ],
+  [
+   "src/modules/github-provider/github-adapter.service.ts",
+   "modified",
+   17
+  ],
+  [
+   "src/modules/github-provider/github-author-policy.spec.ts",
+   "added",
+   49
+  ],
+  [
+   "src/modules/github-provider/github-author-policy.ts",
+   "modified",
+   28
+  ],
+  [
+   "src/modules/github-provider/github-port.interface.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/webhooks/github-author-check.service.spec.ts",
+   "modified",
+   36
+  ],
+  [
+   "src/modules/webhooks/github-author-check.service.ts",
+   "modified",
+   23
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

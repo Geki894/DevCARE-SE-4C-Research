@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"no-dupe-else-if\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/biomejs/biome/pull/10549",
+  "https://github.com/oven-sh/bun/pull/50600",
+  "https://github.com/denoland/deno_lint/pull/1523",
+  "https://github.com/criisspl/buscador-ofertas/pull/47",
+  "https://github.com/MadeHQ/baseplate-core/pull/271",
+  "https://github.com/words-with-agents/vite-doctor/pull/358"
+ ]
+}

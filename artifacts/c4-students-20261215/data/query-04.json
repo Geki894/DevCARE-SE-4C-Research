@@ -1,0 +1,91 @@
+{
+ "q": "\"ohtuprojekti\" in:readme is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 8,
+ "rows": [
+  {
+   "nameWithOwner": "UniversityOfHelsinkiCS/ohtuilmo-frontend",
+   "description": "React (with Redux) web-application for University of Helsinki's software engineering project course administration and sign-up",
+   "isFork": false,
+   "diskUsage": 4965,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 146
+   },
+   "createdAt": "2018-09-06T13:56:32Z",
+   "pushedAt": "2023-12-18T12:41:26Z"
+  },
+  {
+   "nameWithOwner": "doubleAgent-ohtu/doubleAgent",
+   "description": "Software project fall-2025",
+   "isFork": false,
+   "diskUsage": 1126,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 93
+   },
+   "createdAt": "2025-09-08T10:28:15Z",
+   "pushedAt": "2025-12-21T21:47:24Z"
+  },
+  {
+   "nameWithOwner": "ohturuokasovellus/OhtuRuokasovellus",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 3446,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 93
+   },
+   "createdAt": "2024-05-13T08:12:46Z",
+   "pushedAt": "2024-06-28T20:08:51Z"
+  },
+  {
+   "nameWithOwner": "ohtu-kohtalo/ohjelmistotuotantoprojekti",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 1081,
+   "defaultBranchRef": {
+    "name": "dev"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 28
+   },
+   "createdAt": "2025-01-13T08:46:55Z",
+   "pushedAt": "2025-05-10T08:35:34Z"
+  },
+  {
+   "nameWithOwner": "Infopisteprojekti/infopiste",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 5340,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 124
+   },
+   "createdAt": "2025-09-01T08:10:25Z",
+   "pushedAt": "2026-01-13T18:56:58Z"
+  }
+ ]
+}

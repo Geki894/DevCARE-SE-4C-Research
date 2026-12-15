@@ -1,0 +1,67 @@
+{
+ "v": 2,
+ "pr": "151",
+ "run": "43739778416",
+ "job": 132890147393,
+ "checkout": "78cda928cd77c584b3084c222a0166005af09e1c",
+ "pr_ref": "151",
+ "lint_seen": true,
+ "eslint": true,
+ "architecture": false,
+ "diagnostics": [
+  {
+   "file": "src/modules/github-project/github-project.service.spec.ts",
+   "line": 181,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-return"
+  },
+  {
+   "file": "src/modules/github-project/github-project.service.spec.ts",
+   "line": 181,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-call"
+  },
+  {
+   "file": "src/modules/github-project/github-project.service.spec.ts",
+   "line": 228,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-return"
+  },
+  {
+   "file": "src/modules/github-project/github-project.service.spec.ts",
+   "line": 228,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-call"
+  },
+  {
+   "file": "src/modules/github-project/github-project.service.spec.ts",
+   "line": 255,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/github-project/github-project.service.spec.ts",
+   "line": 260,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/github-project/github-project.service.spec.ts",
+   "line": 270,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/tasks/tasks.service.spec.ts",
+   "line": 253,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/tasks/tasks.service.spec.ts",
+   "line": 262,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  }
+ ]
+}

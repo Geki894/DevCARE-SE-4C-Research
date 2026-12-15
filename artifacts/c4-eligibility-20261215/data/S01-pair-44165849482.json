@@ -1,0 +1,52 @@
+{
+ "pr": "162",
+ "parents": [
+  "0be1a339d1b95bfae78c001494e34d3e29b5bd94",
+  "3fedd03da411ba29fd6289995b3255fca0975990"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/commit-module-taxonomy.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/analysis/classification/change-classifier.service.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.spec.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.ts",
+   "modified",
+   18
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.spec.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/student-context/module-experience.ts",
+   "modified",
+   3
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   47
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

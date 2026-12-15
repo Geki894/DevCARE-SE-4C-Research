@@ -1,0 +1,19 @@
+{
+ "name": "lgdlong/g3-swp391-2hand-ev-battery-trading",
+ "tip": "69e4e911f2944075f7597b12bc6073b128d4067d",
+ "readme": {
+  "SWP391": [
+   4,
+   65,
+   94,
+   95
+  ],
+  "FPT University": [
+   316
+  ]
+ },
+ "workflows": [
+  ".github/workflows/ai-review.yml",
+  ".github/workflows/ci.yml"
+ ]
+}

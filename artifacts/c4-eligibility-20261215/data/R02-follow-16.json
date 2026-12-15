@@ -1,0 +1,30 @@
+{
+ "509": {
+  "checked": 8,
+  "hits": 1,
+  "linked": 1,
+  "explicit": 0,
+  "more": false
+ },
+ "501": {
+  "checked": 7,
+  "hits": 1,
+  "linked": 0,
+  "explicit": 1,
+  "more": false
+ },
+ "490": {
+  "checked": 22,
+  "hits": 2,
+  "linked": 2,
+  "explicit": 1,
+  "more": false
+ },
+ "402": {
+  "checked": 7,
+  "hits": 1,
+  "linked": 0,
+  "explicit": 1,
+  "more": false
+ }
+}

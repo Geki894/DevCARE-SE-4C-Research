@@ -1,0 +1,56 @@
+[
+ {
+  "id": "CONV-002",
+  "url": "https://github.com/repowise-dev/repowise/pull/7253",
+  "actor": "User",
+  "inspected": 5,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-002",
+  "url": "https://github.com/aprian1337/deras/pull/63",
+  "actor": "User",
+  "inspected": 2,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-002",
+  "url": "https://github.com/NexusGPT/driftbench/pull/1504",
+  "actor": "Bot",
+  "inspected": 8,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-002",
+  "url": "https://github.com/ghokun/coyote/pull/218",
+  "actor": "User",
+  "inspected": 1,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-002",
+  "url": "https://github.com/oxc-project/oxc/pull/29008",
+  "actor": "User",
+  "inspected": 14,
+  "literal": 1,
+  "anchored": 1,
+  "head": 1
+ },
+ {
+  "id": "CONV-003",
+  "url": "https://github.com/anurag3407/career-pilot/pull/2458",
+  "actor": "User",
+  "inspected": 3,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ }
+]

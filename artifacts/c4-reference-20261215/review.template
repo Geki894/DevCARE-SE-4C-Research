@@ -1,0 +1,68 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevCARE-SE · Phiếu __TAG__</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#132f39;background:#eef3f5}
+main{max-width:960px;margin:22px auto;padding:0 14px}nav,.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav{color:white;background:#103944;padding:15px 18px;border-radius:14px}nav strong{margin-right:auto}section,details{background:white;border:1px solid #d4e0e1;border-radius:14px;padding:18px;margin:14px 0}
+h1{font-size:1.25rem;margin:5px 0;overflow-wrap:anywhere}h2{font-size:1rem;margin:12px 0}summary{font-weight:600;cursor:pointer}
+button,select,textarea,input{font:inherit;border-radius:7px;padding:7px 11px;border:1px solid #a3b8c2;max-width:100%;background:white;color:#173f49}button,.primary{cursor:pointer;font-weight:600}.primary{background:#066e63;color:white;border-color:transparent}
+button:disabled{opacity:.4}a{color:#076563;text-underline-offset:3px}textarea{width:100%;min-height:88px}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;padding:8px 0;border-bottom:1px solid #e0e8e9}
+small,.muted{color:#476475}#files{max-height:256px;overflow:auto;font-size:.92rem}#files span{overflow-wrap:anywhere;max-width:70%}#msg{font-size:.9rem;color:#8b4c13}progress{accent-color:#098376;width:100%}code{font-size:.9em}input[type=number]{width:96px}
+</style>
+<main><nav><strong>DevCARE-SE &nbsp; / &nbsp; Người đánh giá __TAG__</strong><button id="backup">Lưu bản nháp</button><button id="restore">Mở bản nháp</button><input type=file hidden id="load" accept=".json"><button class="primary" id="export">Xuất phiếu CSV</button></nav>
+<details open><summary>Quy trình đọc độc lập</summary>
+<p>Hoàn thành đủ bộ mẫu trước khi xem kết quả của người khác hoặc phần mềm. Không dùng điểm rủi ro hay nhận xét trên PR. Mở diff và kiểm tra từng file, kể cả test. Nếu GitHub rút gọn diff, dùng liên kết BASE và HEAD. Nếu chưa đủ căn cứ, chọn chưa rõ.</p>
+<p>Với mỗi quy tắc, chọn Có khi trong cùng một file số vị trí vi phạm ở HEAD nhiều hơn BASE và có ít nhất một vị trí bắt đầu tại dòng thêm ở HEAD. File mới có BASE trống. Chọn Không sau khi đã kiểm tra hết phạm vi của quy tắc. Ghi riêng nếu phát hiện thay thế, di chuyển hoặc phát sinh gián tiếp. Dòng thêm ghi dạng dòng đầu + số dòng.</p>
+<ul><li><b>curly</b> · Đếm thân nhánh và vòng lặp thiếu khối ngoặc nhọn, trừ else if. Lấy dòng bắt đầu thân lệnh.</li><li><b>no-nested-ternary</b> · Xét toán tử ba ngôi có nhánh đúng hoặc sai trực tiếp là toán tử ba ngôi sau khi bỏ ngoặc tròn. Lấy dòng đầu biểu thức ngoài.</li><li><b>object-shorthand</b> · Xét thuộc tính tường minh có khóa tĩnh và định danh giá trị trùng tên trong object literal. Bỏ qua khóa động, phương thức và destructuring.</li></ul>
+<small>Phiếu không gửi dữ liệu đi. Các liên kết mã mở GitHub. Tệp nháp lưu trên máy bằng nút Lưu bản nháp. Không dựa vào bộ nhớ trình duyệt khi chuyển máy.</small></details>
+<section><div class="tools"><button id="prev">← Trước</button><input aria-label="Số thứ tự" type=number min=1 id="jump"><span id="total"></span><button id="next">Tiếp →</button><button id="pending">Tìm phiếu chưa xong</button><select id="limit" aria-label="Phạm vi"><option value="__N__">Mẫu __N__ PR</option><option value="701">Toàn bộ 701 PR</option></select></div>
+<progress id="bar"></progress><div class="muted" id="status"></div><div id="msg" role="status"></div></section>
+<section><small id="id"></small><h1 id="repo"></h1><a id="diff" target="_blank" rel="noopener noreferrer">Mở so sánh BASE và HEAD ↗</a>
+<div id="files"></div></section><section><div id="picks"></div><h2>Minh chứng hoặc lý do chưa đủ dữ liệu</h2><textarea id="note" placeholder="Tên file, rule, số vị trí trước và sau, dòng ở HEAD. Nếu âm, xác nhận đã kiểm tra các file trong danh sách."></textarea>
+<div class="tools"><button id="save" class="primary">Ghi phiếu và tiếp tục</button><span id="decision"></span></div></section></main>
+<script>
+const data=__DATA__,tag="__TAG__", $=x=>document.getElementById(x),fields=['curly','no-nested-ternary','object-shorthand','Phạm vi đã đọc'];
+const storage="devcare-ref-v1-"+tag; let answers={},i=0;
+try{answers=JSON.parse(localStorage.getItem(storage)||'{}')}catch{}
+const link=(parent,t,url)=>{const a=document.createElement('a');a.href=url;a.textContent=t;a.target='_blank';a.rel='noopener noreferrer';parent.append(a)};
+for(const [j,title] of fields.entries()){
+ const l=document.createElement('label');l.className='row';l.textContent=title;
+ const s=document.createElement('select');s.id='q'+j;s.append(new Option('Chưa chọn',''));
+ for(const [v,t] of (j===3?[['FULL','Đã kiểm tra hết'],['PARTIAL','Thiếu ngữ cảnh']]:[['1','Có'],['0','Không'],['?','Chưa rõ']]))s.append(new Option(t,v));
+ l.append(s);$('picks').append(l)
+}
+function limit(){return Number($('limit').value)}
+function render(){
+ i=Math.max(0,Math.min(i,limit()-1));const [k,repo,base,head,files]=data[i],a=answers[k];$('jump').max=limit();$('jump').value=i+1;$('total').textContent='/ '+limit();
+ $('id').textContent='Mã '+k+' · '+files.length+' file';$('repo').textContent=repo;
+ const root='https://github.com/'+repo;$('diff').href=root+'/compare/'+base+'...'+head;$('files').replaceChildren();
+ for(const [p,old,line] of files){
+  const row=document.createElement('div');row.className='row';const t=document.createElement('span');t.textContent=p+' · '+(line||'Không có dòng thêm');row.append(t);
+  const d=document.createElement('div'),enc=p=>p.split('/').map(encodeURIComponent).join('/');
+  if(old)link(d,'BASE',root+'/blob/'+base+'/'+enc(old));else d.append('File mới');
+  d.append(' · ');link(d,'HEAD',root+'/blob/'+head+'/'+enc(p));row.append(d);$('files').append(row);
+ }
+ for(let j=0;j<4;j++)$('q'+j).value=a?.v[j]??'';
+ $('note').value=a?.note||'';$('decision').textContent=a?'Đã ghi · '+a.result:'';
+ let done=data.slice(0,limit()).filter(x=>answers[x[0]]).length;$('bar').max=limit();$('bar').value=done;$('status').textContent='Đã ghi '+done+' / '+limit()+' phiếu';$('prev').disabled=i===0;$('next').disabled=i===limit()-1;
+}
+function persist(){try{localStorage.setItem(storage,JSON.stringify(answers))}catch{$('msg').textContent='Trình duyệt không hỗ trợ lưu tự động. Hãy lưu bản nháp.'}}
+$('save').onclick=()=>{
+ const v=fields.map((_,j)=>$('q'+j).value),note=$('note').value.trim();
+ if(!note||v.includes(''))return alert('Vui lòng hoàn thành các lựa chọn và minh chứng.');
+ const result=v[3]!=='FULL'||v.includes('?')?'UNKNOWN':v.includes('1')?'1':'0';
+ answers[data[i][0]]={v,note,result,at:new Date().toISOString()};persist();i++;render()
+};
+$('next').onclick=()=>{i++;render()};$('prev').onclick=()=>{i--;render()};$('jump').onchange=()=>{i=Math.floor(Number($('jump').value)||1)-1;render()};$('limit').onchange=render;
+$('pending').onclick=()=>{const n=data.slice(0,limit()).findIndex(x=>!answers[x[0]]);if(n>=0){i=n;render()}else alert('Đã ghi đủ phiếu.')};
+function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('backup').onclick=()=>download('draft-'+tag+'.json',JSON.stringify({tag,answers}),'application/json');
+$('restore').onclick=()=>$('load').click();$('load').onchange=async()=>{try{const v=JSON.parse(await $('load').files[0].text());if(v.tag!==tag||!v.answers)throw Error();if(confirm('Dùng bản nháp đã chọn thay cho bản đang mở?')){answers=v.answers;persist();render()}}catch{alert('Tệp không đúng phiếu.')}};
+$('export').onclick=()=>{
+ const items=data.slice(0,limit());if(items.some(x=>!answers[x[0]]))return alert('Hãy hoàn thành bộ phiếu đã chọn hoặc lưu bản nháp.');
+ const q=s=>'"'+String(s).replace(/"/g,'""')+'"';
+ const rows=items.map(([k])=>{let a=answers[k];return [k,...a.v.slice(0,3),a.v[3],a.result,a.note.replace(/^[=+\-@]/,"'$&"),a.at].map(q).join(',')});
+ download('reviewed-'+tag+'.csv','\ufeffcase,curly,no_nested_ternary,object_shorthand,coverage,decision,evidence,reviewed_utc\r\n'+rows.join('\r\n'),'text/csv;charset=utf-8')
+};render()
+</script></html>

@@ -1,0 +1,3381 @@
+{
+  "versions": {
+    "eslint": "9.39.5",
+    "typescript-eslint": "8.72.1",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "typescript": "5.9.3"
+  },
+  "profiles": {
+    ".js": [
+      "array-callback-return",
+      "constructor-super",
+      "for-direction",
+      "getter-return",
+      "no-async-promise-executor",
+      "no-case-declarations",
+      "no-class-assign",
+      "no-compare-neg-zero",
+      "no-cond-assign",
+      "no-const-assign",
+      "no-constant-binary-expression",
+      "no-constant-condition",
+      "no-control-regex",
+      "no-debugger",
+      "no-delete-var",
+      "no-dupe-args",
+      "no-dupe-class-members",
+      "no-dupe-else-if",
+      "no-dupe-keys",
+      "no-duplicate-case",
+      "no-empty",
+      "no-empty-character-class",
+      "no-empty-pattern",
+      "no-empty-static-block",
+      "no-ex-assign",
+      "no-extra-boolean-cast",
+      "no-fallthrough",
+      "no-func-assign",
+      "no-global-assign",
+      "no-import-assign",
+      "no-invalid-regexp",
+      "no-irregular-whitespace",
+      "no-loss-of-precision",
+      "no-misleading-character-class",
+      "no-new-native-nonconstructor",
+      "no-nonoctal-decimal-escape",
+      "no-obj-calls",
+      "no-octal",
+      "no-prototype-builtins",
+      "no-redeclare",
+      "no-regex-spaces",
+      "no-self-assign",
+      "no-setter-return",
+      "no-shadow-restricted-names",
+      "no-sparse-arrays",
+      "no-this-before-super",
+      "no-undef",
+      "no-unexpected-multiline",
+      "no-unreachable",
+      "no-unsafe-finally",
+      "no-unsafe-negation",
+      "no-unsafe-optional-chaining",
+      "no-unused-labels",
+      "no-unused-private-class-members",
+      "no-unused-vars",
+      "no-useless-backreference",
+      "no-useless-catch",
+      "no-useless-escape",
+      "no-with",
+      "react-hooks/exhaustive-deps",
+      "react-hooks/rules-of-hooks",
+      "require-yield",
+      "use-isnan",
+      "valid-typeof"
+    ],
+    ".ts": [
+      "@typescript-eslint/ban-ts-comment",
+      "@typescript-eslint/no-array-constructor",
+      "@typescript-eslint/no-duplicate-enum-values",
+      "@typescript-eslint/no-empty-object-type",
+      "@typescript-eslint/no-explicit-any",
+      "@typescript-eslint/no-extra-non-null-assertion",
+      "@typescript-eslint/no-misused-new",
+      "@typescript-eslint/no-namespace",
+      "@typescript-eslint/no-non-null-asserted-optional-chain",
+      "@typescript-eslint/no-require-imports",
+      "@typescript-eslint/no-this-alias",
+      "@typescript-eslint/no-unnecessary-type-constraint",
+      "@typescript-eslint/no-unsafe-declaration-merging",
+      "@typescript-eslint/no-unsafe-function-type",
+      "@typescript-eslint/no-unused-expressions",
+      "@typescript-eslint/no-unused-vars",
+      "@typescript-eslint/no-wrapper-object-types",
+      "@typescript-eslint/prefer-as-const",
+      "@typescript-eslint/prefer-namespace-keyword",
+      "@typescript-eslint/triple-slash-reference",
+      "array-callback-return",
+      "constructor-super",
+      "for-direction",
+      "no-async-promise-executor",
+      "no-case-declarations",
+      "no-compare-neg-zero",
+      "no-cond-assign",
+      "no-constant-binary-expression",
+      "no-constant-condition",
+      "no-control-regex",
+      "no-debugger",
+      "no-delete-var",
+      "no-dupe-else-if",
+      "no-duplicate-case",
+      "no-empty",
+      "no-empty-character-class",
+      "no-empty-pattern",
+      "no-empty-static-block",
+      "no-ex-assign",
+      "no-extra-boolean-cast",
+      "no-fallthrough",
+      "no-global-assign",
+      "no-invalid-regexp",
+      "no-irregular-whitespace",
+      "no-loss-of-precision",
+      "no-misleading-character-class",
+      "no-nonoctal-decimal-escape",
+      "no-octal",
+      "no-prototype-builtins",
+      "no-regex-spaces",
+      "no-self-assign",
+      "no-shadow-restricted-names",
+      "no-sparse-arrays",
+      "no-this-before-super",
+      "no-unexpected-multiline",
+      "no-unreachable",
+      "no-unsafe-finally",
+      "no-unsafe-optional-chaining",
+      "no-unused-labels",
+      "no-unused-private-class-members",
+      "no-useless-backreference",
+      "no-useless-catch",
+      "no-useless-escape",
+      "no-var",
+      "prefer-const",
+      "prefer-rest-params",
+      "prefer-spread",
+      "react-hooks/exhaustive-deps",
+      "react-hooks/rules-of-hooks",
+      "require-yield",
+      "use-isnan",
+      "valid-typeof"
+    ],
+    ".jsx": [
+      "array-callback-return",
+      "constructor-super",
+      "for-direction",
+      "getter-return",
+      "no-async-promise-executor",
+      "no-case-declarations",
+      "no-class-assign",
+      "no-compare-neg-zero",
+      "no-cond-assign",
+      "no-const-assign",
+      "no-constant-binary-expression",
+      "no-constant-condition",
+      "no-control-regex",
+      "no-debugger",
+      "no-delete-var",
+      "no-dupe-args",
+      "no-dupe-class-members",
+      "no-dupe-else-if",
+      "no-dupe-keys",
+      "no-duplicate-case",
+      "no-empty",
+      "no-empty-character-class",
+      "no-empty-pattern",
+      "no-empty-static-block",
+      "no-ex-assign",
+      "no-extra-boolean-cast",
+      "no-fallthrough",
+      "no-func-assign",
+      "no-global-assign",
+      "no-import-assign",
+      "no-invalid-regexp",
+      "no-irregular-whitespace",
+      "no-loss-of-precision",
+      "no-misleading-character-class",
+      "no-new-native-nonconstructor",
+      "no-nonoctal-decimal-escape",
+      "no-obj-calls",
+      "no-octal",
+      "no-prototype-builtins",
+      "no-redeclare",
+      "no-regex-spaces",
+      "no-self-assign",
+      "no-setter-return",
+      "no-shadow-restricted-names",
+      "no-sparse-arrays",
+      "no-this-before-super",
+      "no-undef",
+      "no-unexpected-multiline",
+      "no-unreachable",
+      "no-unsafe-finally",
+      "no-unsafe-negation",
+      "no-unsafe-optional-chaining",
+      "no-unused-labels",
+      "no-unused-private-class-members",
+      "no-unused-vars",
+      "no-useless-backreference",
+      "no-useless-catch",
+      "no-useless-escape",
+      "no-with",
+      "react-hooks/exhaustive-deps",
+      "react-hooks/rules-of-hooks",
+      "require-yield",
+      "use-isnan",
+      "valid-typeof"
+    ],
+    ".tsx": [
+      "@typescript-eslint/ban-ts-comment",
+      "@typescript-eslint/no-array-constructor",
+      "@typescript-eslint/no-duplicate-enum-values",
+      "@typescript-eslint/no-empty-object-type",
+      "@typescript-eslint/no-explicit-any",
+      "@typescript-eslint/no-extra-non-null-assertion",
+      "@typescript-eslint/no-misused-new",
+      "@typescript-eslint/no-namespace",
+      "@typescript-eslint/no-non-null-asserted-optional-chain",
+      "@typescript-eslint/no-require-imports",
+      "@typescript-eslint/no-this-alias",
+      "@typescript-eslint/no-unnecessary-type-constraint",
+      "@typescript-eslint/no-unsafe-declaration-merging",
+      "@typescript-eslint/no-unsafe-function-type",
+      "@typescript-eslint/no-unused-expressions",
+      "@typescript-eslint/no-unused-vars",
+      "@typescript-eslint/no-wrapper-object-types",
+      "@typescript-eslint/prefer-as-const",
+      "@typescript-eslint/prefer-namespace-keyword",
+      "@typescript-eslint/triple-slash-reference",
+      "array-callback-return",
+      "constructor-super",
+      "for-direction",
+      "no-async-promise-executor",
+      "no-case-declarations",
+      "no-compare-neg-zero",
+      "no-cond-assign",
+      "no-constant-binary-expression",
+      "no-constant-condition",
+      "no-control-regex",
+      "no-debugger",
+      "no-delete-var",
+      "no-dupe-else-if",
+      "no-duplicate-case",
+      "no-empty",
+      "no-empty-character-class",
+      "no-empty-pattern",
+      "no-empty-static-block",
+      "no-ex-assign",
+      "no-extra-boolean-cast",
+      "no-fallthrough",
+      "no-global-assign",
+      "no-invalid-regexp",
+      "no-irregular-whitespace",
+      "no-loss-of-precision",
+      "no-misleading-character-class",
+      "no-nonoctal-decimal-escape",
+      "no-octal",
+      "no-prototype-builtins",
+      "no-regex-spaces",
+      "no-self-assign",
+      "no-shadow-restricted-names",
+      "no-sparse-arrays",
+      "no-this-before-super",
+      "no-unexpected-multiline",
+      "no-unreachable",
+      "no-unsafe-finally",
+      "no-unsafe-optional-chaining",
+      "no-unused-labels",
+      "no-unused-private-class-members",
+      "no-useless-backreference",
+      "no-useless-catch",
+      "no-useless-escape",
+      "no-var",
+      "prefer-const",
+      "prefer-rest-params",
+      "prefer-spread",
+      "react-hooks/exhaustive-deps",
+      "react-hooks/rules-of-hooks",
+      "require-yield",
+      "use-isnan",
+      "valid-typeof"
+    ],
+    ".cjs": [
+      "array-callback-return",
+      "constructor-super",
+      "for-direction",
+      "getter-return",
+      "no-async-promise-executor",
+      "no-case-declarations",
+      "no-class-assign",
+      "no-compare-neg-zero",
+      "no-cond-assign",
+      "no-const-assign",
+      "no-constant-binary-expression",
+      "no-constant-condition",
+      "no-control-regex",
+      "no-debugger",
+      "no-delete-var",
+      "no-dupe-args",
+      "no-dupe-class-members",
+      "no-dupe-else-if",
+      "no-dupe-keys",
+      "no-duplicate-case",
+      "no-empty",
+      "no-empty-character-class",
+      "no-empty-pattern",
+      "no-empty-static-block",
+      "no-ex-assign",
+      "no-extra-boolean-cast",
+      "no-fallthrough",
+      "no-func-assign",
+      "no-global-assign",
+      "no-import-assign",
+      "no-invalid-regexp",
+      "no-irregular-whitespace",
+      "no-loss-of-precision",
+      "no-misleading-character-class",
+      "no-new-native-nonconstructor",
+      "no-nonoctal-decimal-escape",
+      "no-obj-calls",
+      "no-octal",
+      "no-prototype-builtins",
+      "no-redeclare",
+      "no-regex-spaces",
+      "no-self-assign",
+      "no-setter-return",
+      "no-shadow-restricted-names",
+      "no-sparse-arrays",
+      "no-this-before-super",
+      "no-undef",
+      "no-unexpected-multiline",
+      "no-unreachable",
+      "no-unsafe-finally",
+      "no-unsafe-negation",
+      "no-unsafe-optional-chaining",
+      "no-unused-labels",
+      "no-unused-private-class-members",
+      "no-unused-vars",
+      "no-useless-backreference",
+      "no-useless-catch",
+      "no-useless-escape",
+      "no-with",
+      "react-hooks/exhaustive-deps",
+      "react-hooks/rules-of-hooks",
+      "require-yield",
+      "use-isnan",
+      "valid-typeof"
+    ],
+    ".mjs": [
+      "array-callback-return",
+      "constructor-super",
+      "for-direction",
+      "getter-return",
+      "no-async-promise-executor",
+      "no-case-declarations",
+      "no-class-assign",
+      "no-compare-neg-zero",
+      "no-cond-assign",
+      "no-const-assign",
+      "no-constant-binary-expression",
+      "no-constant-condition",
+      "no-control-regex",
+      "no-debugger",
+      "no-delete-var",
+      "no-dupe-args",
+      "no-dupe-class-members",
+      "no-dupe-else-if",
+      "no-dupe-keys",
+      "no-duplicate-case",
+      "no-empty",
+      "no-empty-character-class",
+      "no-empty-pattern",
+      "no-empty-static-block",
+      "no-ex-assign",
+      "no-extra-boolean-cast",
+      "no-fallthrough",
+      "no-func-assign",
+      "no-global-assign",
+      "no-import-assign",
+      "no-invalid-regexp",
+      "no-irregular-whitespace",
+      "no-loss-of-precision",
+      "no-misleading-character-class",
+      "no-new-native-nonconstructor",
+      "no-nonoctal-decimal-escape",
+      "no-obj-calls",
+      "no-octal",
+      "no-prototype-builtins",
+      "no-redeclare",
+      "no-regex-spaces",
+      "no-self-assign",
+      "no-setter-return",
+      "no-shadow-restricted-names",
+      "no-sparse-arrays",
+      "no-this-before-super",
+      "no-undef",
+      "no-unexpected-multiline",
+      "no-unreachable",
+      "no-unsafe-finally",
+      "no-unsafe-negation",
+      "no-unsafe-optional-chaining",
+      "no-unused-labels",
+      "no-unused-private-class-members",
+      "no-unused-vars",
+      "no-useless-backreference",
+      "no-useless-catch",
+      "no-useless-escape",
+      "no-with",
+      "react-hooks/exhaustive-deps",
+      "react-hooks/rules-of-hooks",
+      "require-yield",
+      "use-isnan",
+      "valid-typeof"
+    ]
+  },
+  "result": [
+    {
+      "ext": "js",
+      "mode": "new",
+      "status": "COMPLETE",
+      "policies": [
+        "CONV-001",
+        "CONV-002",
+        "CONV-003",
+        "CONV-004",
+        "CONV-005",
+        "CONV-006",
+        "CONV-007",
+        "CONV-008",
+        "CONV-009",
+        "CONV-010",
+        "CONV-011",
+        "CONV-012"
+      ],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.js",
+          "disposition": "CONTEXT_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.js",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.js",
+          "disposition": "CONTEXT_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.js",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.js",
+          "disposition": "ATTENTION_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.js",
+          "disposition": "STYLE_ONLY"
+        }
+      ]
+    },
+    {
+      "ext": "js",
+      "mode": "old",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.js",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.js",
+          "disposition": "EXISTING"
+        }
+      ]
+    },
+    {
+      "ext": "js",
+      "mode": "fixed",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": []
+    },
+    {
+      "ext": "ts",
+      "mode": "new",
+      "status": "COMPLETE",
+      "policies": [
+        "CONV-001",
+        "CONV-002",
+        "CONV-003",
+        "CONV-004",
+        "CONV-005",
+        "CONV-006",
+        "CONV-007",
+        "CONV-008",
+        "CONV-009",
+        "CONV-010",
+        "CONV-011",
+        "CONV-012"
+      ],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.ts",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.ts",
+          "disposition": "ATTENTION_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-explicit-any",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Ptype.ts",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.ts",
+          "disposition": "STYLE_ONLY"
+        }
+      ]
+    },
+    {
+      "ext": "ts",
+      "mode": "old",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-explicit-any",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Ptype.ts",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.ts",
+          "disposition": "EXISTING"
+        }
+      ]
+    },
+    {
+      "ext": "ts",
+      "mode": "fixed",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": []
+    },
+    {
+      "ext": "jsx",
+      "mode": "new",
+      "status": "COMPLETE",
+      "policies": [
+        "CONV-001",
+        "CONV-002",
+        "CONV-003",
+        "CONV-004",
+        "CONV-005",
+        "CONV-006",
+        "CONV-007",
+        "CONV-008",
+        "CONV-009",
+        "CONV-010",
+        "CONV-011",
+        "CONV-012"
+      ],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.jsx",
+          "disposition": "CONTEXT_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.jsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.jsx",
+          "disposition": "CONTEXT_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.jsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.jsx",
+          "disposition": "ATTENTION_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.jsx",
+          "disposition": "STYLE_ONLY"
+        }
+      ]
+    },
+    {
+      "ext": "jsx",
+      "mode": "old",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.jsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.jsx",
+          "disposition": "EXISTING"
+        }
+      ]
+    },
+    {
+      "ext": "jsx",
+      "mode": "fixed",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": []
+    },
+    {
+      "ext": "tsx",
+      "mode": "new",
+      "status": "COMPLETE",
+      "policies": [
+        "CONV-001",
+        "CONV-002",
+        "CONV-003",
+        "CONV-004",
+        "CONV-005",
+        "CONV-006",
+        "CONV-007",
+        "CONV-008",
+        "CONV-009",
+        "CONV-010",
+        "CONV-011",
+        "CONV-012"
+      ],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.tsx",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.tsx",
+          "disposition": "ATTENTION_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-explicit-any",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Ptype.tsx",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.tsx",
+          "disposition": "STYLE_ONLY"
+        }
+      ]
+    },
+    {
+      "ext": "tsx",
+      "mode": "old",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-explicit-any",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Ptype.tsx",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.tsx",
+          "disposition": "EXISTING"
+        }
+      ]
+    },
+    {
+      "ext": "tsx",
+      "mode": "fixed",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": []
+    },
+    {
+      "ext": "cjs",
+      "mode": "new",
+      "status": "COMPLETE",
+      "policies": [
+        "CONV-001",
+        "CONV-002",
+        "CONV-003",
+        "CONV-004",
+        "CONV-005",
+        "CONV-006",
+        "CONV-007",
+        "CONV-008",
+        "CONV-009",
+        "CONV-010",
+        "CONV-011"
+      ],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.cjs",
+          "disposition": "CONTEXT_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.cjs",
+          "disposition": "CONTEXT_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.cjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.cjs",
+          "disposition": "ATTENTION_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Ptype.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pstyle.cjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.cjs",
+          "disposition": "STYLE_ONLY"
+        }
+      ]
+    },
+    {
+      "ext": "cjs",
+      "mode": "old",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Ptype.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pstyle.cjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.cjs",
+          "disposition": "EXISTING"
+        }
+      ]
+    },
+    {
+      "ext": "cjs",
+      "mode": "fixed",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": []
+    },
+    {
+      "ext": "mjs",
+      "mode": "new",
+      "status": "COMPLETE",
+      "policies": [
+        "CONV-001",
+        "CONV-002",
+        "CONV-003",
+        "CONV-004",
+        "CONV-005",
+        "CONV-006",
+        "CONV-007",
+        "CONV-008",
+        "CONV-009",
+        "CONV-010",
+        "CONV-011",
+        "CONV-012"
+      ],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.mjs",
+          "disposition": "CONTEXT_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.mjs",
+          "disposition": "STYLE_ONLY"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.mjs",
+          "disposition": "CONTEXT_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.mjs",
+          "disposition": "REVIEW_CANDIDATE"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.mjs",
+          "disposition": "ATTENTION_REQUIRED"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "INTRODUCED",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.mjs",
+          "disposition": "STYLE_ONLY"
+        }
+      ]
+    },
+    {
+      "ext": "mjs",
+      "mode": "old",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": [
+        {
+          "tool": "eslint",
+          "ruleId": "array-callback-return",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P0.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unreachable",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P1.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-finally",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P2.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unsafe-optional-chaining",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P3.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-constant-binary-expression",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P4.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-dupe-else-if",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P5.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "valid-typeof",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P6.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "use-isnan",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P7.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "constructor-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P8.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-undef",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-this-before-super",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P9.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-async-promise-executor",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P10.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "react-hooks/rules-of-hooks",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/P11.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-unused-vars",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Punused.mjs",
+          "disposition": "EXISTING"
+        },
+        {
+          "tool": "eslint",
+          "ruleId": "no-debugger",
+          "newness": "EXISTING",
+          "verified": true,
+          "line": 1,
+          "path": "src/Pdebug.mjs",
+          "disposition": "EXISTING"
+        }
+      ]
+    },
+    {
+      "ext": "mjs",
+      "mode": "fixed",
+      "status": "COMPLETE",
+      "policies": [],
+      "findings": []
+    }
+  ],
+  "typed": [
+    {
+      "kind": "condition",
+      "mode": "new",
+      "status": "COMPLETE",
+      "verified": [
+        "@typescript-eslint/no-misused-promises"
+      ]
+    },
+    {
+      "kind": "condition",
+      "mode": "old",
+      "status": "COMPLETE",
+      "verified": []
+    },
+    {
+      "kind": "condition",
+      "mode": "fixed",
+      "status": "COMPLETE",
+      "verified": []
+    },
+    {
+      "kind": "await",
+      "mode": "new",
+      "status": "COMPLETE",
+      "verified": [
+        "@typescript-eslint/no-floating-promises"
+      ]
+    },
+    {
+      "kind": "await",
+      "mode": "old",
+      "status": "COMPLETE",
+      "verified": []
+    },
+    {
+      "kind": "await",
+      "mode": "fixed",
+      "status": "COMPLETE",
+      "verified": []
+    }
+  ]
+}

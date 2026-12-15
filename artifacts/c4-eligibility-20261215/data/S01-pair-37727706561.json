@@ -1,0 +1,67 @@
+{
+ "pr": "63",
+ "parents": [
+  "f646b51a6ebc057cec3146c2cf40740204f00278",
+  "a4d8af9187eb248b80a3e316b1167e26b148998f"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/roster.service.spec.ts",
+   "modified",
+   22
+  ],
+  [
+   "src/modules/academic/roster.service.ts",
+   "modified",
+   279
+  ],
+  [
+   "src/modules/internal-workers/dto/worker-events.dto.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.spec.ts",
+   "modified",
+   96
+  ],
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.ts",
+   "modified",
+   18
+  ],
+  [
+   "src/modules/notifications/notification-command.service.spec.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/notifications/notification-command.service.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/worker-runtime/gmail-email.adapter.spec.ts",
+   "modified",
+   79
+  ],
+  [
+   "src/worker-runtime/gmail-email.adapter.ts",
+   "modified",
+   107
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   20
+  ],
+  [
+   "test/integration/kan89-roster-retry.integration-spec.ts",
+   "added",
+   339
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

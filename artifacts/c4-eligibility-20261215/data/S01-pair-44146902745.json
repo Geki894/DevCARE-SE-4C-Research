@@ -1,0 +1,22 @@
+{
+ "pr": "160",
+ "parents": [
+  "d256d2fa3d4c2d4d374a4fa01d095f53d47023ab",
+  "53d620b3a2dd403fc5d91127b6a3699813c52bb4"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.spec.ts",
+   "modified",
+   23
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   11
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

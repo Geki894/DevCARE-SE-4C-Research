@@ -1,0 +1,98 @@
+{
+ "pr": "213",
+ "parents": [
+  "8a42e1d6da9df4394408676e36b978ee7923010a",
+  "5e4de3e7632aa1b8986e9cf1912be542c870ce64"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/sonar-verification.ts",
+   "added",
+   16
+  ],
+  [
+   "src/modules/analysis/analysis.module.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/analysis/diagnostics/sonar-verification.controller.ts",
+   "added",
+   56
+  ],
+  [
+   "src/modules/analysis/diagnostics/sonar-verification.dto.ts",
+   "added",
+   33
+  ],
+  [
+   "src/modules/analysis/diagnostics/sonar-verification.service.spec.ts",
+   "added",
+   146
+  ],
+  [
+   "src/modules/analysis/diagnostics/sonar-verification.service.ts",
+   "added",
+   204
+  ],
+  [
+   "src/modules/internal-workers/execution/internal-worker-execution.service.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-aggregate-context.ts",
+   "modified",
+   41
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-domain-result-publisher.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-execution-values.ts",
+   "modified",
+   11
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-sonar-verification.spec.ts",
+   "added",
+   129
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-sonar-verification.ts",
+   "added",
+   127
+  ],
+  [
+   "src/modules/internal-workers/transport/internal-worker-queue-dispatcher.service.ts",
+   "modified",
+   38
+  ],
+  [
+   "src/modules/prisma/preclaim-delivery-recovery.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   88
+  ],
+  [
+   "src/worker-runtime/sonar-scope-coverage.spec.ts",
+   "modified",
+   53
+  ],
+  [
+   "test/integration/sonar-verification.integration-spec.ts",
+   "added",
+   159
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

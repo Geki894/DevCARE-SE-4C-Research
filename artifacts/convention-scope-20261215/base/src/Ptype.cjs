@@ -1,0 +1,1 @@
+function f(x){const foo=x.bar;return foo();}

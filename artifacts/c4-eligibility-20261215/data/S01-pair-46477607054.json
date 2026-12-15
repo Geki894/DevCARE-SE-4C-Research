@@ -1,0 +1,93 @@
+{
+ "pr": "206",
+ "parents": [
+  "adcf6d7504b09a16b319e46758380d6ee3db0684",
+  "acfc871dcbe8a7761063b046b1eee0cb2ee54f0b"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/evidence/typed-promises-evidence.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/analysis/orchestration/commit-push-reconciliation.service.spec.ts",
+   "modified",
+   42
+  ],
+  [
+   "src/modules/analysis/orchestration/commit-push-reconciliation.service.ts",
+   "modified",
+   29
+  ],
+  [
+   "src/modules/contribution/contribution-delivery.spec.ts",
+   "modified",
+   67
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   74
+  ],
+  [
+   "src/modules/contribution/contribution.controller.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-pr-metadata-publisher.spec.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-pr-metadata-publisher.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/risk/review-priority-projection.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/student-context/commit-branch-assessment.spec.ts",
+   "added",
+   56
+  ],
+  [
+   "src/modules/student-context/commit-branch-assessment.ts",
+   "added",
+   23
+  ],
+  [
+   "src/modules/student-context/dto/student-context.dto.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/student-context/student-context.service.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/modules/webhooks/webhooks.service.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/worker-runtime/typed-promises-engine.ts",
+   "modified",
+   4
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   100
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

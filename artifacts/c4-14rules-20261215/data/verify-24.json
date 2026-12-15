@@ -1,0 +1,56 @@
+[
+ {
+  "id": "CONV-005",
+  "url": "https://github.com/Rnocek14/credit-optimizer/pull/3",
+  "actor": "User",
+  "inspected": 2,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-005",
+  "url": "https://github.com/eslint/eslint/pull/21660",
+  "actor": "User",
+  "inspected": 4,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-005",
+  "url": "https://github.com/eslint/eslint/pull/21596",
+  "actor": "User",
+  "inspected": 6,
+  "literal": 3,
+  "anchored": 1,
+  "head": 1
+ },
+ {
+  "id": "CONV-005",
+  "url": "https://github.com/heroku/heroku-kafka-jsplugin/pull/331",
+  "actor": "Bot",
+  "inspected": 2,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-005",
+  "url": "https://github.com/web-infra-dev/rslint/pull/2693",
+  "actor": "User",
+  "inspected": 2,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-006",
+  "url": "https://github.com/biomejs/biome/pull/10549",
+  "actor": "User",
+  "inspected": 31,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ }
+]

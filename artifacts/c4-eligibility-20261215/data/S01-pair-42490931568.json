@@ -1,0 +1,42 @@
+{
+ "pr": "133",
+ "parents": [
+  "69caad1c72633c4c04e1b8cc14719acc8c0015dc",
+  "c0255848d2ac6d3b2364a6301abd219e5bb67377"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/roster/roster-active-course.spec.ts",
+   "modified",
+   53
+  ],
+  [
+   "src/modules/academic/roster/roster-import-admission.ts",
+   "modified",
+   11
+  ],
+  [
+   "src/modules/academic/roster/roster-import-execution.ts",
+   "modified",
+   268
+  ],
+  [
+   "src/modules/academic/roster/roster-imports.controller.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/internal-workers/execution/internal-worker-execution.service.spec.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-failure-handler.ts",
+   "modified",
+   4
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

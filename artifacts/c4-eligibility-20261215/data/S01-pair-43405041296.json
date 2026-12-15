@@ -1,0 +1,92 @@
+{
+ "pr": "145",
+ "parents": [
+  "c55cf17fd293c8ecfcbf50af95d5397152ccecfc",
+  "2f30cd8e3e5404476f88429b09c8daf5a3412860"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/contracts/analysis-contracts.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/analysis/orchestration/commit-analysis-orchestrator.service.spec.ts",
+   "modified",
+   14
+  ],
+  [
+   "src/modules/analysis/orchestration/commit-analysis-orchestrator.service.ts",
+   "modified",
+   216
+  ],
+  [
+   "src/modules/internal-workers/execution/internal-worker-execution.service.ts",
+   "modified",
+   32
+  ],
+  [
+   "src/modules/internal-workers/execution/verified-private-key.spec.ts",
+   "added",
+   21
+  ],
+  [
+   "src/modules/internal-workers/execution/verified-private-key.ts",
+   "added",
+   65
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-bundle-publisher.ts",
+   "modified",
+   9
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-projector.spec.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-projector.ts",
+   "modified",
+   14
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-work-item-publisher.ts",
+   "modified",
+   16
+  ],
+  [
+   "src/modules/queue/queue-attention.spec.ts",
+   "modified",
+   33
+  ],
+  [
+   "src/modules/queue/queue-attention.ts",
+   "modified",
+   16
+  ],
+  [
+   "src/modules/risk/risk-policy-incidents.spec.ts",
+   "added",
+   54
+  ],
+  [
+   "src/modules/risk/risk-policy.service.ts",
+   "modified",
+   40
+  ],
+  [
+   "src/modules/risk/risk-policy.types.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   19
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

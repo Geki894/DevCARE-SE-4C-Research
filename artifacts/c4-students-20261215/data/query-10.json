@@ -1,0 +1,584 @@
+{
+ "q": "\"SWP391\" \"FPT\" in:readme is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 55,
+ "rows": [
+  {
+   "nameWithOwner": "huyhoang-doit/AuctionWebApp_FE",
+   "description": "⚖️ Front End - Jewelry Auction web app - Capstone project of semester 5 in FPT University 📘📙📗",
+   "isFork": false,
+   "diskUsage": 35150,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 168
+   },
+   "createdAt": "2024-05-19T04:47:46Z",
+   "pushedAt": "2026-10-09T11:11:27Z"
+  },
+  {
+   "nameWithOwner": "SmartAutomatedCarWash/Smart-Automated-Car-Wash-Management-System",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 34955,
+   "defaultBranchRef": {
+    "name": "dev"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 279
+   },
+   "createdAt": "2026-05-16T00:25:37Z",
+   "pushedAt": "2026-08-23T19:23:31Z"
+  },
+  {
+   "nameWithOwner": "jayykioh/TRAVYY-touring-website",
+   "description": "Travyy - our project assignment, production version is out now,",
+   "isFork": false,
+   "diskUsage": 29747,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 88
+   },
+   "createdAt": "2025-09-12T03:33:19Z",
+   "pushedAt": "2026-03-10T02:57:29Z"
+  },
+  {
+   "nameWithOwner": "nphi1410/Mavent",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 28760,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 167
+   },
+   "createdAt": "2025-05-12T15:01:15Z",
+   "pushedAt": "2026-11-09T07:27:36Z"
+  },
+  {
+   "nameWithOwner": "SWP-SCMS/frontend",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2405,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 86
+   },
+   "createdAt": "2026-09-23T04:46:05Z",
+   "pushedAt": "2026-12-06T05:31:05Z"
+  },
+  {
+   "nameWithOwner": "manhhaycode/art-tattoo-lover-fe",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 9999,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 141
+   },
+   "createdAt": "2023-09-08T13:42:07Z",
+   "pushedAt": "2023-12-04T04:50:26Z"
+  },
+  {
+   "nameWithOwner": "nhatnhm1405/seal-hackathon-system",
+   "description": "A website platform specified for organising and managing Software Engineering Agile League Hackathon.",
+   "isFork": false,
+   "diskUsage": 41217,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 118
+   },
+   "createdAt": "2026-05-16T14:10:32Z",
+   "pushedAt": "2026-09-07T01:53:19Z"
+  },
+  {
+   "nameWithOwner": "lgdlong/g3-swp391-2hand-ev-battery-trading",
+   "description": "A web-based platform for second-hand electric vehicle and battery trading. Built as part of SWP391 (Application Development Project) – Group 3 at FPT University.",
+   "isFork": false,
+   "diskUsage": 4192,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 128
+   },
+   "createdAt": "2025-09-09T15:22:07Z",
+   "pushedAt": "2025-11-28T09:09:39Z"
+  },
+  {
+   "nameWithOwner": "Nguyen-Van-Gia-Binh/Self-Storage-Facility-Rental-and-Management-System",
+   "description": "End-to-end Self-Storage Facility Rental & Management platform with multi-facility isolation, VietQR dynamic billing, digital handover, automated overdue escalation, and incident relocation workflows. Built with Spring Boot 3 & React 19.",
+   "isFork": false,
+   "diskUsage": 39780,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 379
+   },
+   "createdAt": "2026-09-08T01:07:01Z",
+   "pushedAt": "2026-11-23T13:56:42Z"
+  },
+  {
+   "nameWithOwner": "Miniks040506/SWP391-SEAL-Software-Engineering-Hackathon-Management-System",
+   "description": "SEAL – Software Engineering Hackathon Management System for SWP391 using Spring Boot and React ",
+   "isFork": false,
+   "diskUsage": 7204,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 324
+   },
+   "createdAt": "2026-05-12T17:30:39Z",
+   "pushedAt": "2026-11-14T03:25:56Z"
+  },
+  {
+   "nameWithOwner": "Baovc300904/SWP391---Group-5---SE1839",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 22659,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 122
+   },
+   "createdAt": "2025-05-15T03:08:43Z",
+   "pushedAt": "2026-02-15T13:54:20Z"
+  },
+  {
+   "nameWithOwner": "DanhYeuLapTrinh/fpt-academic-blog-ui",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2826,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 232
+   },
+   "createdAt": "2023-10-13T17:25:03Z",
+   "pushedAt": "2023-12-04T10:32:09Z"
+  },
+  {
+   "nameWithOwner": "Khoi4Work/SWP391_Project_EV-Co-ownership_Cost-sharing_System",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 3203,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 48
+   },
+   "createdAt": "2025-09-14T08:28:22Z",
+   "pushedAt": "2026-01-17T10:47:02Z"
+  },
+  {
+   "nameWithOwner": "NghiaDPTWorkk/fe-eyewear-swp391",
+   "description": "A comprehensive e-commerce and management platform built with a scalable Feature-Based Architecture. Key features include an interactive 3D Virtual Try-on utilizing Three.js, secure role-based routing for multi-tier user access (Customer, Sales, Ops, Manager), and a premium UI. Application performance and data flow were highly optimized by combinin",
+   "isFork": false,
+   "diskUsage": 52397,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 92
+   },
+   "createdAt": "2026-01-16T13:47:39Z",
+   "pushedAt": "2026-11-11T02:19:08Z"
+  },
+  {
+   "nameWithOwner": "khoatran0645/FE_SWP391_GoodsExchange",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 10008,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 134
+   },
+   "createdAt": "2024-05-06T12:48:48Z",
+   "pushedAt": "2024-08-02T07:42:35Z"
+  },
+  {
+   "nameWithOwner": "fogit-hd/SWP391_Project",
+   "description": "This is SWP391 Project as topic 6: EV Co-ownership and Cost-sharing System ",
+   "isFork": false,
+   "diskUsage": 2836,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 157
+   },
+   "createdAt": "2025-10-05T04:46:07Z",
+   "pushedAt": "2026-10-17T12:10:57Z"
+  },
+  {
+   "nameWithOwner": "JohnPham666/SWP391_ParkingManagementSystem",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 3345,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 177
+   },
+   "createdAt": "2026-06-03T08:09:34Z",
+   "pushedAt": "2026-08-06T06:50:36Z"
+  },
+  {
+   "nameWithOwner": "hieudt271004/SWP391_G1_FEdu_Be",
+   "description": "A education platform by FPT students.",
+   "isFork": false,
+   "diskUsage": 25831,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 65
+   },
+   "createdAt": "2026-05-11T04:29:36Z",
+   "pushedAt": "2026-07-28T04:20:34Z"
+  },
+  {
+   "nameWithOwner": "fu-ggwp/online-study-platform",
+   "description": "SWP Group 4",
+   "isFork": false,
+   "diskUsage": 3617,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 101
+   },
+   "createdAt": "2026-05-23T14:43:04Z",
+   "pushedAt": "2026-07-27T02:01:46Z"
+  },
+  {
+   "nameWithOwner": "phathayhay/AI-Study-Hub",
+   "description": "AI Learning Materials Management System",
+   "isFork": false,
+   "diskUsage": 5330,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 36
+   },
+   "createdAt": "2026-05-22T09:13:15Z",
+   "pushedAt": "2026-07-28T11:42:04Z"
+  },
+  {
+   "nameWithOwner": "themanhvxhg123/Learning-Path-SWP391-",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 23712,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 27
+   },
+   "createdAt": "2026-05-11T06:56:07Z",
+   "pushedAt": "2026-10-13T03:21:24Z"
+  },
+  {
+   "nameWithOwner": "VNQVNQ/swp391-su26-g2-parking-management",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 29350,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 20
+   },
+   "createdAt": "2026-05-16T00:28:59Z",
+   "pushedAt": "2026-07-31T06:30:22Z"
+  },
+  {
+   "nameWithOwner": "devbaoo/Backend-HairSalonBooking",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 463,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 101
+   },
+   "createdAt": "2024-09-05T15:25:21Z",
+   "pushedAt": "2025-12-03T07:43:15Z"
+  },
+  {
+   "nameWithOwner": "namhocfpt04/SWP391_KoiCareAtHome",
+   "description": "A project from subject Software development project(SWP391)",
+   "isFork": false,
+   "diskUsage": 23099,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 38
+   },
+   "createdAt": "2024-10-04T02:31:48Z",
+   "pushedAt": "2026-10-28T12:43:04Z"
+  },
+  {
+   "nameWithOwner": "devbaoo/Mommilk",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 39680,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 66
+   },
+   "createdAt": "2024-05-06T14:08:09Z",
+   "pushedAt": "2024-08-01T10:24:33Z"
+  },
+  {
+   "nameWithOwner": "oggycat-dev/nextjs-booking-swp391-fe",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 3686,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 95
+   },
+   "createdAt": "2025-12-01T07:57:57Z",
+   "pushedAt": "2025-12-22T00:06:35Z"
+  },
+  {
+   "nameWithOwner": "hoale-torii-4/SWP391_DrugUsePreventionSupportSystem",
+   "description": "Project team Tung Tung Tung ",
+   "isFork": false,
+   "diskUsage": 21971,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 185
+   },
+   "createdAt": "2025-05-13T02:59:42Z",
+   "pushedAt": "2025-08-11T02:20:23Z"
+  },
+  {
+   "nameWithOwner": "SWP-Gender-Health-Management/fe_server",
+   "description": "FPT University - SWP391 Project - Gender Healthcare System",
+   "isFork": false,
+   "diskUsage": 1600,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 57
+   },
+   "createdAt": "2025-05-20T07:23:41Z",
+   "pushedAt": "2025-08-06T01:55:42Z"
+  },
+  {
+   "nameWithOwner": "vtvinh24/mJOB",
+   "description": "A repository of Team 5 - SWP391: Job Market app",
+   "isFork": false,
+   "diskUsage": 49185,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 173
+   },
+   "createdAt": "2024-05-06T11:21:58Z",
+   "pushedAt": "2024-08-03T10:32:04Z"
+  },
+  {
+   "nameWithOwner": "silentlamp/website",
+   "description": "This repository is part of a full-stack book-selling website, specifically the user-facing system. It is a project for the SWP391 subject by FPT University students.",
+   "isFork": false,
+   "diskUsage": 1776,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 35
+   },
+   "createdAt": "2024-09-06T11:12:56Z",
+   "pushedAt": "2024-11-09T01:26:56Z"
+  },
+  {
+   "nameWithOwner": "DukTkaq/E-Learning",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 1284,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 53
+   },
+   "createdAt": "2026-08-11T09:02:17Z",
+   "pushedAt": "2026-09-09T02:54:28Z"
+  },
+  {
+   "nameWithOwner": "silentlamp/adminpanel",
+   "description": "This repository is part of a full-stack book-selling website, specifically the admin-facing management system. It is a project for the SWP391 subject by FPT University students.",
+   "isFork": false,
+   "diskUsage": 1789,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 28
+   },
+   "createdAt": "2024-09-06T16:04:58Z",
+   "pushedAt": "2024-11-19T00:51:28Z"
+  },
+  {
+   "nameWithOwner": "h3canlao/h3canlaoSWP391_SU25_EduHealthSystem_FE",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2781,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 32
+   },
+   "createdAt": "2025-05-28T04:29:46Z",
+   "pushedAt": "2025-08-06T17:36:18Z"
+  },
+  {
+   "nameWithOwner": "hangtran29/Equine_Project",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 45093,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 20
+   },
+   "createdAt": "2026-10-10T03:25:19Z",
+   "pushedAt": "2026-11-11T07:41:21Z"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "pr": "100",
+ "parents": [
+  "71200b7ee37e8fd28e42a675dadaee0e2a4de346",
+  "772b6d0c99e5b57e242e4447d186c40555d5de81"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/github-provider/github-adapter.service.ts",
+   "modified",
+   36
+  ],
+  [
+   "src/modules/github-provider/github-port.interface.ts",
+   "modified",
+   8
+  ],
+  [
+   "src/modules/github-provider/join-member-access.spec.ts",
+   "added",
+   53
+  ],
+  [
+   "src/modules/teams/team-join-access-reconciliation.service.spec.ts",
+   "added",
+   133
+  ],
+  [
+   "src/modules/teams/team-join-access-reconciliation.service.ts",
+   "added",
+   136
+  ],
+  [
+   "src/modules/teams/teams.module.ts",
+   "modified",
+   4
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

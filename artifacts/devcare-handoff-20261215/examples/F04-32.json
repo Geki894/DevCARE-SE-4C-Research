@@ -1,0 +1,423 @@
+{
+  "status": "COMPLETE",
+  "score": 0.650173,
+  "level": "MEDIUM",
+  "confidence": null,
+  "reasonCodes": [],
+  "convention": {
+    "version": "4c-v1-20261215",
+    "referenceId": "research-exclude-F04",
+    "referenceSHA256": "b4433238252195e8b22100fa6f8b9ffed60bc49dbe50f7b1de39f64f3fe5b06f",
+    "inclusiveMinimums": [
+      0.492542,
+      0.781825,
+      0.890544
+    ],
+    "asOf": "2026-10-16T11:08:07Z",
+    "priorPRs": 3,
+    "history": "AUTHOR",
+    "parts": [
+      {
+        "metric": "churn",
+        "raw": 201,
+        "less": 360,
+        "equal": 0,
+        "N": 613,
+        "value": 0.5872756933115824,
+        "weight": 0.32,
+        "term": 0.18792822185970637
+      },
+      {
+        "metric": "branches",
+        "raw": 24,
+        "less": 410,
+        "equal": 2,
+        "N": 613,
+        "value": 0.6704730831973899,
+        "weight": 0.24,
+        "term": 0.16091353996737356
+      },
+      {
+        "metric": "sites",
+        "raw": 17,
+        "less": 264,
+        "equal": 5,
+        "N": 613,
+        "value": 0.43474714518760194,
+        "weight": 0.18,
+        "term": 0.07825448613376834
+      }
+    ],
+    "c4": {
+      "rules": [
+        {
+          "rule": "curly",
+          "m": 3,
+          "k": 18,
+          "n": 22,
+          "source": "AUTHOR",
+          "q": 0.7916666666666666,
+          "mq": 2.375
+        },
+        {
+          "rule": "no-nested-ternary",
+          "m": 14,
+          "k": 10,
+          "n": 40,
+          "source": "AUTHOR",
+          "q": 0.2619047619047619,
+          "mq": 3.666666666666667
+        },
+        {
+          "rule": "object-shorthand",
+          "m": 0,
+          "k": 0,
+          "n": 27,
+          "source": "AUTHOR",
+          "q": 0.034482758620689655,
+          "mq": 0.0
+        }
+      ],
+      "L": 6.041666666666667,
+      "value": 0.8579881656804734,
+      "weight": 0.26,
+      "term": 0.2230769230769231
+    },
+    "score": 0.650173,
+    "conventionLevel": "MEDIUM",
+    "priorEvidence": [
+      {
+        "case": "33ba12d6dd879e0",
+        "pr": 31,
+        "merged": "2026-10-16T10:52:19Z",
+        "counts": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "case": "c773a67bb97289e",
+        "pr": 30,
+        "merged": "2026-10-15T06:44:35Z",
+        "counts": [
+          [
+            7,
+            8
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            0,
+            13
+          ]
+        ]
+      },
+      {
+        "case": "e27b34f29a41e96",
+        "pr": 29,
+        "merged": "2026-10-15T06:24:34Z",
+        "counts": [
+          [
+            11,
+            13
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            0,
+            13
+          ]
+        ]
+      }
+    ],
+    "evidence": {
+      "baseSha": "593db1e1c2601d0a6fe4cd659d3dcb7cb9b4234d",
+      "headSha": "bd7c2948378829bd19d5aef4884ef08ae62a6308",
+      "files": [
+        {
+          "path": "src/pages/member/memberships/MemberOfferSection.jsx",
+          "previous": "src/pages/member/memberships/MemberOfferSection.jsx",
+          "spans": [
+            [
+              0,
+              0,
+              1,
+              145
+            ]
+          ],
+          "locations": [
+            [],
+            [
+              [
+                52,
+                29
+              ],
+              [
+                67,
+                8
+              ],
+              [
+                73,
+                8
+              ],
+              [
+                77,
+                11
+              ],
+              [
+                92,
+                43
+              ],
+              [
+                94,
+                18
+              ],
+              [
+                106,
+                18
+              ],
+              [
+                113,
+                18
+              ],
+              [
+                116,
+                22
+              ],
+              [
+                121,
+                49
+              ],
+              [
+                122,
+                24
+              ],
+              [
+                126,
+                18
+              ],
+              [
+                133,
+                46
+              ]
+            ],
+            [],
+            [
+              [
+                36,
+                7
+              ],
+              [
+                52,
+                29
+              ],
+              [
+                55,
+                57
+              ],
+              [
+                67,
+                8
+              ],
+              [
+                73,
+                8
+              ],
+              [
+                77,
+                11
+              ],
+              [
+                77,
+                31
+              ],
+              [
+                88,
+                30
+              ],
+              [
+                92,
+                43
+              ],
+              [
+                94,
+                18
+              ],
+              [
+                99,
+                44
+              ],
+              [
+                106,
+                18
+              ],
+              [
+                113,
+                18
+              ],
+              [
+                116,
+                22
+              ],
+              [
+                121,
+                49
+              ],
+              [
+                122,
+                24
+              ],
+              [
+                126,
+                18
+              ],
+              [
+                133,
+                46
+              ]
+            ]
+          ]
+        },
+        {
+          "path": "src/pages/member/memberships/MyPlanPage.jsx",
+          "previous": "src/pages/member/memberships/MyPlanPage.jsx",
+          "spans": [
+            [
+              18,
+              0,
+              19,
+              1
+            ],
+            [
+              109,
+              17,
+              110,
+              1
+            ],
+            [
+              134,
+              3,
+              118,
+              0
+            ],
+            [
+              141,
+              0,
+              124,
+              9
+            ],
+            [
+              231,
+              1,
+              222,
+              1
+            ],
+            [
+              233,
+              1,
+              224,
+              1
+            ]
+          ],
+          "locations": [
+            [],
+            [
+              [
+                128,
+                11
+              ]
+            ],
+            [],
+            [
+              [
+                128,
+                11
+              ]
+            ]
+          ]
+        },
+        {
+          "path": "src/pages/public/login/LoginPage.jsx",
+          "previous": "src/pages/public/login/LoginPage.jsx",
+          "spans": [
+            [
+              38,
+              0,
+              39,
+              19
+            ],
+            [
+              100,
+              1,
+              119,
+              1
+            ]
+          ],
+          "locations": [
+            [
+              [
+                46,
+                23
+              ],
+              [
+                49,
+                75
+              ],
+              [
+                52,
+                23
+              ]
+            ],
+            [],
+            [],
+            [
+              [
+                46,
+                3
+              ],
+              [
+                49,
+                3
+              ],
+              [
+                49,
+                40
+              ],
+              [
+                49,
+                22
+              ],
+              [
+                52,
+                3
+              ]
+            ]
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "path": "src/pages/member/memberships/MemberOfferSection.jsx",
+          "line": 73,
+          "rule": "no-nested-ternary",
+          "base": 0,
+          "head": 1
+        }
+      ]
+    }
+  }
+}

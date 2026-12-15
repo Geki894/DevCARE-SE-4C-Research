@@ -1,0 +1,56 @@
+[
+ {
+  "id": "CONV-009",
+  "url": "https://github.com/oxc-project/oxc/pull/30382",
+  "actor": "User",
+  "inspected": 13,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-009",
+  "url": "https://github.com/riendeau/spades-game/pull/495",
+  "actor": "Bot",
+  "inspected": 1,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-009",
+  "url": "https://github.com/alphagov/govuk-frontend/pull/7714",
+  "actor": "User",
+  "inspected": 4,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-009",
+  "url": "https://github.com/pygame-community/pygame-ce/pull/4047",
+  "actor": "User",
+  "inspected": 3,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-010",
+  "url": "https://github.com/ember-best-practices/eslint-plugin-ember-best-practices/pull/94",
+  "actor": "User",
+  "inspected": 31,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-010",
+  "url": "https://github.com/oxc-project/oxc/pull/28475",
+  "actor": "User",
+  "inspected": 1,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ }
+]

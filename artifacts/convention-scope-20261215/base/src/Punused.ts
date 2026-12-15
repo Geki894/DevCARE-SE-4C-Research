@@ -1,0 +1,1 @@
+export function f(){const x=1;return 1;}

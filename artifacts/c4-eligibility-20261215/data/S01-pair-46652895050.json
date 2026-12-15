@@ -1,0 +1,92 @@
+{
+ "pr": "208",
+ "parents": [
+  "26e9fcfa8c2dffb8415e226301a7712cf26411e1",
+  "adf59e0b7640a20fa011799f91ac5b235ef550c4"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/evidence/typed-promises-evidence.spec.ts",
+   "modified",
+   88
+  ],
+  [
+   "src/modules/analysis/evidence/typed-promises-evidence.ts",
+   "modified",
+   42
+  ],
+  [
+   "src/modules/llm-review/context/review-evidence-snapshot.service.spec.ts",
+   "modified",
+   141
+  ],
+  [
+   "src/modules/llm-review/context/review-evidence-snapshot.service.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/risk/review-priority-projection.spec.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/risk/review-priority-projection.ts",
+   "modified",
+   17
+  ],
+  [
+   "src/worker-runtime/typed-context-regression.spec.ts",
+   "added",
+   253
+  ],
+  [
+   "src/worker-runtime/typed-floating-proof.spec.ts",
+   "added",
+   137
+  ],
+  [
+   "src/worker-runtime/typed-floating-proof.ts",
+   "added",
+   132
+  ],
+  [
+   "src/worker-runtime/typed-local-config.ts",
+   "added",
+   57
+  ],
+  [
+   "src/worker-runtime/typed-promises-context.ts",
+   "modified",
+   178
+  ],
+  [
+   "src/worker-runtime/typed-promises-contract.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/worker-runtime/typed-promises-engine.spec.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/worker-runtime/typed-promises-engine.ts",
+   "modified",
+   104
+  ],
+  [
+   "src/worker-runtime/typed-workspaces.ts",
+   "added",
+   102
+  ],
+  [
+   "test/integration/typed-promises.integration-spec.ts",
+   "modified",
+   124
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

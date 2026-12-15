@@ -1,0 +1,45 @@
+[
+ {
+  "id": 109519873593,
+  "job": "quality",
+  "state": "failure",
+  "steps": [
+   {
+    "n": 11,
+    "state": "failure",
+    "step": "Run npm run format:check"
+   },
+   {
+    "n": 12,
+    "state": "skipped",
+    "step": "Run npm run lint"
+   }
+  ],
+  "annotations": [
+   {
+    "path": ".github",
+    "line": 2,
+    "level": "warning",
+    "rule": [
+     "setup-node",
+     "deprecation-of-node-20-on-github-actions-runners"
+    ]
+   },
+   {
+    "path": ".github",
+    "line": 36,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": ".github",
+    "line": 1,
+    "level": "notice",
+    "rule": [
+     "ubuntu-latest",
+     "runner-images"
+    ]
+   }
+  ]
+ }
+]

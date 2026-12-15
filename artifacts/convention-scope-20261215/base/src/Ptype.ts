@@ -1,0 +1,1 @@
+export function f(x:any){const foo=x.bar;return foo();}

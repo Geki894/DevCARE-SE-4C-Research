@@ -1,0 +1,16 @@
+﻿url,repo,uid,created,merged,head,changed,modified,allfiles,lintcheck,prior_in_sample
+https://github.com/CatChen/eslint-suggestion-action/pull/7422,https://github.com/CatChen/eslint-suggestion-action,61bc7e2d43139b46,2026-12-14T19:54:02Z,,b275f9d31e6cc85eb634d7529f914367f7f8c3d9,2,0,True,False,0
+https://github.com/CatChen/eslint-suggestion-action/pull/7363,https://github.com/CatChen/eslint-suggestion-action,61bc7e2d43139b46,2026-12-06T19:40:48Z,,2fa27b33ac99f294e449dae7598318cc856b37d4,2,0,True,False,0
+https://github.com/oxc-project/oxc/pull/29008,https://github.com/oxc-project/oxc,2ed1a5fbc4258cdb,2026-11-07T18:31:28Z,,b0e0c3cb1811ca9e65d49fd9175b8e5b4f6fa230,1,0,True,False,0
+https://github.com/eslint/eslint/pull/21596,https://github.com/eslint/eslint,e740f75323313f46,2026-11-26T10:25:19Z,,94773a4d94122d6c42f364c8dc4e83a73d9af658,4,4,True,True,0
+https://github.com/CatChen/eslint-suggestion-action/pull/7416,https://github.com/CatChen/eslint-suggestion-action,61bc7e2d43139b46,2026-12-14T19:52:34Z,,31597b48331830af35559b9ceca9f1281ada5565,2,0,True,False,0
+https://github.com/CatChen/eslint-suggestion-action/pull/7417,https://github.com/CatChen/eslint-suggestion-action,61bc7e2d43139b46,2026-12-14T19:52:47Z,,387115b5c4cd74002a5ce94909516ee4938e4d72,2,0,True,False,0
+https://github.com/CatChen/eslint-suggestion-action/pull/7413,https://github.com/CatChen/eslint-suggestion-action,61bc7e2d43139b46,2026-12-14T02:56:40Z,,21e99628fe7dfcff7efcc3665c098ad1541d80b6,2,0,True,False,0
+https://github.com/CatChen/eslint-suggestion-action/pull/7388,https://github.com/CatChen/eslint-suggestion-action,61bc7e2d43139b46,2026-12-09T19:53:13Z,,c05a4e2f5b512ee487434944d065ea506c160c72,2,0,True,False,0
+https://github.com/rss-school-team-2023Q3/eCommerce-Application/pull/3,https://github.com/rss-school-team-2023Q3/eCommerce-Application,544506f187c5798c,2024-05-06T20:51:09Z,,34bcbbe98078a2d35fc1d95757eb52b35242a505,59,0,False,False,0
+https://github.com/grouparoo/grouparoo/pull/3077,https://github.com/grouparoo/grouparoo,95b3b651c72bb818,2022-03-03T15:26:57Z,,a2660745f8c31f47c6e9ba869f639dd8141e1b9f,76,75,True,False,0
+https://github.com/SamalehZen/FramerV8/pull/28,https://github.com/SamalehZen/FramerV8,2114a2bd4c9b88f2,2026-08-13T07:53:55Z,,ac3469c3c138b322e08f8d6f8a618fae2e017ad3,2,1,True,False,0
+https://github.com/ansible/ansible-ui/pull/3865,https://github.com/ansible/ansible-ui,02fc95cb28a3fdd4,2026-11-04T21:57:25Z,,6ee8982f0ac662183f7f144dae22ea0a4b7197b2,21,21,True,True,0
+https://github.com/noamdj02-netizen/ShiftPilot-PRO-SAAS/pull/1,https://github.com/noamdj02-netizen/ShiftPilot-PRO-SAAS,297e7b1f7b4bfdc4,2025-11-24T23:20:47Z,,5a6eb9aa1a756470f1fc21782da3034e1eb23d95,10,0,True,False,0
+https://github.com/firebase/firebase-js-sdk/pull/10750,https://github.com/firebase/firebase-js-sdk,8f3797716255d616,2026-12-03T10:18:02Z,,f44c794f9ca24ac0bb3b7bc21477b9aeb9fe8e8e,2,2,True,False,0
+https://github.com/leanprover/vscode-lean4/pull/776,https://github.com/leanprover/vscode-lean4,54a1b66f449f71da,2026-04-25T15:50:17Z,,85d45f26d962a9d7a84c090f2f7be13fc4cc5a0e,2,2,True,False,0

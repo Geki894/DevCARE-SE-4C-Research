@@ -1,0 +1,80 @@
+{
+ "406": {
+  "checked": 5,
+  "hits": {},
+  "more": false
+ },
+ "384": {
+  "checked": 11,
+  "hits": {},
+  "more": false
+ },
+ "442": {
+  "checked": 3,
+  "hits": {},
+  "more": false
+ },
+ "451": {
+  "checked": 3,
+  "hits": {},
+  "more": false
+ },
+ "450": {
+  "checked": 4,
+  "hits": {},
+  "more": false
+ },
+ "396": {
+  "checked": 7,
+  "hits": {},
+  "more": false
+ },
+ "394": {
+  "checked": 3,
+  "hits": {},
+  "more": false
+ },
+ "390": {
+  "checked": 4,
+  "hits": {},
+  "more": false
+ },
+ "381": {
+  "checked": 3,
+  "hits": {},
+  "more": false
+ },
+ "378": {
+  "checked": 3,
+  "hits": {},
+  "more": false
+ },
+ "376": {
+  "checked": 6,
+  "hits": {},
+  "more": false
+ },
+ "359": {
+  "checked": 3,
+  "hits": {},
+  "more": false
+ },
+ "358": {
+  "checked": 4,
+  "hits": {},
+  "more": false
+ },
+ "356": {
+  "checked": 3,
+  "hits": {},
+  "more": false
+ },
+ "355": {
+  "checked": 16,
+  "hits": {
+   "eslint": 1,
+   "no-unused-vars": 1
+  },
+  "more": false
+ }
+}

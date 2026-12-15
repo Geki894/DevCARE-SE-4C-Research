@@ -1,0 +1,1 @@
+function f(x){if(x===1)return 4;else if(x===1)return 5}

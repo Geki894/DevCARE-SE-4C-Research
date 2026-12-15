@@ -1,0 +1,15 @@
+{
+ "distinct_heads": 263,
+ "pr_line_mismatch": 0,
+ "by_rule": {
+  "object-shorthand": 8,
+  "curly": 162,
+  "no-nested-ternary": 125
+ },
+ "distinct_values": {
+  "A": 220,
+  "B": 218,
+  "C": 125,
+  "D_replay": 122
+ }
+}

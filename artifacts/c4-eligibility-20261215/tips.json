@@ -1,0 +1,30 @@
+{
+ "R01": {
+  "tip": "6a17a396a2e675e308c2470cbd1c29ac22f6583a",
+  "count": 1
+ },
+ "R02": {
+  "tip": "53f820b56e35649594163573f30b29aec4423d0e",
+  "count": 197
+ },
+ "R03": {
+  "tip": "f87a0cc388c9f74b6aa2444da42667ef98e960a6",
+  "count": 2
+ },
+ "R04": {
+  "tip": "c4d9330f5513eda0fb5df594f6b34a11fde1a934",
+  "count": 101
+ },
+ "R05": {
+  "tip": "179ae84efec61b14206d0305d941daed6c6d07f9",
+  "count": 27
+ },
+ "R06": {
+  "tip": "d75960e80a94a2b1ae03ab10558685e4478e985a",
+  "count": 82
+ },
+ "R07": {
+  "tip": "98ec0324dcaf1ead77ad3416da777d14e3d09f86",
+  "count": 133
+ }
+}

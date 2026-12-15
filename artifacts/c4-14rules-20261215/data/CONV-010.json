@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"no-this-before-super\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/ember-best-practices/eslint-plugin-ember-best-practices/pull/94",
+  "https://github.com/eslint/eslint/pull/21593",
+  "https://github.com/oxc-project/oxc/pull/28475",
+  "https://github.com/oxc-project/oxc/pull/28476",
+  "https://github.com/monstar-lab-oss/ml-frontend/pull/1208",
+  "https://github.com/mtourj/React-UI-Components/pull/1"
+ ]
+}

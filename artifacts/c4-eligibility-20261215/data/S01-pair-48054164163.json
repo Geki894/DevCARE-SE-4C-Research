@@ -1,0 +1,33 @@
+{
+ "pr": "259",
+ "parents": [
+  "90e2691f7431f51696597fcd5eecd00f9d2affd4",
+  "87cbdbd38218fbbfefa377eb85611ab58f30f85a"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/contribution/commit-budget.spec.ts",
+   "added",
+   107
+  ],
+  [
+   "src/modules/contribution/commit-budget.ts",
+   "modified",
+   58
+  ],
+  [
+   "src/modules/contribution/contribution-delivery.spec.ts",
+   "modified",
+   87
+  ],
+  [
+   "src/modules/contribution/contribution-scoring.service.ts",
+   "modified",
+   75
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

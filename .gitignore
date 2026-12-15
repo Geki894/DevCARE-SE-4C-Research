@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+node_modules/
+.npm-cache/
+.deps/
+gitdata/
+.env
+.env.*
+*.pem
+*.key
+*.zip

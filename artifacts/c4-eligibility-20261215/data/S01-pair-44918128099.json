@@ -1,0 +1,73 @@
+{
+ "pr": "178",
+ "parents": [
+  "890a615f6215793f94bc910ca3d2e67a58bd11e1",
+  "f2ff433466a9c626e7983f31e6e2f680d4002228"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/errors/error-catalog.ts",
+   "modified",
+   17
+  ],
+  [
+   "src/common/errors/error-response.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/contribution/contribution.module.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/personal-branches/personal-branches.service.spec.ts",
+   "modified",
+   19
+  ],
+  [
+   "src/modules/personal-branches/personal-branches.service.ts",
+   "modified",
+   36
+  ],
+  [
+   "src/modules/student-context/team-conclusion-allocation.spec.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/student-context/team-conclusion.model.spec.ts",
+   "modified",
+   40
+  ],
+  [
+   "src/modules/student-context/team-conclusion.model.ts",
+   "modified",
+   54
+  ],
+  [
+   "src/modules/student-context/team-conclusion.service.spec.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/student-context/team-conclusion.service.ts",
+   "modified",
+   39
+  ],
+  [
+   "src/modules/tasks/tasks.module.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/tasks/tasks.service.ts",
+   "modified",
+   4
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

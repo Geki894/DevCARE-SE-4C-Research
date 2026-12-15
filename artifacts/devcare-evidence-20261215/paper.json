@@ -1,0 +1,23 @@
+{
+  "train": {
+    "n": 371,
+    "p90": [
+      873.0,
+      159.0,
+      6.0
+    ]
+  },
+  "development": {
+    "n": 505,
+    "p90": [
+      965.8000000000006,
+      159.0,
+      6.0
+    ]
+  },
+  "fallback": {
+    "x1_code_churn": 300,
+    "x2_ast_complexity": 30,
+    "x3_static_findings": 10
+  }
+}

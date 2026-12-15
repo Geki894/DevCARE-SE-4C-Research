@@ -1,0 +1,77 @@
+{
+ "123": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "111": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "87": {
+  "checked": 2,
+  "hits": {},
+  "more": false
+ },
+ "78": {
+  "checked": 8,
+  "hits": {},
+  "more": false
+ },
+ "71": {
+  "checked": 9,
+  "hits": {},
+  "more": false
+ },
+ "68": {
+  "checked": 3,
+  "hits": {},
+  "more": false
+ },
+ "63": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "45": {
+  "checked": 6,
+  "hits": {},
+  "more": false
+ },
+ "59": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "53": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "47": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "44": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "43": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "12": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ },
+ "10": {
+  "checked": 1,
+  "hits": {},
+  "more": false
+ }
+}

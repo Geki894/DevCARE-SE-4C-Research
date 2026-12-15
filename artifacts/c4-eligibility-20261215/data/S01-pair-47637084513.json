@@ -1,0 +1,88 @@
+{
+ "pr": "230",
+ "parents": [
+  "54df9bc41dd7ec5e730e598cd654fd5c839e2f66",
+  "d16510926204bc74ac2b38b2e32584cfaca45005"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/academic/academic.service.spec.ts",
+   "modified",
+   66
+  ],
+  [
+   "src/modules/academic/classes/academic.controller.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/academic/courses/academic-course-application.ts",
+   "modified",
+   21
+  ],
+  [
+   "src/modules/academic/dto/academic.dto.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/academic/enrollment/academic-enrollment-application.ts",
+   "modified",
+   34
+  ],
+  [
+   "src/modules/academic/enrollment/class-check-in-term.spec.ts",
+   "added",
+   234
+  ],
+  [
+   "src/modules/academic/enrollment/class-check-in.spec.ts",
+   "modified",
+   11
+  ],
+  [
+   "src/modules/notifications/notification-template.registry.spec.ts",
+   "modified",
+   41
+  ],
+  [
+   "src/modules/notifications/notification-template.registry.ts",
+   "modified",
+   40
+  ],
+  [
+   "src/modules/system-admin/system-admin-accounts.controller.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/system-admin/system-admin.module.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/system-admin/system-admin.service.spec.ts",
+   "modified",
+   60
+  ],
+  [
+   "src/modules/system-admin/system-admin.service.ts",
+   "modified",
+   36
+  ],
+  [
+   "test/integration/system-account-email.integration-spec.ts",
+   "added",
+   102
+  ],
+  [
+   "test/integration/system-role-invariants.integration-spec.ts",
+   "modified",
+   3
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

@@ -1,0 +1,52 @@
+<div class="dim">Bản thử nghiệm 4C · Điểm ưu tiên = 0,32 × C1 + 0,24 × C2 + 0,18 × C3 + 0,26 × C4. Điểm cao được xếp trước. Các số hiển thị đã làm tròn.</div>
+<nav><label>Kho sinh viên<select id="group"></select></label><label>Thứ tự ưu tiên<select id="item"></select></label></nav>
+<section id="content" aria-live="polite"></section>
+<footer>Phân vị dùng 10 kho khác, bao gồm cả PR về sau. Lịch sử tác giả chỉ lấy PR cùng kho đã merge trước khi mở PR này. Nhãn V1 tính hồi cứu. Điểm dùng để xếp hạng, không diễn giải như xác suất hoặc điểm đánh giá sinh viên. Tài liệu nội bộ.</footer></main>
+<script>
+const data=/*DATA*/;
+const $=s=>document.getElementById(s),el=(t,s,c)=>{const e=document.createElement(t);if(s!==undefined)e.textContent=s;if(c)e.className=c;return e}
+const group=$('group'),item=$('item'),content=$('content'),fmt=v=>v.toFixed(6).replace('.',',')
+const option=(p,k,v)=>{const e=el('option',v);e.value=k;p.append(e)}
+for(const g of [...new Set(data.map(x=>x.repo))].sort())option(group,g,g)
+function setup(){item.replaceChildren();for(const x of data.filter(x=>x.repo===group.value).sort((a,b)=>a.rank-b.rank))option(item,x.id,'Hạng '+x.rank+' · PR #'+x.pr+' · '+fmt(x.score));render()}
+function render(){
+ const x=data.find(t=>t.id===item.value),loc=x.files.map(f=>f[3]),rules=['curly','no-nested-ternary','object-shorthand']
+ const sites=rules.map((_,j)=>loc.reduce((a,z)=>a+z[j].length,0)),rates=x.history.map(([k,n])=>(k+1)/(n+2))
+ const cs=x.counts.map(([l,e],j)=>x.raw[j]?(l+e/2)/x.train:0)
+ cs.push(1-rates.reduce((a,p,j)=>a*(1-p)**sites[j],1))
+ const w=[.32,.24,.18,.26],sum=cs.reduce((s,c,i)=>s+c*w[i],0)
+ if(Math.abs(sum-x.score)>.000000501)throw Error('Sai tổng')
+ const grid=el('div',undefined,'grid'),lead=el('div',undefined,'lead')
+ lead.append(el('b',x.repo+' / PR #'+x.pr+' · Hạng '+x.rank+' / '+x.size),el('span',fmt(x.score),'n'))
+ content.replaceChildren(lead,el('p',cs.map((c,j)=>fmt(c*w[j])).join(' + ')+' ≈ '+fmt(x.score),'dim'),grid)
+ function list(p,label,lines){if(!lines.length)return;const d=el('details'),u=el('ul');d.append(el('summary',label),u);for(const s of lines)u.append(el('li',s));p.append(d)}
+ const names=['Dòng thay đổi','Điểm rẽ nhánh trên dòng thêm','Vị trí cần kiểm tra','Lịch sử theo quy tắc']
+ for(let j=0;j<4;j++){
+   const box=el('article');grid.append(box)
+   box.append(el('h2','C'+(j+1)+' · '+names[j]),el('div',fmt(cs[j]),'n'),el('strong',w[j].toFixed(2).replace('.',',')+' × '+fmt(cs[j])+' ≈ '+fmt(cs[j]*w[j])+' điểm'))
+   if(j<3){
+     const [l,e]=x.counts[j]
+     box.append(el('p',x.raw[j]+' '+['dòng','điểm rẽ nhánh','vị trí'][j]+'. '+(x.raw[j]?'Phân vị = ('+l+' thấp hơn + ½ × '+e+' bằng) / '+x.train+'.':'Quy ước số đếm 0 đóng góp 0.')))
+     if(!j)list(box,'Dòng thêm và xóa',x.files.map(([p,a,b])=>p+' · +'+a+' / −'+b))
+     if(j===1)list(box,'Dòng có điểm rẽ nhánh',x.files.filter(f=>f[3][3].length).map(([p,a,b,s])=>p+' · '+s[3].join(', ')))
+     if(j===2){
+       box.append(el('small','Đếm cả vị trí tuân thủ. Một dòng có thể chứa nhiều vị trí.'))
+       list(box,'Vị trí theo từng quy tắc',x.files.flatMap(([p,a,b,s])=>rules.map((r,k)=>s[k].length?p+' · '+r+' · '+s[k].join(', '):'').filter(Boolean)))
+     }
+   }else{
+     box.append(el('p','C4 = 1 − tích (1 − tần suất đã làm trơn) mũ số vị trí.'))
+     for(let k=0;k<3;k++){
+       const [h,n]=x.history[k]
+       box.append(el('p',rules[k]+' · '+sites[k]+' vị trí hiện tại. '+(n?'Lịch sử '+h+'/'+n+'. ':'Chưa có lịch sử. ')+'('+h+' + 1) / ('+n+' + 2) = '+fmt(rates[k])+'.'))
+     }
+   }
+ }
+ const file=el('article');file.style.overflowWrap='anywhere';content.append(file)
+ file.append(el('h2','Gợi ý đọc trước'),el('p',x.raw[2]?x.files[0][0]:'Không có vị trí thuộc ba nhóm cú pháp.'))
+ list(file,'Điểm đọc file = tổng số vị trí mỗi loại × tần suất tương ứng',x.files.map(([p,a,b,s])=>p+' · '+fmt(rates.reduce((v,r,k)=>v+r*s[k].length,0))))
+ file.append(el('p','Đối chứng V1 sau khi xếp hạng · '+(x.labels.length?'Có mức tăng vi phạm':'Không ghi nhận mức tăng theo V1')))
+ list(file,'Xem vị trí dương theo V1',x.labels.map(([p,r,n])=>p+' · '+r+' · dòng '+n))
+ content.append(el('small','Mã '+x.id+' · Khi tính phân vị, số tham chiếu là '+x.train+' PR. C4 tính lại từ đầu theo lịch sử tác giả.'))
+}
+group.onchange=setup;item.onchange=render;group.value='F04';setup();item.value='5ae60ce20dd3c67';render()
+</script></html>

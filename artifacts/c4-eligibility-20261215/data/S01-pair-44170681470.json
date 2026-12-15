@@ -1,0 +1,27 @@
+{
+ "pr": "163",
+ "parents": [
+  "4cc996ea7eb5ab0542d476d9b99d8336a5060ea0",
+  "b13f4e2bebb7bbfdb7f0f33b389d6ce702a57f0a"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/orchestration/commit-analysis-orchestrator.service.spec.ts",
+   "modified",
+   200
+  ],
+  [
+   "src/modules/analysis/orchestration/commit-analysis-orchestrator.service.ts",
+   "modified",
+   4
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   75
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

@@ -1,0 +1,22 @@
+{
+ "pr": "154",
+ "parents": [
+  "b5c58f3f7ef3aff90bf6a1e04656b2b49eddeb18",
+  "07fd8a3f88726c64a2cc04f9f5599b8adb1646ab"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/tasks/task-completion.spec.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/tasks/task-create-assignment.spec.ts",
+   "modified",
+   1
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

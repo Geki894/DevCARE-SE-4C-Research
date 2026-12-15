@@ -1,0 +1,28 @@
+{
+ "pr": "179",
+ "parents": [
+  "c91a5bb232504b1fa3ba405f36eb74dd26728d8a",
+  "48e8bc6a0fdaced25f9216f38f22922757b13fba"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/config/trusted-proxy.spec.ts",
+   "added",
+   39
+  ],
+  [
+   "src/config/trusted-proxy.ts",
+   "added",
+   14
+  ],
+  [
+   "src/main.ts",
+   "modified",
+   8
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

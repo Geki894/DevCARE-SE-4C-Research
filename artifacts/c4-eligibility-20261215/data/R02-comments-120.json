@@ -1,0 +1,86 @@
+{
+ "290": {
+  "checked": 4,
+  "hits": {},
+  "more": false
+ },
+ "287": {
+  "checked": 5,
+  "hits": {},
+  "more": false
+ },
+ "286": {
+  "checked": 12,
+  "hits": {
+   "eslint": 6,
+   "lint": 1
+  },
+  "more": false
+ },
+ "283": {
+  "checked": 6,
+  "hits": {},
+  "more": false
+ },
+ "276": {
+  "checked": 16,
+  "hits": {},
+  "more": false
+ },
+ "265": {
+  "checked": 12,
+  "hits": {},
+  "more": false
+ },
+ "255": {
+  "checked": 18,
+  "hits": {
+   "eslint": 2,
+   "biome": 1,
+   "lint": 5
+  },
+  "more": false
+ },
+ "250": {
+  "checked": 7,
+  "hits": {},
+  "more": false
+ },
+ "246": {
+  "checked": 10,
+  "hits": {},
+  "more": false
+ },
+ "235": {
+  "checked": 15,
+  "hits": {
+   "biome": 1
+  },
+  "more": false
+ },
+ "298": {
+  "checked": 4,
+  "hits": {},
+  "more": false
+ },
+ "282": {
+  "checked": 5,
+  "hits": {},
+  "more": false
+ },
+ "279": {
+  "checked": 10,
+  "hits": {},
+  "more": false
+ },
+ "277": {
+  "checked": 6,
+  "hits": {},
+  "more": false
+ },
+ "272": {
+  "checked": 4,
+  "hits": {},
+  "more": false
+ }
+}

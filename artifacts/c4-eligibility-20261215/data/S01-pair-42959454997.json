@@ -1,0 +1,46 @@
+{
+ "pr": "138",
+ "parents": [
+  "85e4364c1fc62a9b6f75a44a24e64e7e88c2ff46",
+  "458cda118a1f5ba0196953e1e0aec66a1fdce944"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/auth/auth.service.spec.ts",
+   "modified",
+   72
+  ],
+  [
+   "src/modules/auth/auth.service.ts",
+   "modified",
+   48
+  ],
+  [
+   "test/local/auth-lifecycle-db.e2e-spec.ts",
+   "modified",
+   49
+  ]
+ ],
+ "matched": [
+  {
+   "file": "src/modules/auth/auth.service.spec.ts",
+   "line": 118,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/auth/auth.service.spec.ts",
+   "line": 122,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  },
+  {
+   "file": "src/modules/auth/auth.service.spec.ts",
+   "line": 126,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unsafe-assignment"
+  }
+ ],
+ "config": []
+}

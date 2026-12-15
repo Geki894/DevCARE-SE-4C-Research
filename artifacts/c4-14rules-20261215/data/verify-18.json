@@ -1,0 +1,56 @@
+[
+ {
+  "id": "CONV-004",
+  "url": "https://github.com/GladysAssistant/integration-template-js/pull/40",
+  "actor": "Bot",
+  "inspected": 2,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-004",
+  "url": "https://github.com/sinangym/GoymenERP/pull/1406",
+  "actor": "User",
+  "inspected": 4,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-004",
+  "url": "https://github.com/nsheaps/cept/pull/488",
+  "actor": "Bot",
+  "inspected": 11,
+  "literal": 4,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-004",
+  "url": "https://github.com/peak-lab/tailwind-canonical/pull/173",
+  "actor": "User",
+  "inspected": 1,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-004",
+  "url": "https://github.com/paytaca/paytaca-app/pull/846",
+  "actor": "User",
+  "inspected": 2,
+  "literal": 2,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-005",
+  "url": "https://github.com/RyanZim/eslint-config-problems/pull/42",
+  "actor": "Bot",
+  "inspected": 1,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ }
+]

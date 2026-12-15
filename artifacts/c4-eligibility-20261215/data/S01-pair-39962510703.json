@@ -1,0 +1,32 @@
+{
+ "pr": "107",
+ "parents": [
+  "301c243efa77b7e6762b3f0cd1b8daf88d9e51ef",
+  "dcc2d3eeb5f212cff0dad64949a94e3131b81895"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/internal-workers/internal-worker-execution.service.ts",
+   "modified",
+   48
+  ],
+  [
+   "src/modules/teams/student-status.service.ts",
+   "modified",
+   87
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.spec.ts",
+   "modified",
+   53
+  ],
+  [
+   "src/worker-runtime/socket-worker-client.ts",
+   "modified",
+   53
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

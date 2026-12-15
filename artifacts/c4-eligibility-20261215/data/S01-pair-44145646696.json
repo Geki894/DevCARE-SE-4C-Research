@@ -1,0 +1,77 @@
+{
+ "pr": "159",
+ "parents": [
+  "324d0ecba2fb12c1799fbc0ae00eab0097ae1ec1",
+  "d4686cc067a4b462ebbffcd493c197f5da0c81e4"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/commit-module-taxonomy.spec.ts",
+   "added",
+   42
+  ],
+  [
+   "src/common/commit-module-taxonomy.ts",
+   "added",
+   162
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.spec.ts",
+   "modified",
+   25
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.ts",
+   "modified",
+   9
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.spec.ts",
+   "modified",
+   31
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   148
+  ],
+  [
+   "src/modules/student-context/dto/student-module-context.dto.ts",
+   "added",
+   27
+  ],
+  [
+   "src/modules/student-context/module-experience.spec.ts",
+   "added",
+   32
+  ],
+  [
+   "src/modules/student-context/module-experience.ts",
+   "added",
+   69
+  ],
+  [
+   "src/modules/student-context/student-context.controller.spec.ts",
+   "modified",
+   24
+  ],
+  [
+   "src/modules/student-context/student-context.controller.ts",
+   "modified",
+   23
+  ],
+  [
+   "src/modules/student-context/student-context.service.ts",
+   "modified",
+   14
+  ],
+  [
+   "test/integration/student-context.integration-spec.ts",
+   "modified",
+   57
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

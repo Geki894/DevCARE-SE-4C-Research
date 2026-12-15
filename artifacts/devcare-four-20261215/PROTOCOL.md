@@ -1,0 +1,8 @@
+# Kế hoạch thăm dò khi bắt buộc cộng 4C
+
+Giữ hệ số 0,32 / 0,24 / 0,18 / 0,26 của BE. Ghi trước lần chạy này, sau khi đã xem nhãn và các thí nghiệm trước. Chưa có mẫu xác nhận mới.
+
+- Đích V1 và 629 PR như trước. C1 đo số dòng thay đổi. Đối chứng C2 đo tổng cyclomatic các hàm HEAD có dòng thêm. C2 mới đếm điểm rẽ nhánh trên dòng thêm, kể cả ngoài hàm. C3 đếm vị trí cú pháp có thể kiểm tra bằng ba rule trên dòng thêm, kể cả vị trí tuân thủ. Thử thêm đếm cặp file và rule có vị trí. Chuẩn hóa C1–C3 bằng (số thấp hơn + nửa số bằng) / N. Quy ước số thô bằng 0 thì đóng góp 0. Thử bỏ C3 và đổi C2 để tách hiệu ứng.
+- Với mỗi rule có vị trí, lấy k PR dương của rule trong n PR trước có vị trí cùng loại, cùng kho và tác giả, đã merge trước lúc mở. C4 lấy max (k+1)/(n+2) để gợi ý kiểm tra một rule trước. Khi n=0, giá trị khởi tạo 1/2. Không có vị trí thì C4=0. So với 3C, tỷ lệ D cũ, cùng phép tính dùng lịch sử cả kho và mức cố định 1/2 khi có vị trí. Không dùng quyết định vi phạm hiện tại để tính điểm.
+- Chọn rule đầu theo tỷ lệ, phá hòa theo số vị trí rồi thứ tự curly, no-nested-ternary, object-shorthand. Đếm số PR có rule đầu trúng trên PR có từ hai lựa chọn, báo cả mẫu dương. So với lịch sử cả kho, rule có nhiều vị trí nhất và thứ tự cố định.
+- Giữ riêng từng kho để tính phân vị từ 10 kho còn lại. Kiểm tra thêm trên khối thời gian của lượt trước, giữ phân phối từ các PR đã merge trước mốc, cập nhật lịch sử theo thời gian. Đánh giá AP trung bình đều theo kho có hai lớp, Precision và Recall theo ngân sách 10%, 20% làm tròn lên từng kho, phá hòa theo thời gian mở rồi số PR. Chênh lệch theo cặp, lấy mẫu lại kho 20.000 lần seed 20261215, khoảng phân vị 95%. Chỉ tiêu chính cho cá nhân hóa là chênh AP với lịch sử cả kho. Không chọn công thức theo mốc 70%.

@@ -1,0 +1,23 @@
+{
+ "q": "\"CSC301\" \"Toronto\" in:readme is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 16,
+ "rows": [
+  {
+   "nameWithOwner": "csc301-2024-s/deliverable-1-37-edunexus",
+   "description": "deliverable-1-37-edunexus created by GitHub Classroom",
+   "isFork": false,
+   "diskUsage": 1562,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 78
+   },
+   "createdAt": "2024-01-25T18:44:23Z",
+   "pushedAt": "2024-04-06T03:21:14Z"
+  }
+ ]
+}

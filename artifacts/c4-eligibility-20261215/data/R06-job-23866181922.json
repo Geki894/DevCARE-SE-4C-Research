@@ -1,0 +1,14 @@
+[
+ {
+  "id": 69585800709,
+  "job": "Generate Documentation",
+  "state": "success",
+  "steps": []
+ },
+ {
+  "id": 69585851015,
+  "job": "Deploy Documentation",
+  "state": "skipped",
+  "steps": []
+ }
+]

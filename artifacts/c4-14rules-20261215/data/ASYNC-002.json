@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"@typescript-eslint/no-floating-promises\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/firebase/firebase-js-sdk/pull/10750",
+  "https://github.com/googleapis/google-cloud-node/pull/9122",
+  "https://github.com/strapi/strapi/pull/28877",
+  "https://github.com/Mihir-Rabari/inboxfm-connect/pull/578",
+  "https://github.com/leanprover/vscode-lean4/pull/776",
+  "https://github.com/AmbireTech/ambire-common/pull/3003"
+ ]
+}

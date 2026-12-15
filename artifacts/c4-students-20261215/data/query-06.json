@@ -1,0 +1,227 @@
+{
+ "q": "\"SWP391\" in:name is:public fork:false language:TypeScript language:JavaScript size:300..60000 pushed:2023-01-01..2026-12-14",
+ "total": 55,
+ "rows": [
+  {
+   "nameWithOwner": "phatcanlez/SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 17313,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 223
+   },
+   "createdAt": "2024-09-10T15:16:09Z",
+   "pushedAt": "2024-12-11T09:15:06Z"
+  },
+  {
+   "nameWithOwner": "LerclercDuong/NiceTrip_SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 19402,
+   "defaultBranchRef": {
+    "name": "production"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 43
+   },
+   "createdAt": "2024-02-22T06:35:38Z",
+   "pushedAt": "2024-04-12T11:12:44Z"
+  },
+  {
+   "nameWithOwner": "itsHungw/SWP391-horse-racing-tournament-system",
+   "description": "Horse Racing Tournament System - Backend currently down",
+   "isFork": false,
+   "diskUsage": 7236,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 65
+   },
+   "createdAt": "2026-05-16T08:35:07Z",
+   "pushedAt": "2026-09-18T03:08:03Z"
+  },
+  {
+   "nameWithOwner": "Tieens-04/swp391_gr6",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 5443,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 27
+   },
+   "createdAt": "2025-05-16T02:56:40Z",
+   "pushedAt": "2025-07-07T07:35:14Z"
+  },
+  {
+   "nameWithOwner": "Thuan20Vnx/SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 16893,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 23
+   },
+   "createdAt": "2026-05-18T00:07:20Z",
+   "pushedAt": "2026-07-30T17:16:56Z"
+  },
+  {
+   "nameWithOwner": "igotdepression/SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2911,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 49
+   },
+   "createdAt": "2025-05-26T03:19:33Z",
+   "pushedAt": "2025-07-30T23:11:45Z"
+  },
+  {
+   "nameWithOwner": "hbphucc/SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 19592,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 86
+   },
+   "createdAt": "2026-05-13T15:35:51Z",
+   "pushedAt": "2026-08-09T15:26:46Z"
+  },
+  {
+   "nameWithOwner": "mavisphung/swp391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 6171,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 97
+   },
+   "createdAt": "2023-01-04T07:13:20Z",
+   "pushedAt": "2023-03-27T13:19:56Z"
+  },
+  {
+   "nameWithOwner": "Khenggg/SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 11139,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 57
+   },
+   "createdAt": "2026-05-13T08:53:30Z",
+   "pushedAt": "2026-08-01T22:34:11Z"
+  },
+  {
+   "nameWithOwner": "HaoHV2k5/SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 2670,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 215
+   },
+   "createdAt": "2025-09-12T02:39:09Z",
+   "pushedAt": "2025-11-14T02:57:02Z"
+  },
+  {
+   "nameWithOwner": "VincentT9/SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 6169,
+   "defaultBranchRef": {
+    "name": "master"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 25
+   },
+   "createdAt": "2025-05-16T09:23:59Z",
+   "pushedAt": "2025-07-29T04:05:34Z"
+  },
+  {
+   "nameWithOwner": "dangbphse181775/SWP391",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 797,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "JavaScript"
+   },
+   "pullRequests": {
+    "totalCount": 36
+   },
+   "createdAt": "2026-01-06T07:16:01Z",
+   "pushedAt": "2026-03-31T11:06:36Z"
+  },
+  {
+   "nameWithOwner": "DoubleNH25/SWP391_SSMS",
+   "description": null,
+   "isFork": false,
+   "diskUsage": 4819,
+   "defaultBranchRef": {
+    "name": "main"
+   },
+   "primaryLanguage": {
+    "name": "TypeScript"
+   },
+   "pullRequests": {
+    "totalCount": 48
+   },
+   "createdAt": "2025-05-15T03:27:03Z",
+   "pushedAt": "2025-07-29T14:10:19Z"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "id": 119330452623,
+  "job": "quality",
+  "state": "failure",
+  "steps": [
+   {
+    "n": 15,
+    "state": "success",
+    "step": "Run npm run format:check"
+   },
+   {
+    "n": 16,
+    "state": "success",
+    "step": "Run npm run lint"
+   },
+   {
+    "n": 26,
+    "state": "skipped",
+    "step": "Recovery script format"
+   }
+  ]
+ }
+]

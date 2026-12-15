@@ -1,0 +1,27 @@
+{
+ "pr": "174",
+ "parents": [
+  "d8d167a6be67c094e27787ac9ed4628f9f8d6818",
+  "2bd963c49a5bddc959037a84683d6a7815b72eec"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/config/env.validation.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/analysis/analysis.service.ts",
+   "modified",
+   62
+  ],
+  [
+   "src/modules/analysis/graph/neo4j-graph-projection.service.ts",
+   "modified",
+   166
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

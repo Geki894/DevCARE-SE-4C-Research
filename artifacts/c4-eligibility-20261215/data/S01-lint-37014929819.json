@@ -1,0 +1,19 @@
+{
+ "v": 2,
+ "pr": "52",
+ "run": "37014929819",
+ "job": 110863351528,
+ "checkout": "bf73108f419d756a818a83ebefee30f661501455",
+ "pr_ref": "52",
+ "lint_seen": true,
+ "eslint": true,
+ "architecture": false,
+ "diagnostics": [
+  {
+   "file": "src/modules/teams/team-history.service.spec.ts",
+   "line": 2,
+   "level": "error",
+   "rule": "@typescript-eslint/no-unused-vars"
+  }
+ ]
+}

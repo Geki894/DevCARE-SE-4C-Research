@@ -1,0 +1,7 @@
+﻿split,metric,repos,mean,lo,hi
+repo,score,11,0.9082361,0.8451177,0.9615018
+repo,score-minus-no4,11,0.0150117,0.008281,0.0219825
+repo,score-minus-referenceOnly,11,0.00754,0.0012241,0.0164709
+time,score,6,0.8569291,0.6925111,0.967739
+time,score-minus-no4,6,0.0060178,-0.0009914,0.0151529
+time,score-minus-referenceOnly,6,-0.0036552,-0.0275288,0.016122

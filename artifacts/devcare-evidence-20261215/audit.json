@@ -1,0 +1,12 @@
+{
+  "cutoff": "2026-07-01T06:30:02Z",
+  "train": 439,
+  "test": 189,
+  "no_functions": 24,
+  "cap300": 212,
+  "cap30": 52,
+  "eligible_delta": 355,
+  "paper_sha": "d946237438c2bc90456970bf8bdb0f3cd6b2a2c7bead3aaf2a546c4a379f5fb5",
+  "paper_code_sha": "6752704c77caa9a5bdd42edf65635935a2bc556cac30544bf5aea85c293058a4",
+  "paper_config_sha": "c8972ae9976e2c683271f66c8202976055f1dee389b3e0ba44b56da763f05a10"
+}

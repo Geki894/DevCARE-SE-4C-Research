@@ -1,0 +1,65 @@
+<!doctype html><html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevCARE-SE · Đối chiếu lịch sử review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#153239;font:16px/1.55 system-ui,sans-serif}
+header{background:#11363d;color:white}main,.bar{width:min(1050px,94%);margin:auto;padding:23px 0}nav,.bar,.head{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.bar strong{letter-spacing:.08em}.bar span{color:#aee3d5}h1{font-size:clamp(25px,4vw,37px);letter-spacing:-.03em;line-height:1.2;margin:0 0 10px}h2{font-size:20px;margin:0}h3{font:600 17px ui-monospace,monospace;color:#096b5a;margin:0 0 12px}p{margin:8px 0}
+.dim,small,footer{color:#50646a}nav{margin:20px 0}label{display:grid;gap:4px;font-size:14px;font-weight:650;min-width:0;flex:1}select{background:white;color:inherit;border:1px solid #9db2af;font:inherit;min-width:0;border-radius:8px;padding:9px}
+article,.head,details{border:1px solid #d1e0dc;border-radius:14px;background:white;padding:20px;margin:14px 0}
+.head{background:#174c50;color:#effffa;border:0}.head strong{font-size:21px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.box{background:#f2f6f5;border-radius:9px;padding:14px;min-width:0}.pair .box:last-child{background:#e6f5ee}
+.box span,a,.box small{display:block;overflow-wrap:anywhere;margin:6px 0}a{color:#085a64;font-weight:550;text-underline-offset:3px;font-size:15px}
+summary{cursor:pointer;font-weight:700}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid #dfe6e5;padding:8px;text-align:right}
+td:first-child,th:first-child{text-align:left}tfoot,footer{font-size:14px}footer{margin:24px 0}button{font:inherit;border:1px solid #a8c3b9;color:#195e52;border-radius:8px;padding:6px 11px;background:white;cursor:pointer}
+@media(max-width:680px){.pair{grid-template-columns:1fr}label{min-width:100%}article,details{padding:14px}td,th{padding:6px 3px}}
+</style>
+<header><div class="bar"><strong>DevCARE-SE</strong><span>Thử nghiệm ngoại tuyến · 629 PR / 11 kho</span></div></header>
+<main><h1>Quy tắc này từng xuất hiện ở đâu?</h1>
+<p class="dim">Đối chiếu lần gần nhất có cùng quy tắc trong PR của cùng tài khoản mở, cùng kho, đã merge trước thời điểm mở PR đang xem.</p>
+<nav><label>Kho<select id="repo"></select></label><label>Phạm vi<select id="filter"><option value="all">Tất cả PR</option><option value="prev">Có bằng chứng trước đó</option><option value="missing">Có rule chưa thấy trước đó</option><option value="neg">Không tăng theo V1</option></select></label><label>Pull request<select id="pr"></select></label></nav>
+<section id="out" aria-live="polite"></section>
+<footer>Nhãn V1 được tính lại bằng máy. Mỗi rule hiển thị một vị trí minh họa. Đối chiếu cùng rule không có nghĩa hai đoạn code giống nhau hoặc cùng người mắc lỗi. Dữ liệu chỉ gồm PR đủ điều kiện. Các liên kết GitHub mở phiên bản theo SHA và có thể cần quyền truy cập. Bản nội bộ, không dùng chấm điểm sinh viên.</footer></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id), el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
+const repo=$('repo'),filter=$('filter'),pr=$('pr'),out=$('out')
+function option(target,key,text){const e=el('option',text);e.value=key;target.append(e)}
+for(const r of [...new Set(data.map(x=>x.repo))].sort())option(repo,r,r)
+function setup(){pr.replaceChildren();const keep=x=>({all:true,prev:x.hist.some(t=>t.previous),missing:x.hist.some(t=>!t.previous),neg:x.hist.length===0})[filter.value]
+for(const x of data.filter(x=>x.repo===repo.value&&keep(x)).sort((a,b)=>a.rank-b.rank))option(pr,x.id,'#'+x.pr+' · Hạng '+x.rank)
+pr.disabled=!pr.options.length;render()}
+function box(z,title,prior){
+ const b=el('div',undefined,'box')
+ if(!z){b.append(el('b','Chưa có dẫn chứng phù hợp'),el('p','Không thấy trong phần lịch sử đủ điều kiện.'));return b}
+ b.append(el('b',title+' · PR #'+z.pr),el('small','Số vi phạm trong file · BASE '+z.counts[0]+' → HEAD '+z.counts[1]))
+ const link=el('a',z.path+' · dòng '+z.line);link.href=z.url;link.target='_blank';link.rel='noopener noreferrer';b.append(link)
+ if(prior)b.append(el('small','Merge '+z.date))
+ return b
+}
+function render(){
+ const x=data.find(x=>x.id===pr.value);out.replaceChildren()
+ if(!x){out.append(el('p','Không có PR khớp bộ lọc trong kho này.'));return}
+ const h=el('div',undefined,'head');h.append(el('strong',x.repo+' / PR #'+x.pr),el('span','Điểm 4C '+Number(x.score).toFixed(6).replace('.',',')+' · Hạng '+x.rank),el('span','Mở '+x.opened));out.append(h)
+ const n=x.hist.filter(t=>t.previous).length
+ out.append(el('h2',x.hist.length?'Có dẫn chứng cho '+n+'/'+x.hist.length+' quy tắc':'Không có mức tăng theo V1'))
+ if(x.hist.length)out.append(el('p','Mô phỏng tra cứu toàn bộ rule · Duyệt lùi '+x.seq+' hồ sơ PR. Tra theo chỉ mục cần mở '+x.idx+' hồ sơ có dẫn chứng. Đã gộp PR trùng.','dim'))
+ else out.append(el('p','Không đưa ra nhận định về lịch sử cá nhân khi PR hiện tại không có nhãn dương.'))
+ for(const t of x.hist){
+   const a=el('article'),pair=el('div',undefined,'pair')
+   pair.append(box(t.current,'Đang xem',false),box(t.previous,'Gần nhất trước đó',true))
+   a.append(el('h3',t.rule),pair)
+   if(t.previous)a.append(el('p','Nếu duyệt ngược theo tác giả, dẫn chứng ở hồ sơ thứ '+t.seq+'. '+(t.lastOK?'Tra chung cả kho cũng trả về PR này.':'Tra lần gần nhất của cả kho sẽ dẫn tới tài khoản khác.'),'dim'))
+   out.append(a)
+ }
+ const d=el('details');d.append(el('summary','Mô phỏng số bước tới vị trí V1 đầu tiên'),el('p','Đếm luôn bước có kết quả. PR không có mức tăng được duyệt hết. Đây là lượt xem giả định, không phải thời gian đo trên người.'))
+ const names=['C4 tác giả','Lịch sử cả kho','Số dòng thay đổi','Tác giả và thứ tự rule','Kho và thứ tự rule','ESLint theo đường dẫn','ESLint ưu tiên theo tác giả']
+ for(const [a,b] of [[0,5],[5,7]]){
+   const table=el('table'),tr=el('tr')
+   for(const s of ['Thứ tự','File',a?'Cảnh báo':'Vị trí'])tr.append(el('th',s));table.append(tr)
+   for(let j=a;j<b;j++){const row=el('tr');for(const v of [names[j],x.steps[j][0],x.steps[j][1]])row.append(el('td',v));table.append(row)}d.append(table)
+ }
+ d.append(el('p','Hai bảng đếm các đơn vị khác nhau. ESLint đã lọc vị trí thành cảnh báo.','dim'));out.append(d,el('small','Mã đối chiếu '+x.id))
+}
+repo.onchange=setup;filter.onchange=setup;pr.onchange=render;repo.value='F09';setup();pr.value='7dd5e22beac6cc3';render()
+</script></html>

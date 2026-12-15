@@ -1,0 +1,77 @@
+{
+ "pr": "115",
+ "parents": [
+  "65406a3b31f236cce0bc9e3cf8d309deaa3eda1b",
+  "1075b62389b7d476f5d9288a40ec0dc865420c84"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/errors/error-catalog.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/common/errors/error-response.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/academic/enrollment/student-enrollment-provisioning.service.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/academic/roster/roster-contracts.ts",
+   "modified",
+   3
+  ],
+  [
+   "src/modules/academic/roster/roster-import-admission.ts",
+   "modified",
+   9
+  ],
+  [
+   "src/modules/academic/roster/roster-import-execution.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/academic/roster/roster-role-validation.spec.ts",
+   "added",
+   126
+  ],
+  [
+   "src/modules/academic/roster/roster-role-validation.ts",
+   "added",
+   87
+  ],
+  [
+   "src/modules/academic/roster/roster.service.spec.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/teams/lifecycle/teams-academic.controller.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/teams/review/team-review.service.spec.ts",
+   "modified",
+   57
+  ],
+  [
+   "src/modules/teams/review/team-review.service.ts",
+   "modified",
+   31
+  ],
+  [
+   "test/integration/team-lifecycle-invariants.integration-spec.ts",
+   "modified",
+   92
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

@@ -1,0 +1,5 @@
+# Preserve byte-level checksums of archived evidence on Windows and Linux.
+artifacts/** -text
+sources/*.json -text
+*.md text eol=lf
+artifacts/**/*.md -text

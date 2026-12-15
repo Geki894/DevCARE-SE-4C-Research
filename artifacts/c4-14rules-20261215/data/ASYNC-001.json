@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"@typescript-eslint/no-misused-promises\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/ansible/ansible-ui/pull/3865",
+  "https://github.com/melink14/rikaikun/pull/2891",
+  "https://github.com/TanzaniteBot/tanzanite/pull/82",
+  "https://github.com/rss-school-team-2023Q3/eCommerce-Application/pull/3",
+  "https://github.com/MapColonies/auth-bff/pull/19",
+  "https://github.com/noamdj02-netizen/ShiftPilot-PRO-SAAS/pull/1"
+ ]
+}

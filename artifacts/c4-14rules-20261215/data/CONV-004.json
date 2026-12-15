@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"no-unsafe-optional-chaining\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/KyleMit/Splotch/pull/3188",
+  "https://github.com/GladysAssistant/integration-template-js/pull/40",
+  "https://github.com/sinangym/GoymenERP/pull/1406",
+  "https://github.com/nsheaps/cept/pull/488",
+  "https://github.com/peak-lab/tailwind-canonical/pull/173",
+  "https://github.com/paytaca/paytaca-app/pull/846"
+ ]
+}

@@ -1,0 +1,576 @@
+{
+  "status": "COMPLETE",
+  "score": 0.609074,
+  "level": "MEDIUM",
+  "confidence": null,
+  "reasonCodes": [],
+  "convention": {
+    "version": "4c-v1-20261215",
+    "referenceId": "research-exclude-F21",
+    "referenceSHA256": "01f727a87e9c0710456256095a664bc921d91daf29dc3ad4ca9d37fd549f483f",
+    "inclusiveMinimums": [
+      0.495556,
+      0.783676,
+      0.891819
+    ],
+    "asOf": "2025-10-18T08:08:09Z",
+    "priorPRs": 0,
+    "history": "REFERENCE",
+    "parts": [
+      {
+        "metric": "churn",
+        "raw": 130,
+        "less": 265,
+        "equal": 0,
+        "N": 523,
+        "value": 0.5066921606118547,
+        "weight": 0.32,
+        "term": 0.1621414913957935
+      },
+      {
+        "metric": "branches",
+        "raw": 28,
+        "less": 356,
+        "equal": 5,
+        "N": 523,
+        "value": 0.6854684512428298,
+        "weight": 0.24,
+        "term": 0.16451242829827917
+      },
+      {
+        "metric": "sites",
+        "raw": 30,
+        "less": 279,
+        "equal": 3,
+        "N": 523,
+        "value": 0.5363288718929254,
+        "weight": 0.18,
+        "term": 0.09653919694072657
+      }
+    ],
+    "c4": {
+      "rules": [
+        {
+          "rule": "curly",
+          "m": 7,
+          "k": 1299,
+          "n": 4709,
+          "source": "REFERENCE",
+          "q": 0.27594990447887924,
+          "mq": 1.9316493313521548
+        },
+        {
+          "rule": "no-nested-ternary",
+          "m": 8,
+          "k": 238,
+          "n": 3476,
+          "source": "REFERENCE",
+          "q": 0.0687176538240368,
+          "mq": 0.5497412305922944
+        },
+        {
+          "rule": "object-shorthand",
+          "m": 15,
+          "k": 63,
+          "n": 36257,
+          "source": "REFERENCE",
+          "q": 0.001765079014865275,
+          "mq": 0.026476185222979124
+        }
+      ],
+      "L": 2.5078667471674287,
+      "value": 0.7149264575664138,
+      "weight": 0.26,
+      "term": 0.1858808789672676
+    },
+    "score": 0.609074,
+    "conventionLevel": "MEDIUM",
+    "priorEvidence": [],
+    "evidence": {
+      "baseSha": "f78a382032e738daa5131af48bc92bad19c49b14",
+      "headSha": "1159f021fca3a297153408e6aff2cd71085382c9",
+      "files": [
+        {
+          "path": "FE/SWP391_FE/src/App.jsx",
+          "previous": "FE/SWP391_FE/src/App.jsx",
+          "spans": [
+            [
+              20,
+              1,
+              20,
+              1
+            ],
+            [
+              21,
+              0,
+              22,
+              2
+            ]
+          ],
+          "locations": [
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "path": "FE/SWP391_FE/src/components/reuse/AppFooter.jsx",
+          "previous": "FE/SWP391_FE/src/components/protected-route/layouts/AppFooter.jsx",
+          "spans": [
+            [
+              3,
+              1,
+              3,
+              1
+            ]
+          ],
+          "locations": [
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "path": "FE/SWP391_FE/src/components/reuse/AppHeader.jsx",
+          "previous": "FE/SWP391_FE/src/components/protected-route/layouts/AppHeader.jsx",
+          "spans": [
+            [
+              6,
+              2,
+              6,
+              4
+            ]
+          ],
+          "locations": [
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/CoOwnershipGroup/index.jsx",
+          "previous": "FE/SWP391_FE/src/pages/CoOwnershipGroup/index.jsx",
+          "spans": [
+            [
+              0,
+              0,
+              1,
+              7
+            ]
+          ],
+          "locations": [
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "previous": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "spans": [
+            [
+              126,
+              0,
+              127,
+              2
+            ],
+            [
+              174,
+              0,
+              177,
+              20
+            ],
+            [
+              184,
+              0,
+              207,
+              2
+            ],
+            [
+              213,
+              12,
+              237,
+              2
+            ],
+            [
+              241,
+              1,
+              255,
+              20
+            ],
+            [
+              308,
+              1,
+              341,
+              1
+            ],
+            [
+              310,
+              1,
+              343,
+              4
+            ],
+            [
+              357,
+              0,
+              394,
+              1
+            ],
+            [
+              377,
+              0,
+              415,
+              1
+            ],
+            [
+              379,
+              1,
+              417,
+              1
+            ],
+            [
+              384,
+              1,
+              422,
+              32
+            ]
+          ],
+          "locations": [
+            [
+              [
+                178,
+                19
+              ],
+              [
+                184,
+                35
+              ],
+              [
+                185,
+                47
+              ],
+              [
+                186,
+                50
+              ],
+              [
+                434,
+                55
+              ],
+              [
+                435,
+                62
+              ],
+              [
+                436,
+                65
+              ]
+            ],
+            [
+              [
+                255,
+                23
+              ],
+              [
+                344,
+                47
+              ],
+              [
+                344,
+                83
+              ],
+              [
+                417,
+                33
+              ],
+              [
+                437,
+                49
+              ],
+              [
+                437,
+                77
+              ],
+              [
+                440,
+                34
+              ],
+              [
+                447,
+                34
+              ]
+            ],
+            [
+              [
+                255,
+                7
+              ],
+              [
+                258,
+                7
+              ],
+              [
+                259,
+                7
+              ],
+              [
+                260,
+                7
+              ],
+              [
+                341,
+                45
+              ],
+              [
+                341,
+                62
+              ],
+              [
+                341,
+                95
+              ],
+              [
+                341,
+                117
+              ],
+              [
+                343,
+                47
+              ],
+              [
+                343,
+                64
+              ],
+              [
+                343,
+                86
+              ],
+              [
+                423,
+                43
+              ],
+              [
+                423,
+                60
+              ],
+              [
+                423,
+                88
+              ],
+              [
+                449,
+                70
+              ]
+            ],
+            [
+              [
+                178,
+                5
+              ],
+              [
+                184,
+                7
+              ],
+              [
+                185,
+                12
+              ],
+              [
+                186,
+                12
+              ],
+              [
+                188,
+                7
+              ],
+              [
+                207,
+                50
+              ],
+              [
+                255,
+                23
+              ],
+              [
+                267,
+                52
+              ],
+              [
+                344,
+                47
+              ],
+              [
+                344,
+                83
+              ],
+              [
+                345,
+                146
+              ],
+              [
+                417,
+                33
+              ],
+              [
+                417,
+                51
+              ],
+              [
+                417,
+                123
+              ],
+              [
+                425,
+                71
+              ],
+              [
+                425,
+                98
+              ],
+              [
+                426,
+                69
+              ],
+              [
+                432,
+                55
+              ],
+              [
+                434,
+                35
+              ],
+              [
+                435,
+                40
+              ],
+              [
+                436,
+                40
+              ],
+              [
+                437,
+                49
+              ],
+              [
+                437,
+                77
+              ],
+              [
+                437,
+                119
+              ],
+              [
+                440,
+                34
+              ],
+              [
+                446,
+                83
+              ],
+              [
+                447,
+                34
+              ],
+              [
+                450,
+                68
+              ]
+            ]
+          ]
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/view.econtract/index.jsx",
+          "previous": "FE/SWP391_FE/src/pages/view.econtract/index.jsx",
+          "spans": [
+            [
+              6,
+              2,
+              6,
+              1
+            ],
+            [
+              11,
+              1,
+              10,
+              2
+            ],
+            [
+              300,
+              1,
+              300,
+              1
+            ]
+          ],
+          "locations": [
+            [],
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "line": 178,
+          "rule": "curly",
+          "base": 3,
+          "head": 10
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "line": 184,
+          "rule": "curly",
+          "base": 3,
+          "head": 10
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "line": 185,
+          "rule": "curly",
+          "base": 3,
+          "head": 10
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "line": 186,
+          "rule": "curly",
+          "base": 3,
+          "head": 10
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "line": 434,
+          "rule": "curly",
+          "base": 3,
+          "head": 10
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "line": 435,
+          "rule": "curly",
+          "base": 3,
+          "head": 10
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "line": 436,
+          "rule": "curly",
+          "base": 3,
+          "head": 10
+        },
+        {
+          "path": "FE/SWP391_FE/src/pages/admin/manageGroup/index.jsx",
+          "line": 437,
+          "rule": "no-nested-ternary",
+          "base": 2,
+          "head": 3
+        }
+      ]
+    }
+  }
+}

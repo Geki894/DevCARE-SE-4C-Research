@@ -1,0 +1,33 @@
+{
+ "pr": "234",
+ "parents": [
+  "da08752f3f54729927738a0c7207e7316faf4e79",
+  "217ddc9027a615ed5c4690e544a03428290ee42b"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.spec.ts",
+   "modified",
+   29
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.ts",
+   "modified",
+   4
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.spec.ts",
+   "modified",
+   61
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   37
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

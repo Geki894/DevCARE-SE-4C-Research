@@ -1,0 +1,1 @@
+export function f(x){if(x==1) console.log(1);return x;}

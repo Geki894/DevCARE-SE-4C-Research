@@ -1,0 +1,12 @@
+{
+ "v": 2,
+ "pr": "231",
+ "run": "47638936153",
+ "job": 146048589998,
+ "checkout": "ab23808f915ed76ec559869e5dd22e9db64f7921",
+ "pr_ref": "231",
+ "lint_seen": true,
+ "eslint": true,
+ "architecture": true,
+ "diagnostics": []
+}

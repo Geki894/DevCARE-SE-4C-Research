@@ -1,0 +1,56 @@
+[
+ {
+  "id": "CONV-006",
+  "url": "https://github.com/oven-sh/bun/pull/50600",
+  "actor": "User",
+  "inspected": 7,
+  "literal": 2,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-006",
+  "url": "https://github.com/denoland/deno_lint/pull/1523",
+  "actor": "User",
+  "inspected": 1,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-006",
+  "url": "https://github.com/MadeHQ/baseplate-core/pull/271",
+  "actor": "Bot",
+  "inspected": 13,
+  "literal": 1,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-006",
+  "url": "https://github.com/words-with-agents/vite-doctor/pull/358",
+  "actor": "User",
+  "inspected": 34,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-007",
+  "url": "https://github.com/passportxyz/passport/pull/3948",
+  "actor": "User",
+  "inspected": 5,
+  "literal": 0,
+  "anchored": 0,
+  "head": 0
+ },
+ {
+  "id": "CONV-007",
+  "url": "https://github.com/CatChen/eslint-suggestion-action/pull/7416",
+  "actor": "User",
+  "inspected": 8,
+  "literal": 6,
+  "anchored": 6,
+  "head": 6
+ }
+]

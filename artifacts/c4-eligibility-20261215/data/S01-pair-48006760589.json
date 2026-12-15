@@ -1,0 +1,37 @@
+{
+ "pr": "249",
+ "parents": [
+  "f88967bf9654f15cf97b6a7895db28b514d169f5",
+  "8766cce4dea548ca351a2e2c54e316dd4f57081b"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/auth/auth.service.spec.ts",
+   "modified",
+   52
+  ],
+  [
+   "src/modules/auth/auth.service.ts",
+   "modified",
+   16
+  ],
+  [
+   "src/modules/auth/current-session.controller.spec.ts",
+   "modified",
+   16
+  ],
+  [
+   "src/modules/auth/current-session.controller.ts",
+   "modified",
+   19
+  ],
+  [
+   "src/modules/auth/dto/current-session-response.dto.ts",
+   "modified",
+   3
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

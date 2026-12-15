@@ -1,0 +1,81 @@
+[
+ {
+  "id": 128301599365,
+  "job": "quality",
+  "state": "failure",
+  "steps": [
+   {
+    "n": 11,
+    "state": "success",
+    "step": "Run npm run format:check"
+   },
+   {
+    "n": 12,
+    "state": "failure",
+    "step": "Run npm run lint"
+   }
+  ],
+  "annotations": [
+   {
+    "path": ".github",
+    "line": 2,
+    "level": "warning",
+    "rule": [
+     "setup-node",
+     "deprecation-of-node-20-on-github-actions-runners"
+    ]
+   },
+   {
+    "path": ".github",
+    "line": 33,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/analysis/graph/impact-projection.spec.ts",
+    "line": 270,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/analysis/graph/impact-projection.spec.ts",
+    "line": 269,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/analysis/graph/impact-projection.spec.ts",
+    "line": 262,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/analysis/graph/impact-projection.spec.ts",
+    "line": 262,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/analysis/graph/impact-projection.spec.ts",
+    "line": 262,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": "src/modules/analysis/graph/impact-projection.spec.ts",
+    "line": 260,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": ".github",
+    "line": 1,
+    "level": "notice",
+    "rule": [
+     "ubuntu-latest",
+     "runner-images"
+    ]
+   }
+  ]
+ }
+]

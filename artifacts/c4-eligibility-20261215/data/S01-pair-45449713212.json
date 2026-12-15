@@ -1,0 +1,78 @@
+{
+ "pr": "186",
+ "parents": [
+  "6bd543d1a3a223387e5526ad5640f53c1aaae7b8",
+  "3602e2866719ed684aaf0cb56adc930ed74c14db"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/common/errors/error-catalog.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/common/errors/error-response.ts",
+   "modified",
+   1
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-analysis-projector.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/modules/notifications/internal-inbox.service.spec.ts",
+   "modified",
+   29
+  ],
+  [
+   "src/modules/notifications/internal-inbox.service.ts",
+   "modified",
+   31
+  ],
+  [
+   "src/modules/tasks/dto/task.dto.ts",
+   "modified",
+   7
+  ],
+  [
+   "src/modules/tasks/tasks.service.spec.ts",
+   "modified",
+   39
+  ],
+  [
+   "src/modules/tasks/tasks.service.ts",
+   "modified",
+   12
+  ],
+  [
+   "src/modules/teams/lifecycle/teams-academic.controller.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/teams/review/team-review.service.spec.ts",
+   "modified",
+   32
+  ],
+  [
+   "src/modules/teams/review/team-review.service.ts",
+   "modified",
+   16
+  ],
+  [
+   "src/modules/teams/sanctions/student-status.service.spec.ts",
+   "modified",
+   69
+  ],
+  [
+   "src/modules/teams/sanctions/student-status.service.ts",
+   "modified",
+   10
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

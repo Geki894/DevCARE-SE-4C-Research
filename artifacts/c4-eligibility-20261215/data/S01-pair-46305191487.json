@@ -1,0 +1,33 @@
+{
+ "pr": "200",
+ "parents": [
+  "f92e5992df467c64cd029d3ba7829e60318508b9",
+  "550ea148e82accd0d13f29af1e06e793cf2e35c7"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/finding-remediation/finding-remediation.service.spec.ts",
+   "modified",
+   35
+  ],
+  [
+   "src/modules/finding-remediation/finding-remediation.service.ts",
+   "modified",
+   21
+  ],
+  [
+   "src/modules/teams/lifecycle/team-code-activity.spec.ts",
+   "modified",
+   11
+  ],
+  [
+   "src/modules/teams/lifecycle/team-code-activity.ts",
+   "modified",
+   15
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

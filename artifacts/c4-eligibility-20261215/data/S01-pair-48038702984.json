@@ -1,0 +1,53 @@
+{
+ "pr": "254",
+ "parents": [
+  "accacd620389c57cf34b66f1033415e4d94802b5",
+  "d14875b8b75b8c7d1c941847e86524173d6bb5b6"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/analysis/classification/classifier-context.spec.ts",
+   "modified",
+   77
+  ],
+  [
+   "src/modules/analysis/classification/classifier-context.ts",
+   "modified",
+   111
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.spec.ts",
+   "modified",
+   5
+  ],
+  [
+   "src/modules/analysis/classification/content-classification-worker.service.ts",
+   "modified",
+   14
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.spec.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/analysis/classification/local-content-classifier.adapter.ts",
+   "modified",
+   10
+  ],
+  [
+   "src/modules/finding-remediation/finding-remediation.service.spec.ts",
+   "modified",
+   42
+  ],
+  [
+   "src/modules/finding-remediation/finding-remediation.service.ts",
+   "modified",
+   1
+  ]
+ ],
+ "matched": [],
+ "config": [],
+ "multiline_checked": false
+}

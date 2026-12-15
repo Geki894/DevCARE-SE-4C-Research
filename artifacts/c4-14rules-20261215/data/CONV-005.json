@@ -1,0 +1,11 @@
+{
+ "query": "is:pr is:public in:comments \"no-constant-binary-expression\" created:<2026-12-15",
+ "urls": [
+  "https://github.com/RyanZim/eslint-config-problems/pull/42",
+  "https://github.com/Rnocek14/credit-optimizer/pull/3",
+  "https://github.com/eslint/eslint/pull/21660",
+  "https://github.com/eslint/eslint/pull/21596",
+  "https://github.com/heroku/heroku-kafka-jsplugin/pull/331",
+  "https://github.com/web-infra-dev/rslint/pull/2693"
+ ]
+}

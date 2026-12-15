@@ -1,0 +1,62 @@
+{
+ "pr": "144",
+ "parents": [
+  "3c177431a868406c2d5a8ebc8a1fb56bd337ea40",
+  "fbf887903ade211b47e119ed3b84dc1437c0188f"
+ ],
+ "complete": true,
+ "files": [
+  [
+   "src/modules/github-project/github-project.service.spec.ts",
+   "modified",
+   29
+  ],
+  [
+   "src/modules/github-project/github-project.service.ts",
+   "modified",
+   17
+  ],
+  [
+   "src/modules/internal-workers/execution/worker-project-result-publisher.ts",
+   "modified",
+   6
+  ],
+  [
+   "src/modules/tasks/dto/task-delay.dto.ts",
+   "modified",
+   13
+  ],
+  [
+   "src/modules/tasks/task-completion-timing.spec.ts",
+   "added",
+   83
+  ],
+  [
+   "src/modules/tasks/task-completion-timing.ts",
+   "added",
+   70
+  ],
+  [
+   "src/modules/tasks/task-completion.spec.ts",
+   "modified",
+   26
+  ],
+  [
+   "src/modules/tasks/task-completion.ts",
+   "modified",
+   15
+  ],
+  [
+   "src/modules/tasks/task-delay.service.ts",
+   "modified",
+   2
+  ],
+  [
+   "src/modules/tasks/tasks.service.ts",
+   "modified",
+   11
+  ]
+ ],
+ "matched": [],
+ "config": []
+}

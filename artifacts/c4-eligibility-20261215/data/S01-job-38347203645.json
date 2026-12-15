@@ -1,0 +1,67 @@
+[
+ {
+  "id": 115131254587,
+  "job": "quality",
+  "state": "failure",
+  "steps": [
+   {
+    "n": 11,
+    "state": "failure",
+    "step": "Run npm run format:check"
+   },
+   {
+    "n": 12,
+    "state": "skipped",
+    "step": "Run npm run lint"
+   },
+   {
+    "n": 21,
+    "state": "skipped",
+    "step": "Recovery script format"
+   }
+  ],
+  "annotations": [
+   {
+    "path": ".github",
+    "line": 2,
+    "level": "warning",
+    "rule": [
+     "setup-node",
+     "upload-artifact",
+     "deprecation-of-node-20-on-github-actions-runners"
+    ]
+   },
+   {
+    "path": ".github",
+    "line": 25,
+    "level": "failure",
+    "rule": [
+     "kan55-isolated-results"
+    ]
+   },
+   {
+    "path": ".github",
+    "line": 25,
+    "level": "warning",
+    "rule": [
+     "kan80-isolated-results"
+    ]
+   },
+   {
+    "path": ".github",
+    "line": 25,
+    "level": "failure",
+    "rule": []
+   },
+   {
+    "path": ".github",
+    "line": 1,
+    "level": "notice",
+    "rule": [
+     "ubuntu-latest",
+     "runner-images"
+    ]
+   }
+  ]
+ }
+]

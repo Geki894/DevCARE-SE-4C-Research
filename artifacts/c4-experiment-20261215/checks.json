@@ -1,0 +1,14 @@
+{
+  "verified_summary_rows": 26,
+  "selection_folds": 33,
+  "n": 629,
+  "pos": 269,
+  "capped": 212,
+  "overlap_pr": 24,
+  "overlap_pairs": 12,
+  "overlap_unlike_labels": 5,
+  "complete": 355,
+  "complete_pos": 102,
+  "ambiguous": 274,
+  "ambiguous_pos": 167
+}
